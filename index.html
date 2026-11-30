@@ -14,7 +14,7 @@
 <meta name="theme-color" content="#0b0c0e">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <!-- Locks the page down: only our own inline code + Google Fonts + FormSubmit. Nothing else can load. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; form-action 'self' https://formsubmit.co; base-uri 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://docs.google.com; form-action 'self'; base-uri 'none'; object-src 'none'">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0c0e'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23ff2b2b'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23ff2b2b' stroke-width='1.5' opacity='.5'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -366,6 +366,13 @@ form.contact { display: grid; gap: 12px; }
 }
 .field input:focus, .field textarea:focus { border-color: var(--red); }
 .hp { position: absolute; left: -5000px; }
+#f-status { font-size: 14px; min-height: 1px; }
+#f-status .ok, #f-status .bad { border-radius: 10px; padding: 14px 16px; display: grid; gap: 10px; animation: fade .3s both; }
+#f-status .ok { border: 1px solid rgba(34,224,138,.45); background: rgba(34,224,138,.08); color: #c9f7e1; }
+#f-status .bad { border: 1px solid rgba(255,43,43,.45); background: rgba(255,43,43,.08); color: #ffd0d0; }
+#f-status .err { color: #ff8a8a; font-size: 13px; }
+#f-status a.btn { justify-self: start; }
+.field.invalid input, .field.invalid textarea { border-color: var(--red); }
 
 footer { border-top: 1px solid var(--line); margin-top: 100px; padding: 30px 0 110px; font-family: var(--mono); font-size: 12px; color: var(--faint); }
 footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
@@ -1013,18 +1020,14 @@ pre.code .cmt { color: var(--faint); } pre.code .bad { color: #ff7a7a; backgroun
         <a href="https://github.com/omi201" target="_blank" rel="noopener noreferrer">GitHub / omi201</a>
       </div>
     </div>
-    <!-- TODO: after your first test message, FormSubmit emails you a random alias.
-         Replace the email in action="" with https://formsubmit.co/<that-alias> so your address isn't in the page source. -->
-    <form class="contact reveal" id="contact-form" action="https://formsubmit.co/desaisaumya2010@gmail.com" method="POST">
-      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="_subject" value="Portfolio message">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_next" value="https://omi201.github.io/Portfolio/thanks.html">
-      <input type="hidden" name="focus" id="form-focus" value="all">
+    <!-- Contact form → your Google Form (always free). Sent in the background; no email address in this page. -->
+    <form class="contact reveal" id="contact-form" novalidate>
+      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="field"><label for="f-name">NAME</label><input id="f-name" name="name" required maxlength="100" autocomplete="name"></div>
       <div class="field"><label for="f-email">EMAIL</label><input id="f-email" name="email" type="email" required maxlength="150" autocomplete="email"></div>
       <div class="field"><label for="f-msg">MESSAGE</label><textarea id="f-msg" name="message" rows="5" required maxlength="3000"></textarea></div>
-      <button class="btn primary" type="submit" style="justify-content:center">Transmit ▸</button>
+      <button class="btn primary" id="f-send" type="submit" style="justify-content:center">Transmit ▸</button>
+      <div id="f-status" role="status" aria-live="polite"></div>
     </form>
   </div>
 </section>
@@ -1537,7 +1540,6 @@ function setFocus(f, opts = {}) {
   const changed = f !== focus;
   focus = f;
   document.body.dataset.focus = f;
-  $("#form-focus").value = f;
   const url = new URL(location.href);
   if (f === "all") url.searchParams.delete("focus"); else url.searchParams.set("focus", f);
   history.replaceState(null, "", url);
@@ -2000,7 +2002,52 @@ function menu(open) { mm.classList.toggle("open", open); menuBtn.setAttribute("a
 menuBtn.addEventListener("click", () => menu(!mm.classList.contains("open")));
 $$("#mobile-menu a").forEach(a => a.addEventListener("click", () => menu(false)));
 
-$("#contact-form").addEventListener("submit", () => { unlock("contact"); track("contact", "Sent me a message", "Hiring signal"); });
+/* ---------- contact form → Google Forms (free, no email in page) ---------- */
+const GFORM = {
+  action: "https://docs.google.com/forms/d/e/1FAIpQLSfxt8LOfOO3GazAtIrfkWeiBBfZZwj2GzDCEH-fdEdtVUN2gA/formResponse",
+  name: "entry.1217608556", email: "entry.324579783", message: "entry.712151362"
+};
+(function contactForm() {
+  const form = $("#contact-form"), status = $("#f-status"), send = $("#f-send");
+  let lastSent = 0;
+  const show = (cls, ...kids) => { status.textContent = ""; status.append(h("div", { class: cls }, ...kids)); };
+  const linkedinBtn = () => h("a", { class: "btn", href: "https://www.linkedin.com/in/saumyadesai", target: "_blank", rel: "noopener noreferrer", text: "Message me on LinkedIn ↗" });
+  form.addEventListener("input", (e) => { const f = e.target.closest(".field"); if (f) f.classList.remove("invalid"); if (status.querySelector(".err")) status.textContent = ""; });
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const name = $("#f-name").value.trim(), email = $("#f-email").value.trim(), msg = $("#f-msg").value.trim();
+    const bad = [];
+    if (!name) bad.push(["#f-name", "your name"]);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) bad.push(["#f-email", "a valid email"]);
+    if (msg.length < 2) bad.push(["#f-msg", "a message"]);
+    if (bad.length) {
+      bad.forEach(([sel]) => $(sel).closest(".field").classList.add("invalid"));
+      status.textContent = ""; status.append(h("div", { class: "err", text: "Please add " + bad.map(b => b[1]).join(", ") + "." }));
+      $(bad[0][0]).focus(); return;
+    }
+    if (form.website.value) { show("ok", "✓ Message sent."); form.reset(); return; }   // bot filled the hidden field
+    if (Date.now() - lastSent < 20000) { show("bad", "You just sent one. Give it a few seconds before sending another."); return; }
+    send.disabled = true; send.textContent = "Transmitting…";
+    const body = new URLSearchParams();
+    body.append(GFORM.name, name.slice(0, 100));
+    body.append(GFORM.email, email.slice(0, 150));
+    body.append(GFORM.message, msg.slice(0, 3000) + (focus !== "all" ? `\n\n[sent from portfolio · setup: ${DATA.focus[focus].label}]` : "\n\n[sent from portfolio]"));
+    const ctrl = new AbortController(); const timer = setTimeout(() => ctrl.abort(), 12000);
+    try {
+      // Google doesn't let pages read its reply (no-cors), so a completed request = delivered.
+      await fetch(GFORM.action, { method: "POST", mode: "no-cors", body, signal: ctrl.signal });
+      lastSent = Date.now();
+      show("ok", h("b", { text: "✓ Message received. Thanks, " + name.split(" ")[0] + "!" }), h("span", { text: "I usually reply within a day. You can also reach me on LinkedIn." }));
+      form.reset();
+      unlock("contact"); track("contact", "Sent me a message", "Hiring signal");
+    } catch {
+      show("bad", h("b", { text: "Couldn't send right now." }), h("span", { text: "Your message is still in the box. Try again, or reach me directly:" }), linkedinBtn());
+      track("contact-fail", "Tried to message me, but the send failed", "Hiring signal", "warn");
+    } finally {
+      clearTimeout(timer); send.disabled = false; send.textContent = "Transmit ▸";
+    }
+  });
+})();
 $("#year").textContent = new Date().getFullYear();
 
 let scrolled = false;
@@ -2051,7 +2098,6 @@ function afterBoot() {
 
 /* ---------- initial render ---------- */
 document.body.dataset.focus = focus;
-$("#form-focus").value = focus;
 renderFocusSeg(); renderHero(); renderTelemetry(); renderStints(); renderSectors(); renderProjects(); renderTower(); renderRefs();
 addSpots();
 observeReveals();
