@@ -887,6 +887,37 @@ body.in-film #bot-btn, body.in-film #hunt-pill, body.in-film #radio { opacity: 0
   #sound, .f-skip { padding: 8px 12px; font-size: 10px; }
   .clbl { font-size: 9.5px; }
 }
+
+/* =========================================================
+   LIVE THREAT WIRE
+   ========================================================= */
+.hero-live { display: flex; align-items: center; gap: 10px; margin-top: 26px; max-width: 680px; font-family: var(--mono); font-size: 12px; color: #c9ccd3; background: rgba(10,11,13,.7); border: 1px solid rgba(255,43,43,.35); border-radius: 999px; padding: 8px 14px; overflow: hidden; white-space: nowrap; }
+.hero-live b { color: var(--red); font-weight: 700; letter-spacing: .12em; flex: none; animation: pulse 1.4s infinite; }
+.hero-live span { overflow: hidden; text-overflow: ellipsis; transition: opacity .4s; }
+.hero-live:hover { border-color: var(--red); }
+.wire-grid { display: grid; grid-template-columns: minmax(0, 640px) 1fr; gap: 24px; align-items: start; }
+.wire { border: 1px solid var(--line-2); border-radius: var(--radius); background: var(--panel); padding: 18px; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.wire-top { display: flex; align-items: center; gap: 12px; justify-content: space-between; margin-bottom: 12px; font-family: var(--mono); font-size: 11.5px; letter-spacing: .08em; }
+.live-dot { display: inline-flex; align-items: center; gap: 8px; color: var(--red); font-weight: 700; letter-spacing: .16em; }
+.live-dot i { width: 9px; height: 9px; border-radius: 50%; background: var(--red); box-shadow: 0 0 10px var(--red); animation: pulse 1.2s infinite; }
+.wire-upd { color: var(--faint); }
+.wire-tabs { margin-bottom: 12px; width: fit-content; max-width: 100%; overflow-x: auto; }
+#wire-list { list-style: none; display: grid; gap: 8px; max-height: 560px; overflow-y: auto; padding-right: 4px; }
+.wi { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: rgba(8,9,11,.6); transition: border-color .2s, background .2s; }
+.wi:hover, .wi.on { border-color: var(--red); background: rgba(255,43,43,.06); }
+.wi .meta { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-family: var(--mono); font-size: 11px; color: var(--faint); letter-spacing: .04em; }
+.wi .meta .cc { color: var(--text); border: 1px solid var(--line-2); border-radius: 6px; padding: 1px 7px; }
+.wi .meta .hot { color: var(--red); }
+.wi a.t { color: var(--text); font-size: 15px; line-height: 1.4; font-weight: 500; }
+.wi a.t:hover { text-decoration: underline; text-decoration-color: var(--red); }
+.wi .stop { align-self: start; font-family: var(--mono); font-size: 11px; color: var(--green); border: 1px solid rgba(34,224,138,.4); border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
+.wi .stop:hover { background: rgba(34,224,138,.1); }
+.wi .sub { grid-column: 1 / -1; font-size: 13px; color: var(--dim); }
+.wire-empty { padding: 26px 14px; text-align: center; color: var(--dim); font-size: 14px; border: 1px dashed var(--line-2); border-radius: 12px; }
+.wire-credit { margin-top: 12px; font-size: 12px; color: var(--faint); line-height: 1.55; }
+.wire-credit a { color: var(--dim); text-decoration: underline; }
+.wire-globe-note { align-self: end; justify-self: center; font-family: var(--mono); font-size: 11px; letter-spacing: .16em; color: var(--dim); padding-bottom: 20px; }
+@media (max-width: 900px) { .wire-grid { grid-template-columns: 1fr; } .wire-globe-note { display: none; } #wire-list { max-height: 480px; } .hero-live { font-size: 11px; } }
 </style>
 </head>
 <body data-focus="all">
@@ -921,9 +952,10 @@ body.in-film #bot-btn, body.in-film #hunt-pill, body.in-film #radio { opacity: 0
       <a href="#skills"><span>02</span>Skills</a>
       <a href="#projects"><span>03</span>Projects</a>
       <a href="#hackme"><span>04</span>Hack Me</a>
-      <a href="#certs"><span>05</span>Certs</a>
-      <a href="#console"><span>06</span>Console</a>
-      <a href="#contact"><span>07</span>Contact</a>
+      <a href="#wire"><span>05</span>Live</a>
+      <a href="#certs"><span>06</span>Certs</a>
+      <a href="#console"><span>07</span>Console</a>
+      <a href="#contact"><span>08</span>Contact</a>
     </div>
     <button class="kbd-btn" type="button" data-open-palette><span>Search</span><kbd>⌘K</kbd></button>
     <button id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">☰</button>
@@ -934,10 +966,11 @@ body.in-film #bot-btn, body.in-film #hunt-pill, body.in-film #radio { opacity: 0
   <a href="#skills"><span>02</span>Skills</a>
   <a href="#projects"><span>03</span>Projects</a>
   <a href="#hackme"><span>04</span>Hack Me</a>
-  <a href="#certs"><span>05</span>Certs</a>
+  <a href="#wire"><span>05</span>Live wire</a>
+  <a href="#certs"><span>06</span>Certs</a>
   <a href="#refs"><span>··</span>References</a>
-  <a href="#console"><span>06</span>Console</a>
-  <a href="#contact"><span>07</span>Contact</a>
+  <a href="#console"><span>07</span>Console</a>
+  <a href="#contact"><span>08</span>Contact</a>
 </div>
 
 <main id="main">
@@ -956,6 +989,7 @@ body.in-film #bot-btn, body.in-film #hunt-pill, body.in-film #radio { opacity: 0
         <a class="btn" href="#experience" id="skip-film">Skip the film ↓</a>
       </div>
     </div>
+    <a class="hero-live" id="hero-live" href="#wire" hidden><b>● LIVE</b><span id="hero-live-text"></span></a>
     <div class="hero-cue"><span>THIS CITY IS ABOUT TO BE ATTACKED</span><b>SCROLL TO WATCH HOW I STOP IT ▼</b></div>
     <div class="telemetry" id="telemetry"></div>
   </div>
@@ -1052,11 +1086,37 @@ body.in-film #bot-btn, body.in-film #hunt-pill, body.in-film #radio { opacity: 0
   </div>
 </section>
 
+<!-- ============ LIVE THREAT WIRE ============ -->
+<section class="block" id="wire">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><div class="sec-num">05 // LIVE THREAT WIRE</div><h2 class="sec-title">The world, right now</h2></div>
+      <p class="sec-sub">Real hacks, breaches and actively exploited vulnerabilities, pulled in automatically every hour. Each one pings the globe above the city and strikes the district it would hit.</p>
+    </div>
+    <div class="wire-grid">
+      <div class="wire reveal">
+        <div class="wire-top">
+          <span class="live-dot"><i></i>LIVE</span>
+          <span id="wire-updated" class="wire-upd">Connecting to the wire…</span>
+        </div>
+        <div class="seg wire-tabs" id="wire-tabs" role="tablist">
+          <button type="button" role="tab" data-tab="incidents" aria-pressed="true">World news</button>
+          <button type="button" role="tab" data-tab="breaches" aria-pressed="false">New breaches</button>
+          <button type="button" role="tab" data-tab="kev" aria-pressed="false">Exploited now</button>
+        </div>
+        <ol id="wire-list" aria-live="polite"></ol>
+        <p class="wire-credit">Headlines link to the original reporting by BleepingComputer, The Record, The Hacker News, Krebs on Security and DataBreaches.net. Breach data from <a href="https://haveibeenpwned.com" target="_blank" rel="noopener noreferrer">Have I Been Pwned</a> (CC BY 4.0). Exploited vulnerabilities from <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer">CISA's KEV catalog</a>. Country and category are detected automatically from each headline.</p>
+      </div>
+      <div class="wire-globe-note" aria-hidden="true"><span>◉ HOVER A HEADLINE TO LOCATE IT ON THE GLOBE</span></div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ CERTS ============ -->
 <section class="block" id="certs">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div><div class="sec-num">05 // TIMING TOWER</div><h2 class="sec-title">Certifications</h2></div>
+      <div><div class="sec-num">06 // TIMING TOWER</div><h2 class="sec-title">Certifications</h2></div>
       <p class="sec-sub">Current status shown honestly: active, in progress, or earned and since lapsed.</p>
     </div>
     <div class="tower reveal" id="tower"></div>
@@ -1082,7 +1142,7 @@ body.in-film #bot-btn, body.in-film #hunt-pill, body.in-film #radio { opacity: 0
 <section class="block" id="refs">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div><div class="sec-num">06 // ENCRYPTED</div><h2 class="sec-title">References</h2></div>
+      <div><div class="sec-num">·· // ENCRYPTED</div><h2 class="sec-title">References</h2></div>
       <p class="sec-sub">Decrypting as you scroll…</p>
     </div>
     <div class="refs" id="ref-list"></div>
@@ -2425,7 +2485,7 @@ function deviceSummary() {
 track("start", deviceSummary(), "Recon · what any site can see");
 if (document.referrer) { try { const host = new URL(document.referrer).hostname.replace(/^www\./, ""); if (host && host !== location.hostname) track("ref", `Came here from ${host}`, "Initial access"); } catch {} }
 
-const SECTION_NAMES = { top: "the intro", experience: "my Experience", skills: "my Skills", projects: "my Projects", hackme: "the Hack Me range", certs: "my Certifications", paddock: "my hobbies", refs: "my References", console: "the Console", contact: "the Contact form" };
+const SECTION_NAMES = { top: "the intro", experience: "my Experience", skills: "my Skills", projects: "my Projects", hackme: "the Hack Me range", wire: "the live threat wire", certs: "my Certifications", paddock: "my hobbies", refs: "my References", console: "the Console", contact: "the Contact form" };
 const seen = new Set();
 const secIO = new IntersectionObserver((ents) => ents.forEach(en => {
   const id = en.target.id;
@@ -2529,6 +2589,138 @@ $("#hunt-clear").addEventListener("click", () => {
   HUNT.events.length = 0; seen.clear();
   HUNT.track("wipe", "You deleted all the evidence. Very anti-forensic of you.", "T1070 · Indicator removal", "warn");
 });
+})();
+</script>
+<script>
+/* =====================================================================
+   LIVE THREAT WIRE: reads feed.json (written hourly by the GitHub Action)
+   Everything from the feed is treated as text, never as HTML.
+   ===================================================================== */
+(() => {
+"use strict";
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+function h(tag, props, ...kids) {
+  const n = document.createElement(tag);
+  if (props) for (const [k, v] of Object.entries(props)) {
+    if (v == null || v === false) continue;
+    if (k === "class") n.className = v; else if (k === "text") n.textContent = v;
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v);
+  }
+  kids.flat().forEach(k => { if (k != null && k !== false) n.append(k.nodeType ? k : document.createTextNode(String(k))); });
+  return n;
+}
+const track = (...a) => { try { window.HUNT && window.HUNT.track(...a); } catch {} };
+const list = $("#wire-list"), upd = $("#wire-updated");
+const CAT = {
+  laptop: ["Phishing / malware", 1], identity: ["Stolen logins", 2], cloud: ["Cloud", 3], cicd: ["Supply chain", 4],
+  ai: ["AI", 5], backup: ["Ransomware", 6], db: ["Data breach", 7]
+};
+const safe = (u) => typeof u === "string" && /^https:\/\/[^\s"'<>]+$/.test(u) ? u : null;
+const str = (v, n = 200) => typeof v === "string" ? v.slice(0, n) : "";
+const flag = (cc) => /^[A-Z]{2}$/.test(cc || "") ? String.fromCodePoint(...[...cc].map(c => 0x1F1E6 + c.charCodeAt(0) - 65)) : "🌐";
+function ago(iso) {
+  const t = Date.parse(iso); if (isNaN(t)) return "";
+  const m = Math.max(0, Math.round((Date.now() - t) / 60000));
+  if (m < 60) return m + " min ago"; const hr = Math.round(m / 60);
+  if (hr < 48) return hr + "h ago"; return Math.round(hr / 24) + "d ago";
+}
+const big = (n) => n >= 1e9 ? (n / 1e9).toFixed(1) + "B" : n >= 1e6 ? (n / 1e6).toFixed(1) + "M" : n >= 1e3 ? Math.round(n / 1e3) + "K" : String(n);
+const toChapter = (i) => { const b = $$("#rail button")[i]; if (b) b.click(); else document.getElementById("breach")?.scrollIntoView({ behavior: "smooth" }); };
+
+let feed = null, tab = "incidents", touched = false;
+const geoIndex = [];
+function touch() { if (!touched) { touched = true; track("wire", "Read the live threat wire", "Threat intel"); } }
+
+function empty(msg) { list.textContent = ""; list.append(h("li", { class: "wire-empty", text: msg })); }
+
+function render() {
+  list.textContent = "";
+  $$("#wire-tabs button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.tab === tab)));
+  if (!feed) return;
+  if (tab === "incidents") {
+    const items = Array.isArray(feed.incidents) ? feed.incidents : [];
+    if (!items.length) return empty("No new incidents in the last few hours. Quiet day on the internet.");
+    items.slice(0, 30).forEach((x, i) => {
+      const url = safe(x.url); if (!url) return;
+      const cat = CAT[x.cat] || CAT.db;
+      const li = h("li", { class: "wi" },
+        h("div", { class: "meta" },
+          x.country ? h("span", { class: "cc", text: flag(x.cc) + " " + str(x.country, 40) }) : h("span", { class: "cc", text: "🌐 Global" }),
+          h("span", { class: "hot", text: cat[0].toUpperCase() }),
+          h("span", { text: str(x.source, 40) }),
+          h("span", { text: ago(x.time) })),
+        h("a", { class: "t", href: url, target: "_blank", rel: "noopener noreferrer nofollow", text: str(x.title, 220) }),
+        h("button", { class: "stop", type: "button", text: "How I'd stop this →", onclick: () => { touch(); toChapter(cat[1]); } }));
+      const gi = geoIndex[i];
+      li.addEventListener("pointerenter", () => { touch(); li.classList.add("on"); if (gi >= 0) window.CITY?.highlight(gi); });
+      li.addEventListener("pointerleave", () => { li.classList.remove("on"); window.CITY?.highlight(-1); });
+      li.addEventListener("focusin", () => { if (gi >= 0) window.CITY?.highlight(gi); });
+      list.append(li);
+    });
+  } else if (tab === "breaches") {
+    const items = Array.isArray(feed.breaches) ? feed.breaches : [];
+    if (!items.length) return empty("No new breaches in the feed right now.");
+    items.forEach(b => {
+      const url = safe(b.url);
+      list.append(h("li", { class: "wi" },
+        h("div", { class: "meta" }, h("span", { class: "hot", text: big(+b.accounts || 0) + " ACCOUNTS" }), h("span", { text: "added " + ago(b.added) }), b.breachDate ? h("span", { text: "breached " + str(b.breachDate, 10) }) : null),
+        url ? h("a", { class: "t", href: url, target: "_blank", rel: "noopener noreferrer", text: str(b.title, 80) + (b.domain ? " (" + str(b.domain, 60) + ")" : "") }) : h("span", { class: "t", text: str(b.title, 80) }),
+        h("button", { class: "stop", type: "button", text: "How I'd stop this →", onclick: () => { touch(); toChapter(7); } }),
+        Array.isArray(b.data) && b.data.length ? h("div", { class: "sub", text: "Exposed: " + b.data.slice(0, 5).map(d => str(d, 40)).join(", ") }) : null));
+    });
+  } else {
+    const items = Array.isArray(feed.kev) ? feed.kev : [];
+    if (!items.length) return empty("No new exploited vulnerabilities in the feed right now.");
+    items.forEach(v => {
+      const url = safe(v.url);
+      list.append(h("li", { class: "wi" },
+        h("div", { class: "meta" }, h("span", { class: "hot", text: str(v.cve, 20) }), h("span", { text: str(v.vendor, 40) + " · " + str(v.product, 40) }), h("span", { text: "added " + str(v.added, 10) }), v.due ? h("span", { text: "patch by " + str(v.due, 10) }) : null, v.ransomware ? h("span", { class: "hot", text: "USED BY RANSOMWARE" }) : null),
+        url ? h("a", { class: "t", href: url, target: "_blank", rel: "noopener noreferrer", text: str(v.name, 160) }) : h("span", { class: "t", text: str(v.name, 160) }),
+        h("button", { class: "stop", type: "button", text: "How I'd stop this →", onclick: () => { touch(); toChapter(v.ransomware ? 6 : 3); } })));
+    });
+  }
+}
+$$("#wire-tabs button").forEach(b => b.addEventListener("click", () => { tab = b.dataset.tab; touch(); render(); }));
+
+function heroTicker() {
+  const box = $("#hero-live"), txt = $("#hero-live-text");
+  const items = (feed.incidents || []).filter(x => safe(x.url)).slice(0, 8);
+  if (!items.length) return;
+  box.hidden = false;
+  let i = 0;
+  const show = () => {
+    const x = items[i % items.length];
+    txt.style.opacity = "0";
+    setTimeout(() => { txt.textContent = `${ago(x.time)} · ${x.country ? flag(x.cc) + " " + str(x.country, 30) + " · " : ""}${str(x.title, 140)}`; txt.style.opacity = "1"; }, 250);
+    i++;
+  };
+  show(); setInterval(show, 5500);
+}
+
+function toCity() {
+  let geo = 0;
+  (feed.incidents || []).slice(0, 30).forEach((x, i) => { geoIndex[i] = typeof x.lat === "number" && geo < 24 ? geo++ : -1; });
+  let tries = 0;
+  const t = setInterval(() => {
+    if (window.CITY && window.CITY.setIncidents) { window.CITY.setIncidents(feed.incidents || []); clearInterval(t); }
+    else if (++tries > 60) clearInterval(t);
+  }, 500);
+}
+
+const hourKey = Math.floor(Date.now() / 3.6e6);
+fetch("feed.json?h=" + hourKey, { cache: "no-store" })
+  .then(r => r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status)))
+  .then(d => {
+    if (!d || typeof d !== "object") throw new Error("bad feed");
+    feed = d;
+    upd.textContent = "Updated " + (ago(d.updated) || "recently") + " · refreshes hourly";
+    toCity(); render(); heroTicker();
+  })
+  .catch(() => {
+    upd.textContent = "Offline";
+    empty("The live wire switches on once this site is running on GitHub Pages with the threat-feed robot enabled.");
+  });
 })();
 </script>
 <script type="importmap">
@@ -2746,6 +2938,78 @@ function filmShot(i) {
   const p = D[c.at].pos, side = i % 2 ? 1 : -1;
   return { pos: V(p.x - 72, mobile ? 70 : 56, p.z + (mobile ? 105 : 88) * side), look: V(p.x + (mobile ? 0 : -10), 12, p.z) };
 }
+
+/* ================= HOLOGRAPHIC GLOBE (live threat wire) ================= */
+const GLOBE_POS = V(SP * .5, 125, -40), GR = 40;
+const ll = (lat, lon, r) => { const p = lat * Math.PI / 180, l = lon * Math.PI / 180; return V(r * Math.cos(p) * Math.sin(l), r * Math.sin(p), r * Math.cos(p) * Math.cos(l)); };
+const globe = new THREE.Group(); globe.position.copy(GLOBE_POS); globe.visible = false; scene.add(globe);
+globe.add(new THREE.Mesh(new THREE.SphereGeometry(GR * .985, 48, 32), new THREE.MeshBasicMaterial({ color: 0x05070b, transparent: true, opacity: .93 })));
+globe.add(new THREE.Mesh(new THREE.SphereGeometry(GR * 1.003, 36, 18), new THREE.MeshBasicMaterial({ color: 0x2a3b5c, wireframe: true, transparent: true, opacity: .22, depthWrite: false })));
+{
+  const MASK = "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf4AP/AAAAAAAAAAAAAAAAAAAAAAAAX/z///+AAAAAAAABAAAAAAAAAAAAAYd8P///wAA+AAAAAA8AAAAAAAAAAAwAnw////4AAIAAAAAAGAAAAAAAAAAADivwAf//wAAAAADAAf/wAHYAAAAAADoi3sAP//gAAAAAMAD///sAAAAgBgACfwz/AD/+gAAAwAEHf///+/8gBAP/7/nJdjwD/+AAAH/AA7f///////f4P//////h8H/gAAAf/6//f////////Mf/////9H4D8AeAA+ev///////////AP/////4A0B4AAAD5/////////////Af3////gHgA4AAAH5///////////LwAHgH///gHkAAAAAH4/////////+CIAABAB///4D+AAAAGCx/////////4A8AAIAAf///n/gAAAOCD/////////wA4AAAAAf///n/wAAAbP///////////AgAAAAAP/////wAAADf//////////9AAAAAAAF////0YAAAB///////////9AAAAAAAD////8EAAAB///////////5AAAAAAAD////2AAAAB/f5f///////wAAAAAAAD////gAAAAfxnwP///////jAAAAAAAD////AAAAAPCb3///////+CAAAAAAAD///8AAAAAfALf//////+ECAAAAAAAB///8AAAAAGHQP///////mMAAAAAAAA///8AAAAAH+Ai///////E8AAAAAAAAf//wAAAAAP/AA///////BgAAAAAAAAP//gAAAAAf/73///////gAAAAAAAAAD/AQAAAAAf////f/////gAAAAAAAAAF+AQAAAAB///+/n/////AAAAAAAAAAC+AAAAAAB///+f0H////AAAAAAAAAAAeAwAAAAD////f/B///8gAAAAAAAAAAeGEAAAAH////v+B/z/AAAAAAAAAAAAPMAgAAAD////n+A/B+gAAAAAAAAAAAD8AAAAAD////n4AeB/AgAAAAAAAAAAAPAAAAAH////3gAcAfAgAAAAAAAAAAADAAAAAD////6AAcAfggAAAAAAAAAAABDwAAAD////8wAMATAIAAAAAAAAAAAAr/AAAB/////gAKASAAAAAAAAAAAAAAH/gAAA/////gACAAAIAAAAAAAAAAAAH/8AAAaH///AAAAsGAAAAAAAAAAAAAH/+AAAAB//+AAAAUOAAAAAAAAAAAAAP/+AAAAB//8AAAAYegAAAAAAAAAAAAP//gAAAD//4AAAAMeBgAAAAAAAAAAAP//8AAAB//wAAAAGdiuAAAAAAAAAAAf///AAAA//wAAAACAQHgAAAAAAAAAAP///gAAA//wAAAABwAHwgAAAAAAAAAH///AAAA//wAAAAACIDQIAAAAAAAAAH//+AAAAf/wAAAAAAAAAAAAAAAAAAAD//+AAAA//wgAAAAABxAAAAAAAAAAAD//+AAAA//wgAAAAAPxgBAAAAAAAAAA//8AAAA//jgAAAAAf5gAAAAAAAAAAAf/8AAAA//DgAAAAAf/gAAAAAAAAAAAf/8AAAAf/DAAAAAD//4CAAAAAAAAAAf/wAAAAf/DAAAAAH//4AAAAAAAAAAAf/AAAAAf+CAAAAAH//8AAAAAAAAAAAf/AAAAAP8AAAAAAH//+AAAAAAAAAAA/+AAAAAP8AAAAAAH//+AAAAAAAAAAA/+AAAAAH4AAAAAAD//+AAAAAAAAAAA/8AAAAAHwAAAAAADwf8AAAAAAAAAAA/gAAAAAAAAAAAAACAH4AIAAAAAAAAB/wAAAAAAAAAAAAAAAD4AEAAAAAAAAB+AAAAAAAAAAAAAAAAAAAGAAAAAAAAB6AAAAAAAAAAAAAAAAAwAMAAAAAAAAA8AAAAAAAAAAAAAAAAAQAYAAAAAAAAB4AAAAAAAAAAAAAAAAAAAwAAAAAAAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAADwAAAAAAAAAACAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAeAAIP+f/gAAAAAAAAAAAMAAAAAAABP/+H//////AAAAAAAAAAA+AAAAAf////8////////AAAAAAAOEAPAAAB///////////////gAAAP//T//8AAAH//////////////+AAAH/////4AAAH///////////////8AAE//////4ABw////////////////8AAAD//////gCA////////////////wAAAf/////////////////////////+AAH/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA";
+  const bin = atob(MASK), pts = [];
+  for (let j = 0; j < 90; j++) for (let i = 0; i < 180; i++) {
+    const k = j * 180 + i;
+    if (!(bin.charCodeAt(k >> 3) & (128 >> (k & 7)))) continue;
+    const lat = 89 - j * 2, lon = -179 + i * 2;
+    if (((i * 73856093) ^ (j * 19349663)) % 100 / 100 > Math.cos(lat * Math.PI / 180) + .12) continue;   // even density toward the poles
+    pts.push(ll(lat, lon, GR));
+  }
+  const g = new THREE.BufferGeometry().setFromPoints(pts);
+  globe.add(new THREE.Points(g, new THREE.PointsMaterial({ color: 0x9cc0ff, size: 1.9, map: dot, transparent: true, opacity: 1, depthWrite: false, blending: THREE.AdditiveBlending })));
+}
+const halo = new THREE.Mesh(new THREE.RingGeometry(GR * 1.02, GR * 1.12, 96), new THREE.MeshBasicMaterial({ color: 0x3b6cff, transparent: true, opacity: .18, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending }));
+scene.add(halo); halo.visible = false;
+let pings = [], beams = [], hl = -1, spin = 0, globeScale = 0;
+const PING_RED = new THREE.Color(0xff2b2b), PING_HL = new THREE.Color(0xffd23f);
+const DISTRICT_OF = { laptop: "laptop", identity: "identity", cloud: "cloud", cicd: "cicd", ai: "ai", backup: "backup", db: "db" };
+function setIncidents(list) {
+  pings.forEach(p => globe.remove(p.g)); beams.forEach(b => scene.remove(b.line));
+  pings = []; beams = [];
+  (list || []).filter(x => typeof x.lat === "number" && typeof x.lon === "number").slice(0, 24).forEach((x, n) => {
+    const p = ll(x.lat + (n % 3 - 1) * .8, x.lon + (n % 2 ? .9 : -.9), GR * 1.01), q = new THREE.Quaternion().setFromUnitVectors(V(0, 0, 1), p.clone().normalize());
+    const g = new THREE.Group();
+    const dotM = new THREE.Mesh(new THREE.SphereGeometry(.9, 12, 8), new THREE.MeshBasicMaterial({ color: PING_RED.clone() }));
+    const ring = new THREE.Mesh(new THREE.RingGeometry(1.2, 1.7, 32), new THREE.MeshBasicMaterial({ color: PING_RED.clone(), transparent: true, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending }));
+    const spike = new THREE.Line(new THREE.BufferGeometry().setFromPoints([V(0, 0, 0), p.clone().normalize().multiplyScalar(9)]), new THREE.LineBasicMaterial({ color: PING_RED.clone(), transparent: true, opacity: .8 }));
+    dotM.position.copy(p); ring.position.copy(p); ring.quaternion.copy(q); spike.position.copy(p);
+    g.add(dotM, ring, spike); globe.add(g);
+    pings.push({ g, dotM, ring, spike, x, phase: n * .37 });
+    const d = D[DISTRICT_OF[x.cat]] || D.db;
+    const line = new THREE.Line(new THREE.BufferGeometry().setFromPoints([V(0, 0, 0), V(0, 0, 0)]), new THREE.LineBasicMaterial({ color: 0xff3b3b, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false }));
+    scene.add(line); beams.push({ line, to: d.pos.clone().setY(20), ping: dotM, phase: n * .61 });
+  });
+}
+const wpos = new THREE.Vector3();
+function updateGlobe(dt, time, want) {
+  globeScale += ((want ? 1 : 0) - globeScale) * Math.min(1, dt * 2.2);
+  const s = Math.max(.001, globeScale);
+  globe.scale.setScalar(s); globe.visible = halo.visible = globeScale > .01;
+  if (!globe.visible) { beams.forEach(b => b.line.material.opacity = 0); return; }
+  halo.position.copy(GLOBE_POS); halo.scale.setScalar(s); halo.lookAt(camera.position);
+  let ty, tx = 0;
+  if (hl >= 0 && pings[hl]) { const x = pings[hl].x; ty = -x.lon * Math.PI / 180; tx = x.lat * Math.PI / 180 * .55; }
+  else { spin += dt * (reduce ? 0 : .09); ty = spin; }
+  let dy = ty - globe.rotation.y; dy = Math.atan2(Math.sin(dy), Math.cos(dy));
+  globe.rotation.y += dy * Math.min(1, dt * (hl >= 0 ? 3 : 1.2)); if (hl < 0) spin = globe.rotation.y;
+  globe.rotation.x += (tx - globe.rotation.x) * Math.min(1, dt * 3);
+  pings.forEach((p, i) => {
+    const on = i === hl, k = ((time * .8 + p.phase) % 1);
+    const col = on ? PING_HL : PING_RED;
+    p.dotM.material.color.copy(col); p.ring.material.color.copy(col); p.spike.material.color.copy(col);
+    p.ring.scale.setScalar((on ? 1.6 : 1) * (1 + k * 2.4)); p.ring.material.opacity = (1 - k) * (on ? 1 : .8);
+    p.dotM.scale.setScalar(on ? 2 : 1);
+  });
+  beams.forEach((b, i) => {
+    b.ping.getWorldPosition(wpos);
+    const arr = b.line.geometry.attributes.position.array;
+    arr[0] = wpos.x; arr[1] = wpos.y; arr[2] = wpos.z; arr[3] = b.to.x; arr[4] = b.to.y; arr[5] = b.to.z;
+    b.line.geometry.attributes.position.needsUpdate = true;
+    const k = (time * .5 + b.phase) % 1;
+    b.line.material.opacity = globeScale * (i === hl ? .95 : (k < .25 ? (1 - k * 4) * .55 : 0));
+  });
+}
+
 // hero: slow establishing orbit over the whole city
 const HERO_LOOK = V(SP * 1.1, 6, -6), HERO_POS = V(-SP * .9, mobile ? 70 : 48, mobile ? 175 : 118);
 // after the film, every section has its own place in the city
@@ -2758,7 +3022,8 @@ const SECTION_SHOTS = {
   paddock:    { look: D.laptop.pos.clone(), dist: 70, h: 22 },
   refs:       { look: D.backup.pos.clone(), dist: 100, h: 52 },
   console:    { look: D.cicd.pos.clone(), dist: 95, h: 48 },
-  contact:    { look: V(30, 0, -6), dist: 240, h: 70 }
+  contact:    { look: V(30, 0, -6), dist: 240, h: 70 },
+  wire:       { fixed: true, look: GLOBE_POS.clone().add(V(mobile ? 0 : -42, mobile ? 18 : 2, 0)), pos: GLOBE_POS.clone().add(V(mobile ? 0 : -46, mobile ? 0 : -6, mobile ? 250 : 185)) }
 };
 const FOCUS_DISTRICTS = { laptop: ["i"], identity: ["g"], cloud: ["c"], cicd: ["d", "p"], ai: ["a"], backup: ["i", "c"], db: ["i", "g"] };
 let focusTags = [];
@@ -2855,7 +3120,7 @@ function frame(now) {
   smooth += (raw - smooth) * (reduce ? 1 : Math.min(1, dt * 4.5));
   const mode = smooth < 0 ? "hero" : smooth <= 1.0005 ? "film" : "after";
   const f = clamp(smooth) * (CH.length - 1);
-  const inFilmView = raw > -.08 && raw < 1.02;
+  const inFilmView = raw < 1.02;
   document.body.classList.toggle("in-film", inFilmView);
   $("#shade").classList.toggle("on", mode === "after");
 
@@ -2873,8 +3138,11 @@ function frame(now) {
   } else {
     orbit += dt * (reduce ? 0 : .045);
     const s = SECTION_SHOTS[section] || SECTION_SHOTS.certs;
-    tLook = s.look.clone().setY(8);
-    tPos = tLook.clone().add(V(Math.cos(orbit) * s.dist, s.h, Math.sin(orbit) * s.dist * .8 + s.dist * .4));
+    if (s.fixed) { tLook = s.look.clone(); tPos = s.pos.clone().add(V(Math.sin(orbit) * 8, Math.cos(orbit * .7) * 3, 0)); }
+    else {
+      tLook = s.look.clone().setY(8);
+      tPos = tLook.clone().add(V(Math.cos(orbit) * s.dist, s.h, Math.sin(orbit) * s.dist * .8 + s.dist * .4));
+    }
     follow = Math.min(1, dt * 1.1);
   }
   if (mode === "after") { camPos.lerp(tPos, follow); camLook.lerp(tLook, follow); } else { camPos.copy(tPos); camLook.copy(tLook); }
@@ -2974,12 +3242,17 @@ function frame(now) {
   wave.scale.setScalar(1 + ease(wk) * 420); wave.material.opacity = wk > 0 && wk < 1 ? (1 - wk) * .9 : 0;
   scene.fog.density = (mobile ? .0075 : .0062) * (mode === "after" ? .55 : mode === "hero" ? .6 : 1 - .7 * clamp((f - (CH.length - 1.6)) / .6));
   dust.rotation.y = time * .006;
+  updateGlobe(dt, time, mode === "after" && section === "wire");
 
   composer.render();
   requestAnimationFrame(frame);
 }
 
-window.CITY = { setFocus(tags) { focusTags = tags || []; } };
+window.CITY = {
+  setFocus(tags) { focusTags = tags || []; },
+  setIncidents,
+  highlight(i) { hl = typeof i === "number" ? i : -1; }
+};
 try { const q = new URLSearchParams(location.search).get("focus"); const map = { ai: ["a"], cloud: ["c", "d"], appsec: ["p"], ir: ["i"] }; if (q && map[q]) focusTags = map[q]; } catch {}
 requestAnimationFrame(t => { lastT = t; frame(t); });
 }
