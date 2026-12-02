@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-02T19:07:57Z",
+ "updated": "2026-12-02T21:52:45Z",
  "incidents": [
+  {
+   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "time": "2026-12-02T21:06:22Z",
+   "cat": "ai"
+  },
+  {
+   "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+   "time": "2026-12-02T19:30:57Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Foxconn confirms security breach after hackers demand $15 million",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+   "time": "2026-12-02T19:28:48Z",
+   "cat": "db"
+  },
   {
    "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
    "source": "The Record",
@@ -45,17 +66,6 @@
    "cat": "backup"
   },
   {
-   "title": "AI cyberattacks are getting more capable, warns UK security institute",
-   "source": "The Record",
-   "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
-   "time": "2026-12-02T14:02:00Z",
-   "cat": "ai",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
-  },
-  {
    "title": "LA: Green Clinic issues public notice on cyberattack; historical patient records remain unavailable",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/02/la-green-clinic-issues-public-notice-on-cyberattack-historical-patient-records-remain-unavailable/",
@@ -75,17 +85,6 @@
    "url": "https://databreaches.net/2026/12/02/cyberattack-disrupts-payments-and-permits-in-east-greenwich-rhode-island/",
    "time": "2026-12-02T13:59:42Z",
    "cat": "db"
-  },
-  {
-   "title": "German public transportation apps disrupted for week after suspected cyberattack",
-   "source": "The Record",
-   "url": "https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted",
-   "time": "2026-12-02T13:39:00Z",
-   "cat": "cloud",
-   "cc": "DE",
-   "country": "Germany",
-   "lat": 51.2,
-   "lon": 10.4
   },
   {
    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
@@ -129,17 +128,6 @@
    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
    "time": "2026-12-01T15:40:23Z",
    "cat": "ai"
-  },
-  {
-   "title": "Japan's largest power company JERA hacked, operations unaffected",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-   "time": "2026-12-01T14:18:36Z",
-   "cat": "db",
-   "cc": "JP",
-   "country": "Japan",
-   "lat": 36.2,
-   "lon": 138.3
   },
   {
    "title": "UK: Home care supplier allegedly hacked, patient data leaked",
