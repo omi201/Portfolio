@@ -1,0 +1,47 @@
+name: Live threat wire
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # every hour, at :17
+  workflow_dispatch:        # "Run workflow" button for a manual refresh
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: threat-feed
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch the latest incidents, breaches and exploited vulnerabilities
+        run: python scripts/fetch_feed.py
+
+      - name: Commit feed.json if it changed
+        run: |
+          git config user.name "threat-wire-bot"
+          git config user.email "threat-wire-bot@users.noreply.github.com"
+          git add feed.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Threat wire: update feed.json"
+            git push
+          fi
+
+      - name: Ask GitHub Pages to republish (pushes made by this bot don't always trigger it)
+        if: success()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
