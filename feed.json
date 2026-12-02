@@ -1,0 +1,528 @@
+{
+ "updated": "2026-12-02T18:58:18Z",
+ "incidents": [
+  {
+   "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+   "source": "The Record",
+   "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+   "time": "2026-12-02T18:30:00Z",
+   "cat": "backup"
+  },
+  {
+   "title": "pCloud confirms hackers accessed encrypted password vaults",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+   "time": "2026-12-02T16:06:23Z",
+   "cat": "backup"
+  },
+  {
+   "title": "d6 breach hits South African school parent portal, company says",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/02/d6-breach-hits-south-african-school-parent-portal-company-says/",
+   "time": "2026-12-02T16:05:32Z",
+   "cat": "db",
+   "cc": "ZA",
+   "country": "South Africa",
+   "lat": -30.6,
+   "lon": 22.9
+  },
+  {
+   "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
+   "source": "The Record",
+   "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+   "time": "2026-12-02T15:45:00Z",
+   "cat": "db",
+   "cc": "UA",
+   "country": "Ukraine",
+   "lat": 48.4,
+   "lon": 31.2
+  },
+  {
+   "title": "pCloud says last week’s breach exposed encrypted password vaults",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/02/pcloud-says-last-weeks-breach-exposed-encrypted-password-vaults/",
+   "time": "2026-12-02T15:20:42Z",
+   "cat": "backup"
+  },
+  {
+   "title": "AI cyberattacks are getting more capable, warns UK security institute",
+   "source": "The Record",
+   "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
+   "time": "2026-12-02T14:02:00Z",
+   "cat": "ai",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "LA: Green Clinic issues public notice on cyberattack; historical patient records remain unavailable",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/02/la-green-clinic-issues-public-notice-on-cyberattack-historical-patient-records-remain-unavailable/",
+   "time": "2026-12-02T14:00:32Z",
+   "cat": "backup"
+  },
+  {
+   "title": "PowerSchool Data Breach Lawsuit: Where the Student Data MDL Stands",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/02/powerschool-data-breach-lawsuit-where-the-student-data-mdl-stands/",
+   "time": "2026-12-02T13:59:58Z",
+   "cat": "cloud"
+  },
+  {
+   "title": "Cyberattack disrupts payments and permits in East Greenwich, Rhode Island",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/02/cyberattack-disrupts-payments-and-permits-in-east-greenwich-rhode-island/",
+   "time": "2026-12-02T13:59:42Z",
+   "cat": "db"
+  },
+  {
+   "title": "German public transportation apps disrupted for week after suspected cyberattack",
+   "source": "The Record",
+   "url": "https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted",
+   "time": "2026-12-02T13:39:00Z",
+   "cat": "cloud",
+   "cc": "DE",
+   "country": "Germany",
+   "lat": 51.2,
+   "lon": 10.4
+  },
+  {
+   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "time": "2026-12-02T06:22:12Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "time": "2026-12-01T21:59:05Z",
+   "cat": "ai"
+  },
+  {
+   "title": "UK probes suspected AI-powered cyberattack on pensions department",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "time": "2026-12-01T19:59:41Z",
+   "cat": "ai",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "time": "2026-12-01T18:07:57Z",
+   "cat": "ai",
+   "cc": "CA",
+   "country": "Canada",
+   "lat": 56.1,
+   "lon": -106.3
+  },
+  {
+   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "time": "2026-12-01T15:40:23Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Japan's largest power company JERA hacked, operations unaffected",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+   "time": "2026-12-01T14:18:36Z",
+   "cat": "db",
+   "cc": "JP",
+   "country": "Japan",
+   "lat": 36.2,
+   "lon": 138.3
+  },
+  {
+   "title": "UK: Home care supplier allegedly hacked, patient data leaked",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/01/uk-home-care-supplier-allegedly-hacked-patient-data-leaked/",
+   "time": "2026-12-01T14:11:58Z",
+   "cat": "db",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "Fr: Bordeaux Hospital Confirms Patient-Record Data Stolen in Cyberattack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/01/fr-bordeaux-hospital-confirms-patient-record-data-stolen-in-cyberattack/",
+   "time": "2026-12-01T12:56:34Z",
+   "cat": "db"
+  },
+  {
+   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+   "time": "2026-12-01T12:36:27Z",
+   "cat": "ai"
+  },
+  {
+   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "time": "2026-12-01T10:23:27Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "time": "2026-12-01T06:26:48Z",
+   "cat": "ai",
+   "cc": "CA",
+   "country": "Canada",
+   "lat": 56.1,
+   "lon": -106.3
+  },
+  {
+   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+   "time": "2026-12-01T06:20:22Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+   "time": "2026-12-01T05:10:24Z",
+   "cat": "cloud",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "time": "2026-12-01T02:29:47Z",
+   "cat": "ai"
+  },
+  {
+   "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "time": "2026-11-30T16:02:56Z",
+   "cat": "cloud",
+   "cc": "CA",
+   "country": "Canada",
+   "lat": 56.1,
+   "lon": -106.3
+  },
+  {
+   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+   "time": "2026-11-30T12:04:14Z",
+   "cat": "ai",
+   "cc": "CN",
+   "country": "China",
+   "lat": 35.9,
+   "lon": 104.2
+  },
+  {
+   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+   "time": "2026-11-28T08:08:11Z",
+   "cat": "cloud",
+   "cc": "CH",
+   "country": "Switzerland",
+   "lat": 46.8,
+   "lon": 8.2
+  },
+  {
+   "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+   "time": "2026-11-27T16:36:11Z",
+   "cat": "db",
+   "cc": "CN",
+   "country": "China",
+   "lat": 35.9,
+   "lon": 104.2
+  },
+  {
+   "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
+   "time": "2026-11-27T09:29:30Z",
+   "cat": "cicd"
+  },
+  {
+   "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+   "time": "2026-11-27T06:04:20Z",
+   "cat": "ai",
+   "cc": "CH",
+   "country": "Switzerland",
+   "lat": 46.8,
+   "lon": 8.2
+  }
+ ],
+ "breaches": [
+  {
+   "title": "BreachForums (2026)",
+   "domain": "bf.st",
+   "accounts": 711462,
+   "data": [
+    "Email addresses",
+    "Forum posts",
+    "Passwords",
+    "Private messages",
+    "Usernames"
+   ],
+   "breachDate": "2026-12-01",
+   "added": "2026-12-02T06:50:23Z",
+   "url": "https://haveibeenpwned.com/Breach/BreachForums2026"
+  },
+  {
+   "title": "ARTE",
+   "domain": "arte.tv",
+   "accounts": 576724,
+   "data": [
+    "Email addresses",
+    "Names"
+   ],
+   "breachDate": "2026-11-11",
+   "added": "2026-12-02T05:03:09Z",
+   "url": "https://haveibeenpwned.com/Breach/ARTE"
+  },
+  {
+   "title": "Decathlon",
+   "domain": "decathlon.fr",
+   "accounts": 137535,
+   "data": [
+    "Email addresses",
+    "Names",
+    "Phone numbers",
+    "Physical addresses",
+    "Purchases"
+   ],
+   "breachDate": "2026-11-22",
+   "added": "2026-11-29T23:50:14Z",
+   "url": "https://haveibeenpwned.com/Breach/Decathlon"
+  },
+  {
+   "title": "Bromcom",
+   "domain": "bromcom.com",
+   "accounts": 355051,
+   "data": [
+    "Email addresses"
+   ],
+   "breachDate": "2026-09-06",
+   "added": "2026-11-23T06:36:04Z",
+   "url": "https://haveibeenpwned.com/Breach/Bromcom"
+  },
+  {
+   "title": "Too Lost",
+   "domain": "toolost.com",
+   "accounts": 724323,
+   "data": [
+    "Dates of birth",
+    "Driver's licenses",
+    "Email addresses",
+    "Government issued IDs",
+    "IP addresses"
+   ],
+   "breachDate": "2026-11-02",
+   "added": "2026-11-20T19:17:16Z",
+   "url": "https://haveibeenpwned.com/Breach/TooLost"
+  },
+  {
+   "title": "Careers360",
+   "domain": "careers360.com",
+   "accounts": 3609421,
+   "data": [
+    "Academic records",
+    "Castes",
+    "Email addresses",
+    "Genders",
+    "Names"
+   ],
+   "breachDate": "2026-11-14",
+   "added": "2026-11-20T03:44:54Z",
+   "url": "https://haveibeenpwned.com/Breach/Careers360"
+  },
+  {
+   "title": "CastleRAT",
+   "domain": "",
+   "accounts": 430557,
+   "data": [
+    "Email addresses",
+    "Passwords"
+   ],
+   "breachDate": "2026-11-12",
+   "added": "2026-11-13T05:41:32Z",
+   "url": "https://haveibeenpwned.com/Breach/CastleRAT"
+  },
+  {
+   "title": "YouHack",
+   "domain": "youhack.ru",
+   "accounts": 7160849,
+   "data": [
+    "Email addresses",
+    "IP addresses",
+    "Passwords",
+    "Usernames"
+   ],
+   "breachDate": "2013-05-29",
+   "added": "2026-11-11T07:29:19Z",
+   "url": "https://haveibeenpwned.com/Breach/YouHack"
+  },
+  {
+   "title": "СберСпасибо (SberSpasibo)",
+   "domain": "spasibosberbank.ru",
+   "accounts": 3288711,
+   "data": [
+    "Bank card numbers",
+    "Dates of birth",
+    "Email addresses",
+    "Loyalty program details",
+    "Phone numbers"
+   ],
+   "breachDate": "2023-03-09",
+   "added": "2026-11-11T01:44:58Z",
+   "url": "https://haveibeenpwned.com/Breach/SberSpasibo"
+  },
+  {
+   "title": "Harvard",
+   "domain": "harvard.edu",
+   "accounts": 850537,
+   "data": [
+    "Charitable donations",
+    "Citizenship statuses",
+    "Dates of birth",
+    "Education levels",
+    "Email addresses"
+   ],
+   "breachDate": "2025-11-18",
+   "added": "2026-11-03T07:24:50Z",
+   "url": "https://haveibeenpwned.com/Breach/Harvard"
+  }
+ ],
+ "kev": [
+  {
+   "cve": "CVE-2026-125160",
+   "vendor": "TYPO3",
+   "product": "TYPO3 CMS",
+   "name": "TYPO3 CMS Information Disclosure Vulnerability",
+   "added": "2026-11-30",
+   "due": "2026-12-14",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
+  },
+  {
+   "cve": "CVE-2026-61500",
+   "vendor": "Rejetto",
+   "product": "HTTP File Server (HFS)",
+   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+   "added": "2026-11-30",
+   "due": "2026-12-03",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+  },
+  {
+   "cve": "CVE-2026-120705",
+   "vendor": "OSGeo",
+   "product": "GeoServer",
+   "name": "OSGeo GeoServer XML Injection Vulnerability",
+   "added": "2026-11-27",
+   "due": "2026-11-30",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
+  },
+  {
+   "cve": "CVE-2026-129243",
+   "vendor": "OSGeo",
+   "product": "GeoServer",
+   "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+   "added": "2026-11-27",
+   "due": "2026-11-30",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
+  },
+  {
+   "cve": "CVE-2026-136716",
+   "vendor": "Drupal",
+   "product": "Core",
+   "name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+   "added": "2026-11-27",
+   "due": "2026-11-30",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+  },
+  {
+   "cve": "CVE-2026-103406",
+   "vendor": "Hewlett Packard Enterprise (HPE)",
+   "product": "Juniper Session Smart Conductor and Session Smart Router",
+   "name": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406"
+  },
+  {
+   "cve": "CVE-2026-133469",
+   "vendor": "Vates",
+   "product": "Xen Orchestra",
+   "name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469"
+  },
+  {
+   "cve": "CVE-2025-41450",
+   "vendor": "Danfoss",
+   "product": "AK-SM 800A Series",
+   "name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-12-09",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450"
+  },
+  {
+   "cve": "CVE-2023-25914",
+   "vendor": "Danfoss",
+   "product": "AK-SM 800A Series",
+   "name": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914"
+  },
+  {
+   "cve": "CVE-2023-25915",
+   "vendor": "Danfoss",
+   "product": "AK-SM 800A Series",
+   "name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
+   "added": "2026-11-25",
+   "due": "2026-11-28",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915"
+  }
+ ],
+ "sources": [
+  "BleepingComputer",
+  "The Record",
+  "The Hacker News",
+  "Krebs on Security",
+  "DataBreaches.net",
+  "Have I Been Pwned",
+  "CISA KEV"
+ ],
+ "errors": []
+}
