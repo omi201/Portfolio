@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-03T19:07:45Z",
+ "updated": "2026-12-03T20:00:31Z",
  "incidents": [
+  {
+   "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "time": "2026-12-03T19:21:39Z",
+   "cat": "db"
+  },
   {
    "title": "Thailand confirms cyberattack on Prime Minister’s Office and consular data",
    "source": "DataBreaches.net",
@@ -243,13 +250,6 @@
    "country": "United States",
    "lat": 39.5,
    "lon": -98.4
-  },
-  {
-   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-   "time": "2026-12-01T02:29:47Z",
-   "cat": "ai"
   }
  ],
  "breaches": [
