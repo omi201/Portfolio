@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-03T16:33:20Z",
+ "updated": "2026-12-03T18:58:15Z",
  "incidents": [
+  {
+   "title": "Thailand confirms cyberattack on Prime Minister’s Office and consular data",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/03/thailand-confirms-cyberattack-on-prime-ministers-office-and-consular-data/",
+   "time": "2026-12-03T18:04:46Z",
+   "cat": "db",
+   "cc": "TH",
+   "country": "Thailand",
+   "lat": 15.9,
+   "lon": 100.9
+  },
+  {
+   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "time": "2026-12-03T17:43:10Z",
+   "cat": "identity"
+  },
+  {
+   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "time": "2026-12-03T17:04:49Z",
+   "cat": "ai"
+  },
   {
    "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
    "source": "The Record",
@@ -163,13 +188,6 @@
    "cat": "backup"
   },
   {
-   "title": "PowerSchool Data Breach Lawsuit: Where the Student Data MDL Stands",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/02/powerschool-data-breach-lawsuit-where-the-student-data-mdl-stands/",
-   "time": "2026-12-02T13:59:58Z",
-   "cat": "cloud"
-  },
-  {
    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
@@ -232,28 +250,6 @@
    "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
    "time": "2026-12-01T02:29:47Z",
    "cat": "ai"
-  },
-  {
-   "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-   "time": "2026-11-30T16:02:56Z",
-   "cat": "cloud",
-   "cc": "CA",
-   "country": "Canada",
-   "lat": 56.1,
-   "lon": -106.3
-  },
-  {
-   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-   "time": "2026-11-30T12:04:14Z",
-   "cat": "ai",
-   "cc": "CN",
-   "country": "China",
-   "lat": 35.9,
-   "lon": 104.2
   }
  ],
  "breaches": [
@@ -399,6 +395,16 @@
  ],
  "kev": [
   {
+   "cve": "CVE-2026-87887",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "added": "2026-12-03",
+   "due": "2026-12-17",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
+  },
+  {
    "cve": "CVE-2026-125160",
    "vendor": "TYPO3",
    "product": "TYPO3 CMS",
@@ -487,16 +493,6 @@
    "due": "2026-11-28",
    "ransomware": false,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914"
-  },
-  {
-   "cve": "CVE-2023-25915",
-   "vendor": "Danfoss",
-   "product": "AK-SM 800A Series",
-   "name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915"
   }
  ],
  "sources": [
