@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:00:32Z",
+ "updated": "2026-12-03T23:00:30Z",
  "incidents": [
   {
    "title": "American Bar Association battles AI-powered cyberattack",
@@ -192,13 +192,6 @@
    "cat": "ai"
   },
   {
-   "title": "Foxconn confirms security breach after hackers demand $15 million",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-   "time": "2026-12-02T19:28:48Z",
-   "cat": "db"
-  },
-  {
    "title": "d6 breach hits South African school parent portal, company says",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/02/d6-breach-hits-south-african-school-parent-portal-company-says/",
@@ -254,6 +247,17 @@
    "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
    "time": "2026-12-01T06:20:22Z",
    "cat": "laptop"
+  },
+  {
+   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+   "time": "2026-12-01T05:10:24Z",
+   "cat": "cloud",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
   }
  ],
  "breaches": [
