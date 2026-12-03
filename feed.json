@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-02T21:52:45Z",
+ "updated": "2026-12-03T16:33:20Z",
  "incidents": [
+  {
+   "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+   "source": "The Record",
+   "url": "https://therecord.media/france-cyberattack-bred-breach",
+   "time": "2026-12-03T16:15:00Z",
+   "cat": "db",
+   "cc": "FR",
+   "country": "France",
+   "lat": 46.6,
+   "lon": 2.2
+  },
+  {
+   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "time": "2026-12-03T14:14:17Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+   "time": "2026-12-03T13:30:00Z",
+   "cat": "ai"
+  },
+  {
+   "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+   "source": "The Record",
+   "url": "https://therecord.media/ransomware-united-kingdom-ban",
+   "time": "2026-12-03T13:30:00Z",
+   "cat": "backup",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "UK to Ban Schools, Hospitals from Paying Ransomware Demands",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/03/uk-to-ban-schools-hospitals-from-paying-ransomware-demands/",
+   "time": "2026-12-03T13:14:37Z",
+   "cat": "backup",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "ZA: Information Regulator hits Shoprite with POPIA notice over RansomHouse 2022 data breach",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/03/za-information-regulator-hits-shoprite-with-popia-notice-over-ransomhouse-2022-data-breach/",
+   "time": "2026-12-03T13:14:23Z",
+   "cat": "db",
+   "cc": "ZA",
+   "country": "South Africa",
+   "lat": -30.6,
+   "lon": 22.9
+  },
+  {
+   "title": "UK announces ransomware payment ban for public sector orgs",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+   "time": "2026-12-03T11:33:14Z",
+   "cat": "backup",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "time": "2026-12-03T09:08:34Z",
+   "cat": "db"
+  },
+  {
+   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "time": "2026-12-03T08:56:46Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+   "time": "2026-12-03T05:44:47Z",
+   "cat": "db",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "Daixin starts to leak data from Florida hospice and home health care network breach (1)",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/",
+   "time": "2026-12-03T03:05:09Z",
+   "cat": "backup"
+  },
+  {
+   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+   "time": "2026-12-02T22:32:39Z",
+   "cat": "db"
+  },
   {
    "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
    "source": "BleepingComputer",
@@ -23,13 +131,6 @@
    "cat": "db"
   },
   {
-   "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
-   "source": "The Record",
-   "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-   "time": "2026-12-02T18:30:00Z",
-   "cat": "backup"
-  },
-  {
    "title": "pCloud confirms hackers accessed encrypted password vaults",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
@@ -46,17 +147,6 @@
    "country": "South Africa",
    "lat": -30.6,
    "lon": 22.9
-  },
-  {
-   "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
-   "source": "The Record",
-   "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
-   "time": "2026-12-02T15:45:00Z",
-   "cat": "db",
-   "cc": "UA",
-   "country": "Ukraine",
-   "lat": 48.4,
-   "lon": 31.2
   },
   {
    "title": "pCloud says last week’s breach exposed encrypted password vaults",
@@ -80,13 +170,6 @@
    "cat": "cloud"
   },
   {
-   "title": "Cyberattack disrupts payments and permits in East Greenwich, Rhode Island",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/02/cyberattack-disrupts-payments-and-permits-in-east-greenwich-rhode-island/",
-   "time": "2026-12-02T13:59:42Z",
-   "cat": "db"
-  },
-  {
    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
@@ -94,58 +177,11 @@
    "cat": "ai"
   },
   {
-   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "time": "2026-12-01T21:59:05Z",
-   "cat": "ai"
-  },
-  {
-   "title": "UK probes suspected AI-powered cyberattack on pensions department",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-   "time": "2026-12-01T19:59:41Z",
-   "cat": "ai",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
-  },
-  {
-   "title": "Canada says AI-driven attack breached its export permit system",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "time": "2026-12-01T18:07:57Z",
-   "cat": "ai",
-   "cc": "CA",
-   "country": "Canada",
-   "lat": 56.1,
-   "lon": -106.3
-  },
-  {
    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
    "time": "2026-12-01T15:40:23Z",
    "cat": "ai"
-  },
-  {
-   "title": "UK: Home care supplier allegedly hacked, patient data leaked",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/01/uk-home-care-supplier-allegedly-hacked-patient-data-leaked/",
-   "time": "2026-12-01T14:11:58Z",
-   "cat": "db",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
-  },
-  {
-   "title": "Fr: Bordeaux Hospital Confirms Patient-Record Data Stolen in Cyberattack",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/01/fr-bordeaux-hospital-confirms-patient-record-data-stolen-in-cyberattack/",
-   "time": "2026-12-01T12:56:34Z",
-   "cat": "db"
   },
   {
    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
@@ -218,46 +254,6 @@
    "country": "China",
    "lat": 35.9,
    "lon": 104.2
-  },
-  {
-   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-   "time": "2026-11-28T08:08:11Z",
-   "cat": "cloud",
-   "cc": "CH",
-   "country": "Switzerland",
-   "lat": 46.8,
-   "lon": 8.2
-  },
-  {
-   "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-   "time": "2026-11-27T16:36:11Z",
-   "cat": "db",
-   "cc": "CN",
-   "country": "China",
-   "lat": 35.9,
-   "lon": 104.2
-  },
-  {
-   "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-   "time": "2026-11-27T09:29:30Z",
-   "cat": "cicd"
-  },
-  {
-   "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-   "time": "2026-11-27T06:04:20Z",
-   "cat": "ai",
-   "cc": "CH",
-   "country": "Switzerland",
-   "lat": 46.8,
-   "lon": 8.2
   }
  ],
  "breaches": [
