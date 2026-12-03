@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-03T21:00:42Z",
+ "updated": "2026-12-03T22:00:32Z",
  "incidents": [
+  {
+   "title": "American Bar Association battles AI-powered cyberattack",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "time": "2026-12-03T21:39:06Z",
+   "cat": "ai",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "HHS’ Office for Civil Rights Settles Ransomware Investigation of Electrostim Medical Services, Inc.",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/03/hhs-office-for-civil-rights-settles-ransomware-investigation-of-electrostim-medical-services-inc/",
+   "time": "2026-12-03T21:16:13Z",
+   "cat": "backup"
+  },
   {
    "title": "The spies left the door open: two years of China-linked espionage commands against at least 23 countries, left readable on GitHub",
    "source": "DataBreaches.net",
@@ -13,7 +31,7 @@
    "lon": 104.2
   },
   {
-   "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+   "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
    "time": "2026-12-03T19:21:39Z",
@@ -29,6 +47,13 @@
    "country": "Thailand",
    "lat": 15.9,
    "lon": 100.9
+  },
+  {
+   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "time": "2026-12-03T17:45:35Z",
+   "cat": "ai"
   },
   {
    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
@@ -174,13 +199,6 @@
    "cat": "db"
   },
   {
-   "title": "pCloud confirms hackers accessed encrypted password vaults",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-   "time": "2026-12-02T16:06:23Z",
-   "cat": "backup"
-  },
-  {
    "title": "d6 breach hits South African school parent portal, company says",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/02/d6-breach-hits-south-african-school-parent-portal-company-says/",
@@ -190,13 +208,6 @@
    "country": "South Africa",
    "lat": -30.6,
    "lon": 22.9
-  },
-  {
-   "title": "pCloud says last week’s breach exposed encrypted password vaults",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/02/pcloud-says-last-weeks-breach-exposed-encrypted-password-vaults/",
-   "time": "2026-12-02T15:20:42Z",
-   "cat": "backup"
   },
   {
    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
@@ -243,17 +254,6 @@
    "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
    "time": "2026-12-01T06:20:22Z",
    "cat": "laptop"
-  },
-  {
-   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-   "time": "2026-12-01T05:10:24Z",
-   "cat": "cloud",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
   }
  ],
  "breaches": [
