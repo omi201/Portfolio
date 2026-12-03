@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-03T20:00:31Z",
+ "updated": "2026-12-03T21:00:42Z",
  "incidents": [
+  {
+   "title": "The spies left the door open: two years of China-linked espionage commands against at least 23 countries, left readable on GitHub",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/03/the-spies-left-the-door-open-two-years-of-china-linked-espionage-commands-against-at-least-23-countries-left-readable-on-github/",
+   "time": "2026-12-03T20:28:30Z",
+   "cat": "cicd",
+   "cc": "CN",
+   "country": "China",
+   "lat": 35.9,
+   "lon": 104.2
+  },
   {
    "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
    "source": "BleepingComputer",
@@ -185,13 +196,6 @@
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/02/pcloud-says-last-weeks-breach-exposed-encrypted-password-vaults/",
    "time": "2026-12-02T15:20:42Z",
-   "cat": "backup"
-  },
-  {
-   "title": "LA: Green Clinic issues public notice on cyberattack; historical patient records remain unavailable",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/02/la-green-clinic-issues-public-notice-on-cyberattack-historical-patient-records-remain-unavailable/",
-   "time": "2026-12-02T14:00:32Z",
    "cat": "backup"
   },
   {
