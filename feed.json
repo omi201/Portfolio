@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-04T19:00:30Z",
+ "updated": "2026-12-04T20:00:31Z",
  "incidents": [
+  {
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "time": "2026-12-04T19:18:19Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "Privacy Commissioner of Canada receives commitment from Meta to improve how it addresses Canadians’ concerns related to hacked or disabled accounts",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/04/privacy-commissioner-of-canada-receives-commitment-from-meta-to-improve-how-it-addresses-canadians-concerns-related-to-hacked-or-disabled-accounts/",
+   "time": "2026-12-04T18:53:29Z",
+   "cat": "db",
+   "cc": "CA",
+   "country": "Canada",
+   "lat": 56.1,
+   "lon": -106.3
+  },
   {
    "title": "DoorDash says AI tools used to steal user data",
    "source": "The Record",
@@ -231,29 +249,11 @@
    "cat": "ai"
   },
   {
-   "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-   "time": "2026-12-03T14:14:17Z",
-   "cat": "laptop"
-  },
-  {
    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
    "time": "2026-12-03T08:56:46Z",
    "cat": "ai"
-  },
-  {
-   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-   "time": "2026-12-03T05:44:47Z",
-   "cat": "db",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
   }
  ],
  "breaches": [
