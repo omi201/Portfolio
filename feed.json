@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-04T14:00:35Z",
+ "updated": "2026-12-04T15:00:37Z",
  "incidents": [
+  {
+   "title": "PowerSchool Breach Puts Subcontractor Security in Focus",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/04/powerschool-breach-puts-subcontractor-security-in-focus/",
+   "time": "2026-12-04T14:29:51Z",
+   "cat": "db"
+  },
+  {
+   "title": "Iran-linked hackers steal US inmate data across multiple states, send bomb threats to jails",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/04/iran-linked-hackers-steal-us-inmate-data-across-multiple-states-send-bomb-threats-to-jails/",
+   "time": "2026-12-04T14:26:01Z",
+   "cat": "db"
+  },
+  {
+   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "time": "2026-12-04T14:15:23Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/04/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack/",
+   "time": "2026-12-04T13:55:08Z",
+   "cat": "ai"
+  },
+  {
+   "title": "AU: Monash IVF cyberattack exposes sensitive patient data, risks financial data theft",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/04/au-monash-ivf-cyberattack-exposes-sensitive-patient-data-risks-financial-data-theft/",
+   "time": "2026-12-04T13:54:49Z",
+   "cat": "identity",
+   "cc": "AU",
+   "country": "Australia",
+   "lat": -25.3,
+   "lon": 133.8
+  },
   {
    "title": "Roche activates security measures after alleged cyber attack",
    "source": "DataBreaches.net",
@@ -171,17 +210,6 @@
    "cat": "ai"
   },
   {
-   "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
-   "source": "The Record",
-   "url": "https://therecord.media/france-cyberattack-bred-breach",
-   "time": "2026-12-03T16:15:00Z",
-   "cat": "db",
-   "cc": "FR",
-   "country": "France",
-   "lat": 46.6,
-   "lon": 2.2
-  },
-  {
    "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
@@ -205,17 +233,6 @@
    "country": "United Kingdom",
    "lat": 54.0,
    "lon": -2.5
-  },
-  {
-   "title": "ZA: Information Regulator hits Shoprite with POPIA notice over RansomHouse 2022 data breach",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/03/za-information-regulator-hits-shoprite-with-popia-notice-over-ransomhouse-2022-data-breach/",
-   "time": "2026-12-03T13:14:23Z",
-   "cat": "db",
-   "cc": "ZA",
-   "country": "South Africa",
-   "lat": -30.6,
-   "lon": 22.9
   },
   {
    "title": "UK announces ransomware payment ban for public sector orgs",
@@ -245,27 +262,6 @@
    "country": "United States",
    "lat": 39.5,
    "lon": -98.4
-  },
-  {
-   "title": "Daixin starts to leak data from Florida hospice and home health care network breach (1)",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/",
-   "time": "2026-12-03T03:05:09Z",
-   "cat": "backup"
-  },
-  {
-   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-   "time": "2026-12-02T06:22:12Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-   "time": "2026-12-01T15:40:23Z",
-   "cat": "ai"
   }
  ],
  "breaches": [
