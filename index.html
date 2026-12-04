@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://docs.google.com https://cdn.jsdelivr.net; form-action https://docs.google.com; base-uri 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net/npm/three@0.160.0/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://docs.google.com; form-action https://docs.google.com; base-uri 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Saumya Desai · Security engineer · A flight from Ahmedabad to Toronto</title>
 <meta name="description" content="Saumya Desai, lead security engineer in Toronto. Cloud, application and AI security, DevSecOps and incident response. A short film, then the full portfolio.">
@@ -20,7 +20,7 @@
 /* DIRECTION  a short film first (golden Ahmedabad → job islands in the sky → Toronto sunrise), then a calm paper portfolio.
    READABILITY every word sits on its own panel: ink on paper, or cream on near-black. Nothing floats on the sky.
    MOTION     scroll is the timeline and is smoothed; reduced motion jumps straight to each frame. */
-:root{--paper:#f6efe3;--paper2:#fffaf2;--ink:#15141a;--muted:#5c5852;--soft:#8f8a82;--line:#e5dccd;--red:#d7261e;--deep:#0d0c0f;
+:root{--paper:#f6efe3;--paper2:#fffaf2;--ink:#15141a;--muted:#5c5852;--soft:#6b665e;--line:#e5dccd;--red:#d7261e;--deep:#0d0c0f;
   --serif:'Instrument Serif',Georgia,serif;--sans:Inter,system-ui,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,monospace;--ease:cubic-bezier(.22,1,.36,1)}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html{background:#e9c9a2}
@@ -61,14 +61,14 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .off .chrome .tc{display:none}
 
 /* scrubber with chapter ticks */
-.scrub{position:fixed;left:24px;right:24px;bottom:calc(max(7vh,48px) / 2 - 9px);z-index:20;height:18px;transition:opacity .5s}
+.scrub{position:fixed;left:24px;right:24px;bottom:calc(max(7vh,48px) / 2 - 9px);z-index:20;height:18px;transition:opacity .5s,visibility 0s}
 .scrub .rail{position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(246,239,227,.25)}
 .scrub .fill{position:absolute;left:0;right:0;top:calc(50% - 1px);height:3px;background:#f6efe3;transform-origin:left;transform:scaleX(var(--p,0))}
 .scrub a{position:absolute;top:0;transform:translateX(-50%);width:22px;height:18px;display:grid;place-items:center}
 .scrub a i{width:7px;height:7px;border-radius:50%;background:#f6efe3;box-shadow:0 0 0 3px var(--deep)}
 .scrub a span{position:absolute;bottom:22px;font:600 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#f6efe3;white-space:nowrap;opacity:0;transition:opacity .2s;background:var(--deep);padding:3px 8px;border-radius:6px}
 .scrub a:hover span,.scrub a:focus-visible span{opacity:1}
-.off .scrub{opacity:0;pointer-events:none}
+.off .scrub{opacity:0;visibility:hidden;transition:opacity .5s,visibility 0s .5s}
 
 /* ---------- overlays: storybook paper, torn edges, ink on cream ---------- */
 .ov{position:fixed;z-index:8;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .5s var(--ease),transform .7s var(--ease),visibility 0s .5s}
@@ -283,12 +283,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <a class="chip" href="#work"><span class="lbl">Skip to </span>Portfolio ↓</a>
   <button class="chip solid" type="button" data-print>Résumé</button>
 </header>
-<div class="scrub" id="scrub" aria-label="Film chapters"><div class="rail"></div><div class="fill"></div></div>
+<div class="scrub" id="scrub" role="group" aria-label="Film chapters"><div class="rail"></div><div class="fill"></div></div>
 
 <div id="load" role="status"><div class="in"><b>Ahmedabad, 2016</b><span>Loading the film</span><div class="bar2"><i></i></div></div></div>
 
 <main>
-  <div id="film" aria-label="A short film: from Ahmedabad to Toronto">
+  <div id="film" role="region" aria-label="A short film: from Ahmedabad to Toronto">
     <span id="top"></span>
     <div class="ov title torn" data-in="-1" data-out=".045">
       <div class="paper">
@@ -336,7 +336,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <div class="head rv"><div><div class="eye">04 · Live</div><h2>Security <em>wire</em></h2></div><p>Real incidents from around the world, refreshed every day by a small robot in this site's repository.</p></div>
         <div class="card wire rv">
           <div class="top"><b><i></i>Live wire</b><span id="w-upd">Connecting…</span><div class="flt" id="w-flt" role="group" aria-label="Filter"></div></div>
-          <div class="msgs" id="w-msgs" aria-live="polite"></div>
+          <div class="msgs" id="w-msgs"></div>
           <button class="more" type="button" id="w-more" hidden>Show more</button>
           <div class="foot">Headlines link to BleepingComputer, The Record, The Hacker News, Krebs on Security and DataBreaches.net. Breach data from <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Have I Been Pwned</a> (CC BY 4.0). Exploited vulnerabilities from the <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener noreferrer">CISA KEV catalog</a>.</div>
         </div>
@@ -353,7 +353,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <div class="rv">
           <div class="eye">06 · Contact</div>
           <div class="head" style="margin:8px 0 0"><h2>Let's <em>talk</em></h2></div>
-          <p style="color:var(--muted);max-width:40ch">Based in Canada and legally eligible to work here. Open to hybrid or remote work. I reply within a day.</p>
+          <p style="color:var(--muted);max-width:40ch">Based in Canada and legally eligible to work here. Open to Toronto hybrid or remote, and I can start right away. I reply within a day.</p>
           <div class="links">
             <a href="https://www.linkedin.com/in/saumyadesai" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
             <a href="https://github.com/omi201" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
@@ -587,7 +587,6 @@ function h(tag, props, ...kids) {
 }
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const fmt = (ym) => { const [y, m] = ym.split("-").map(Number); return `${MONTHS[m - 1]} ${y}`; };
-const focus = "all", hotFirst = (a) => a.slice();
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const JOB = Object.fromEntries(DATA.jobs.map(j => [j.id, j]));
 
@@ -626,14 +625,18 @@ const filmSpan = () => film.offsetHeight - innerHeight;
 function jumpTo(p) { scrollTo({ top: film.offsetTop + p * filmSpan(), behavior: reduce ? "auto" : "smooth" }); }
 
 /* called every frame by the 3D world with the smoothed film position */
-let lastOff = null;
+let lastOff = null, lastCur = -1;
+const scrub = $("#scrub"), tc = $("#tc");
 window.onFilm = (cur) => {
   window.__worldStarted = true;
-  ovs.forEach(o => o.el.classList.toggle("on", cur >= o.a && cur < o.b));
-  $("#scrub").style.setProperty("--p", cur.toFixed(4));
-  const s = Math.round(cur * 128); $("#tc").textContent = `00:${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
   const off = scrollY > film.offsetTop + filmSpan() + innerHeight * .15;
   if (off !== lastOff) { document.documentElement.classList.toggle("off", off); lastOff = off; }
+  if (cur === lastCur) return;                 // called every frame; touch the page only when the film moved
+  lastCur = cur;
+  ovs.forEach(o => o.el.classList.toggle("on", cur >= o.a && cur < o.b));
+  scrub.style.setProperty("--p", cur.toFixed(4));
+  const s = Math.round(cur * 128), t = `00:${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+  if (tc.textContent !== t) tc.textContent = t;
 };
 window.onCut = (n, x, y) => {
   $("#cuts").textContent = n;
@@ -723,14 +726,14 @@ const GFORM = { action: "https://docs.google.com/forms/d/e/1FAIpQLSfxt8LOfOO3Gaz
 (function contact() {
   const form = $("#contact-form"), status = $("#f-status"), send = $("#f-send"); let last = 0;
   const say = (cls, ...k) => { status.textContent = ""; status.append(h("div", { class: cls }, ...k)); };
-  form.addEventListener("input", e => { e.target.closest(".field")?.classList.remove("invalid"); });
+  form.addEventListener("input", e => { e.target.closest(".field")?.classList.remove("invalid"); e.target.removeAttribute("aria-invalid"); });
   form.addEventListener("submit", async e => {
     e.preventDefault();
     const name = $("#f-name").value.trim(), email = $("#f-email").value.trim(), msg = $("#f-msg").value.trim(), bad = [];
     if (!name) bad.push(["#f-name", "your name"]);
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) bad.push(["#f-email", "a valid email"]);
     if (msg.length < 2) bad.push(["#f-msg", "a message"]);
-    if (bad.length) { bad.forEach(([s]) => $(s).closest(".field").classList.add("invalid")); say("bad", "Please add " + bad.map(b => b[1]).join(", ") + "."); $(bad[0][0]).focus(); return; }
+    if (bad.length) { bad.forEach(([s]) => { $(s).closest(".field").classList.add("invalid"); $(s).setAttribute("aria-invalid", "true"); }); say("bad", "Please add " + bad.map(b => b[1]).join(", ") + "."); $(bad[0][0]).focus(); return; }
     if (form.website.value) { say("ok", "Thanks. Message received."); form.reset(); return; }
     if (Date.now() - last < 20000) { say("bad", "You just sent one. Give it a few seconds."); return; }
     send.disabled = true; send.textContent = "Sending…";
@@ -742,14 +745,14 @@ const GFORM = { action: "https://docs.google.com/forms/d/e/1FAIpQLSfxt8LOfOO3Gaz
       last = Date.now(); form.reset();
       say("ok", `Thanks, ${name.split(" ")[0]}. Sent. If you don't hear back within two days, message me on LinkedIn.`);
     } catch {
-      say("bad", "Couldn't send right now. Your message is still in the box. You can also reach me on ", h("a", { href: "https://www.linkedin.com/in/saumyadesai", target: "_blank", rel: "noopener noreferrer", text: "LinkedIn" }), ".");
+      say("bad", "Couldn't send right now. Your message is still in the box. You can also reach me on ", h("a", { href: "https://www." + DATA.linkedin, target: "_blank", rel: "noopener noreferrer", text: "LinkedIn" }), ".");
     } finally { clearTimeout(t); send.disabled = false; send.textContent = "Send message"; }
   });
 })();
 </script>
 <script>
 function buildPrint() {
-  const f = DATA.focus[focus], box = $("#print-resume"); box.textContent = "";
+  const f = DATA.focus.all, box = $("#print-resume"); box.textContent = "";
   const contact = [DATA.location, DATA.phone, DATA.emailParts.join("@"), DATA.linkedin, DATA.github, DATA.site].filter(Boolean).join("  |  ");
   const active = DATA.certs.filter(c => c.status === "active");
   box.append(...[
@@ -757,14 +760,14 @@ function buildPrint() {
     h("div", { class: "p-contact", text: contact }), h("div", { class: "p-avail", text: DATA.availability }),
     h("h2", { text: "Professional Summary" }),
     h("p", { text: `${f.summary} In tech since ${DATA.sinceYear}. Active certifications: ${active.map(c => c.short).join(", ")}.` }),
-    h("p", { style: "margin-top:4pt" }, h("b", { text: "Core: " }), hotFirst(DATA.domains).map(d => d.name).join(" · ")),
+    h("p", { style: "margin-top:4pt" }, h("b", { text: "Core: " }), DATA.domains.map(d => d.name).join(" · ")),
     h("h2", { text: "Work Experience" }),
     DATA.jobs.map(j => h("div", { class: "p-job" },
       h("div", { class: "p-row" }, h("b", { text: `${j.title} — ${j.company}` }), h("span", { text: `${fmt(j.start)} – ${j.end ? fmt(j.end) : "Present"} · ${j.where}` })),
       j.clients ? h("div", { class: "p-cl", text: j.clients }) : null,
-      h("ul", null, hotFirst(j.bullets).slice(0, 5).map(b => h("li", { text: b.t }))))),
+      h("ul", null, j.bullets.slice(0, 5).map(b => h("li", { text: b.t }))))),
     h("h2", { text: "Projects" }),
-    hotFirst(DATA.projects.filter(p => !p.internal)).slice(0, 3).map(p => h("p", { class: "p-proj" }, h("b", { text: p.name + " — " }), p.text + (p.url ? " " + p.url.replace("https://", "") : ""))),
+    DATA.projects.filter(p => !p.internal).slice(0, 3).map(p => h("p", { class: "p-proj" }, h("b", { text: p.name + " — " }), p.text + (p.url ? " " + p.url.replace("https://", "") : ""))),
     h("h2", { text: "Technical Skills" }),
     h("table", null, h("tbody", null, DATA.toolbox.map(([k, v]) => h("tr", null, h("td", { text: k }), h("td", { text: v }))))),
     h("h2", { text: "Certifications" }),
@@ -774,19 +777,17 @@ function buildPrint() {
     h("h2", { text: "Education" }), h("p", { text: DATA.education.map(([a, b]) => `${a}: ${b}`).join(" · ") })
   ].flat().filter(Boolean));
 }
-function printResume(e) { if (e) e.preventDefault(); buildPrint(); const t = document.title; document.title = "Saumya_Desai_Resume" + (focus === "all" ? "" : "_" + focus); print(); setTimeout(() => document.title = t, 800); }
-$$("[data-print]").forEach(b => b.addEventListener("click", printResume));
-addEventListener("beforeprint", buildPrint);
-
 function printResume(e) { if (e) e.preventDefault(); buildPrint(); const t = document.title; document.title = "Saumya_Desai_Resume"; print(); setTimeout(() => document.title = t, 800); }
 $$("[data-print]").forEach(b => b.addEventListener("click", printResume));
 addEventListener("beforeprint", buildPrint);
+
 </script>
 <script type="module">
 import * as T from "three";
 try { main(); } catch (err) { console.error(err); window.noGL && window.noGL(); }
 
 function main() {
+if (document.documentElement.classList.contains("nogl")) return;
 const canvas = document.getElementById("gl");
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const mobile = matchMedia("(max-width:760px)").matches || (navigator.hardwareConcurrency || 8) <= 4;
@@ -1311,7 +1312,8 @@ function frame(now) {
       if (kt.cut) { kt.vy -= dt * 4; kt.x += kt.vx * dt; kt.y += kt.vy * dt; kt.ph += kt.spin * dt; if (kt.y < -5) kt.y = -60; }
       e3.set(Math.sin(t * kt.sp + kt.ph) * .22, Math.sin(t * .5 + kt.ph) * .5, Math.cos(t * kt.sp * 1.3 + kt.ph) * .25 + (kt.cut ? kt.ph * 2 : 0)); q.setFromEuler(e3);
       m4.compose(p3.set(kt.x, kt.y, kt.z), q, s3.setScalar(kt.s)); kim.setMatrixAt(i, m4);
-      strPos.set([kt.x, kt.y - kt.s, kt.z, kt.cut ? kt.x : kt.ax, kt.cut ? kt.y - kt.s - 3 : kt.ay, kt.cut ? kt.z : kt.az], i * 6); });
+      const o = i * 6; strPos[o] = kt.x; strPos[o + 1] = kt.y - kt.s; strPos[o + 2] = kt.z;
+      strPos[o + 3] = kt.cut ? kt.x : kt.ax; strPos[o + 4] = kt.cut ? kt.y - kt.s - 3 : kt.ay; strPos[o + 5] = kt.cut ? kt.z : kt.az; });
     kim.instanceMatrix.needsUpdate = true; strings.geometry.attributes.position.needsUpdate = true;
     birdState.forEach((b, i) => { const a = t * b.sp + b.ph; e3.set(0, -a + (b.sp > 0 ? Math.PI : 0), Math.sin(a * 2) * .3); q.setFromEuler(e3); m4.compose(p3.set(b.c.x + Math.cos(a) * b.r, b.h + Math.sin(a * 1.7) * 1.5, b.c.z + Math.sin(a) * b.r), q, s3.set(1, .6 + Math.abs(Math.sin(t * 10 + i)) * .8, 1)); birds.setMatrixAt(i, m4); });
     birds.instanceMatrix.needsUpdate = true;
@@ -1350,7 +1352,6 @@ function frame(now) {
   window.onFilm(p);
   if (first) { first = false; document.getElementById("load").classList.add("gone"); }
 }
-window.__info = () => ({ hero: hero.position.toArray().map(Math.round), cam: cam.position.toArray().map(Math.round), calls: R.info.render.calls, tris: R.info.render.triangles, lights: (() => { let n = 0; scene.traverse(o => { if (o.isLight) n++; }); return n; })() });
 R.compile(scene, cam);
 requestAnimationFrame(frame);
 }
