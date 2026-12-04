@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-04T04:00:36Z",
+ "updated": "2026-12-04T05:00:28Z",
  "incidents": [
+  {
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "time": "2026-12-04T04:19:14Z",
+   "cat": "laptop",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
   {
    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
    "source": "BleepingComputer",
@@ -247,17 +258,6 @@
    "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
    "time": "2026-12-01T06:20:22Z",
    "cat": "laptop"
-  },
-  {
-   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-   "time": "2026-12-01T05:10:24Z",
-   "cat": "cloud",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
   }
  ],
  "breaches": [
