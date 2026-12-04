@@ -2,7 +2,7 @@
 """
 Live threat wire for the portfolio.
 
-Runs hourly in GitHub Actions and writes feed.json next to index.html:
+Runs everyday in GitHub Actions and writes feed.json next to index.html:
   - incidents: recent hack / breach / ransomware headlines from trusted security news (headline + link only)
   - breaches:  newest breaches added to Have I Been Pwned (CC BY 4.0, attributed on the site)
   - kev:       newest entries in CISA's Known Exploited Vulnerabilities catalog
