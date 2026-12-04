@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-04T12:00:33Z",
+ "updated": "2026-12-04T13:00:32Z",
  "incidents": [
+  {
+   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+   "time": "2026-12-04T12:02:04Z",
+   "cat": "cicd"
+  },
   {
    "title": "Hackers now exploiting critical Veeam flaws patched in August",
    "source": "BleepingComputer",
@@ -258,13 +265,6 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
    "time": "2026-12-01T15:40:23Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "time": "2026-12-01T12:36:27Z",
    "cat": "ai"
   }
  ],
