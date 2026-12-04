@@ -2,7 +2,7 @@ name: Live threat wire
 
 on:
   schedule:
-    - cron: "23 * * * *"   # every hour, at :23
+    - cron: "23 11 * * *"   # once a day, 11:23 UTC
   workflow_dispatch:        # "Run workflow" button for a manual refresh
 
 permissions:
