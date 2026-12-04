@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-04T13:00:32Z",
+ "updated": "2026-12-04T14:00:35Z",
  "incidents": [
+  {
+   "title": "Roche activates security measures after alleged cyber attack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/04/roche-activates-security-measures-after-alleged-cyber-attack/",
+   "time": "2026-12-04T13:19:49Z",
+   "cat": "db",
+   "cc": "CH",
+   "country": "Switzerland",
+   "lat": 46.8,
+   "lon": 8.2
+  },
+  {
+   "title": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
+   "source": "The Record",
+   "url": "https://therecord.media/china-hackers-russia-belarus",
+   "time": "2026-12-04T13:15:00Z",
+   "cat": "db",
+   "cc": "RU",
+   "country": "Russia",
+   "lat": 61.5,
+   "lon": 105.3
+  },
+  {
+   "title": "OpenEMR healthcare software bugs exploited for credential theft",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "time": "2026-12-04T13:05:24Z",
+   "cat": "cicd"
+  },
   {
    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
    "source": "The Hacker News",
@@ -167,17 +196,6 @@
    "cat": "ai"
   },
   {
-   "title": "UK moves forward on ransomware ban, waters down reporting requirements",
-   "source": "The Record",
-   "url": "https://therecord.media/ransomware-united-kingdom-ban",
-   "time": "2026-12-03T13:30:00Z",
-   "cat": "backup",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
-  },
-  {
    "title": "UK to Ban Schools, Hospitals from Paying Ransomware Demands",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/03/uk-to-ban-schools-hospitals-from-paying-ransomware-demands/",
@@ -211,13 +229,6 @@
    "lon": -2.5
   },
   {
-   "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-   "time": "2026-12-03T09:08:34Z",
-   "cat": "db"
-  },
-  {
    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
@@ -241,17 +252,6 @@
    "url": "https://databreaches.net/2026/12/02/daixin-starts-to-leak-data-from-florida-hospice-and-home-health-care-network-breach/",
    "time": "2026-12-03T03:05:09Z",
    "cat": "backup"
-  },
-  {
-   "title": "d6 breach hits South African school parent portal, company says",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/02/d6-breach-hits-south-african-school-parent-portal-company-says/",
-   "time": "2026-12-02T16:05:32Z",
-   "cat": "db",
-   "cc": "ZA",
-   "country": "South Africa",
-   "lat": -30.6,
-   "lon": 22.9
   },
   {
    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
