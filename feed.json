@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-04T15:00:37Z",
+ "updated": "2026-12-04T16:00:34Z",
  "incidents": [
+  {
+   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "time": "2026-12-04T15:00:10Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Texas investigating cyberattack on state environmental agency",
+   "source": "The Record",
+   "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+   "time": "2026-12-04T15:00:00Z",
+   "cat": "db"
+  },
   {
    "title": "PowerSchool Breach Puts Subcontractor Security in Focus",
    "source": "DataBreaches.net",
@@ -235,33 +249,11 @@
    "lon": -2.5
   },
   {
-   "title": "UK announces ransomware payment ban for public sector orgs",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-   "time": "2026-12-03T11:33:14Z",
-   "cat": "backup",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
-  },
-  {
    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
    "time": "2026-12-03T08:56:46Z",
    "cat": "ai"
-  },
-  {
-   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-   "time": "2026-12-03T05:44:47Z",
-   "cat": "db",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
   }
  ],
  "breaches": [
