@@ -2,7 +2,7 @@
 """
 Live threat wire for the portfolio.
 
-Runs everyday in GitHub Actions and writes feed.json next to index.html:
+Runs daily in GitHub Actions and writes feed.json next to index.html:
   - incidents: recent hack / breach / ransomware headlines from trusted security news (headline + link only)
   - breaches:  newest breaches added to Have I Been Pwned (CC BY 4.0, attributed on the site)
   - kev:       newest entries in CISA's Known Exploited Vulnerabilities catalog
@@ -266,16 +266,19 @@ def main():
         unique.append(it)
     incidents = unique[:30]
 
+    fresh = bool(incidents)   # did any source answer this run? old data doesn't count
     try:
         breaches = read_hibp()
+        fresh = True
     except Exception as e:
         breaches, errors = old.get("breaches", []), errors + [f"HIBP: {e.__class__.__name__}"]
     try:
         kev = read_kev()
+        fresh = True
     except Exception as e:
         kev, errors = old.get("kev", []), errors + [f"CISA KEV: {e.__class__.__name__}"]
 
-    if not incidents and not breaches and not kev:
+    if not fresh:
         print("All sources failed; keeping previous feed.json", errors, file=sys.stderr)
         return 0
     if not incidents:
