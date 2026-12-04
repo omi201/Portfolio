@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-04T16:00:34Z",
+ "updated": "2026-12-04T17:00:32Z",
  "incidents": [
+  {
+   "title": "DoorDash says AI tools used to steal user data",
+   "source": "The Record",
+   "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+   "time": "2026-12-04T16:47:00Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "time": "2026-12-04T16:16:11Z",
+   "cat": "identity",
+   "cc": "RU",
+   "country": "Russia",
+   "lat": 61.5,
+   "lon": 105.3
+  },
   {
    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
    "source": "BleepingComputer",
@@ -235,24 +253,6 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
    "time": "2026-12-03T13:30:00Z",
-   "cat": "ai"
-  },
-  {
-   "title": "UK to Ban Schools, Hospitals from Paying Ransomware Demands",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/03/uk-to-ban-schools-hospitals-from-paying-ransomware-demands/",
-   "time": "2026-12-03T13:14:37Z",
-   "cat": "backup",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
-  },
-  {
-   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-   "time": "2026-12-03T08:56:46Z",
    "cat": "ai"
   }
  ],
