@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:00:30Z",
+ "updated": "2026-12-04T00:00:30Z",
  "incidents": [
   {
    "title": "American Bar Association battles AI-powered cyberattack",
@@ -262,6 +262,21 @@
  ],
  "breaches": [
   {
+   "title": "LifeStance",
+   "domain": "lifestance.com",
+   "accounts": 1683676,
+   "data": [
+    "Appointments",
+    "Customer feedback",
+    "Email addresses",
+    "Health insurance information",
+    "Names"
+   ],
+   "breachDate": "2026-12-01",
+   "added": "2026-12-02T20:04:17Z",
+   "url": "https://haveibeenpwned.com/Breach/LifeStance"
+  },
+  {
    "title": "BreachForums (2026)",
    "domain": "bf.st",
    "accounts": 711462,
@@ -384,21 +399,6 @@
    "breachDate": "2023-03-09",
    "added": "2026-11-11T01:44:58Z",
    "url": "https://haveibeenpwned.com/Breach/SberSpasibo"
-  },
-  {
-   "title": "Harvard",
-   "domain": "harvard.edu",
-   "accounts": 850537,
-   "data": [
-    "Charitable donations",
-    "Citizenship statuses",
-    "Dates of birth",
-    "Education levels",
-    "Email addresses"
-   ],
-   "breachDate": "2025-11-18",
-   "added": "2026-11-03T07:24:50Z",
-   "url": "https://haveibeenpwned.com/Breach/Harvard"
   }
  ],
  "kev": [
