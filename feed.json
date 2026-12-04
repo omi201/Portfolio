@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:00:32Z",
+ "updated": "2026-12-04T18:00:31Z",
  "incidents": [
   {
    "title": "DoorDash says AI tools used to steal user data",
@@ -82,17 +82,6 @@
    "country": "Switzerland",
    "lat": 46.8,
    "lon": 8.2
-  },
-  {
-   "title": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
-   "source": "The Record",
-   "url": "https://therecord.media/china-hackers-russia-belarus",
-   "time": "2026-12-04T13:15:00Z",
-   "cat": "db",
-   "cc": "RU",
-   "country": "Russia",
-   "lat": 61.5,
-   "lon": 105.3
   },
   {
    "title": "OpenEMR healthcare software bugs exploited for credential theft",
@@ -253,6 +242,13 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
    "time": "2026-12-03T13:30:00Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "time": "2026-12-03T08:56:46Z",
    "cat": "ai"
   }
  ],
