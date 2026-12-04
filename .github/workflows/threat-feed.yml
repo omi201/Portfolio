@@ -2,7 +2,7 @@ name: Live threat wire
 
 on:
   schedule:
-    - cron: "23 11 * * *"   # once a day, 11:23 UTC
+    - cron: "23 11 * * *"   # once a day, 11:23 UTC (6:23 am Toronto)
   workflow_dispatch:        # "Run workflow" button for a manual refresh
 
 permissions:
@@ -23,6 +23,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: Self-test the fetcher (offline, fake sources)
+        run: python scripts/test_fetch_feed.py
 
       - name: Fetch the latest incidents, breaches and exploited vulnerabilities
         run: python scripts/fetch_feed.py
