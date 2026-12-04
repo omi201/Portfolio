@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-04T08:00:38Z",
+ "updated": "2026-12-04T09:00:30Z",
  "incidents": [
+  {
+   "title": "Woolworths discloses data breach affecting 14 million Australians",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "time": "2026-12-04T08:38:40Z",
+   "cat": "db",
+   "cc": "AU",
+   "country": "Australia",
+   "lat": -25.3,
+   "lon": 133.8
+  },
   {
    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
    "source": "BleepingComputer",
@@ -219,13 +230,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
    "time": "2026-12-02T22:32:39Z",
    "cat": "db"
-  },
-  {
-   "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-   "time": "2026-12-02T21:06:22Z",
-   "cat": "ai"
   },
   {
    "title": "d6 breach hits South African school parent portal, company says",
