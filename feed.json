@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-04T09:12:24Z",
+ "updated": "2026-12-04T10:00:32Z",
  "incidents": [
   {
-   "title": "Woolworths discloses data breach affecting 14 million Australians",
+   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
    "time": "2026-12-04T08:38:40Z",
@@ -225,13 +225,6 @@
    "cat": "backup"
   },
   {
-   "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-   "time": "2026-12-02T22:32:39Z",
-   "cat": "db"
-  },
-  {
    "title": "d6 breach hits South African school parent portal, company says",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/02/d6-breach-hits-south-african-school-parent-portal-company-says/",
@@ -261,6 +254,13 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
    "time": "2026-12-01T12:36:27Z",
+   "cat": "ai"
+  },
+  {
+   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+   "time": "2026-12-01T10:23:27Z",
    "cat": "ai"
   }
  ],
