@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-04T07:00:30Z",
+ "updated": "2026-12-04T08:00:38Z",
  "incidents": [
+  {
+   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "time": "2026-12-04T07:37:14Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "time": "2026-12-04T07:26:58Z",
+   "cat": "identity"
+  },
+  {
+   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+   "time": "2026-12-04T07:08:57Z",
+   "cat": "backup",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
   {
    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
    "source": "The Hacker News",
@@ -233,31 +258,6 @@
    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
    "time": "2026-12-01T12:36:27Z",
    "cat": "ai"
-  },
-  {
-   "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-   "time": "2026-12-01T10:23:27Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-   "time": "2026-12-01T06:26:48Z",
-   "cat": "ai",
-   "cc": "CA",
-   "country": "Canada",
-   "lat": 56.1,
-   "lon": -106.3
-  },
-  {
-   "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-   "time": "2026-12-01T06:20:22Z",
-   "cat": "laptop"
   }
  ],
  "breaches": [
