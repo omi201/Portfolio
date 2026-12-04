@@ -333,7 +333,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     </section>
     <section class="s" id="wire">
       <div class="wrap">
-        <div class="head rv"><div><div class="eye">04 · Live</div><h2>Security <em>wire</em></h2></div><p>Real incidents from around the world, refreshed every hour by a small robot in this site's repository.</p></div>
+        <div class="head rv"><div><div class="eye">04 · Live</div><h2>Security <em>wire</em></h2></div><p>Real incidents from around the world, refreshed every day by a small robot in this site's repository.</p></div>
         <div class="card wire rv">
           <div class="top"><b><i></i>Live wire</b><span id="w-upd">Connecting…</span><div class="flt" id="w-flt" role="group" aria-label="Filter"></div></div>
           <div class="msgs" id="w-msgs" aria-live="polite"></div>
@@ -673,7 +673,7 @@ DATA.refs.forEach(r => $("#quotes").append(h("figure", { class: "card quote rv" 
 $("#year").textContent = new Date().getFullYear();
 { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" }); $$(".rv").forEach(el => io.observe(el)); }
 
-/* ============ live security wire (feed.json is written hourly by the GitHub Action) ============ */
+/* ============ live security wire (feed.json is written daily by the GitHub Action) ============ */
 const WIRE = { all: [], filter: "all", shown: 10 };
 const RED = /ransomware|breach|hack|stole|leak|expos|cyberattack|compromis|extort|wiper|data theft|attack/i;
 const POLICY = /\bban\b|\blaws?\b|\bbill\b|regulat|\bfined?\b|sentenc|arrest|charged|guidance|plead|court|lawsuit|settle/i;
@@ -711,7 +711,7 @@ $("#w-more").addEventListener("click", () => { WIRE.shown += 10; renderWire(); }
     if (!all.length) throw new Error("empty");
     WIRE.all = all; renderWire();
     const ut = Date.parse(j.updated);
-    $("#w-upd").textContent = ut ? (Date.now() - ut < 3 * 3600e3 ? `Updated ${ago(ut)} · refreshes hourly` : `Last update ${ago(ut)}`) : "";
+    $("#w-upd").textContent = ut ? (Date.now() - ut < 26 * 3600e3 ? `Updated ${ago(ut)} · refreshes daily` : `Last update ${ago(ut)}`) : "";
   } catch {
     $("#w-upd").textContent = "Offline";
     $("#w-msgs").append(h("div", { class: "empty" }, h("b", { text: "The wire is quiet right now." }), h("br"), "The live feed couldn't be loaded. Check back in a bit."));
