@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-04T20:26:28Z",
+ "updated": "2026-12-05T15:00:30Z",
  "incidents": [
+  {
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "time": "2026-12-05T11:04:59Z",
+   "cat": "cloud",
+   "cc": "CA",
+   "country": "Canada",
+   "lat": 56.1,
+   "lon": -106.3
+  },
+  {
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "time": "2026-12-04T21:56:42Z",
+   "cat": "identity"
+  },
   {
    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
    "source": "BleepingComputer",
@@ -192,42 +210,6 @@
    "lon": -98.4
   },
   {
-   "title": "HHS’ Office for Civil Rights Settles Ransomware Investigation of Electrostim Medical Services, Inc.",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/03/hhs-office-for-civil-rights-settles-ransomware-investigation-of-electrostim-medical-services-inc/",
-   "time": "2026-12-03T21:16:13Z",
-   "cat": "backup"
-  },
-  {
-   "title": "The spies left the door open: two years of China-linked espionage commands against at least 23 countries, left readable on GitHub",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/03/the-spies-left-the-door-open-two-years-of-china-linked-espionage-commands-against-at-least-23-countries-left-readable-on-github/",
-   "time": "2026-12-03T20:28:30Z",
-   "cat": "cicd",
-   "cc": "CN",
-   "country": "China",
-   "lat": 35.9,
-   "lon": 104.2
-  },
-  {
-   "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-   "time": "2026-12-03T19:21:39Z",
-   "cat": "db"
-  },
-  {
-   "title": "Thailand confirms cyberattack on Prime Minister’s Office and consular data",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/03/thailand-confirms-cyberattack-on-prime-ministers-office-and-consular-data/",
-   "time": "2026-12-03T18:04:46Z",
-   "cat": "db",
-   "cc": "TH",
-   "country": "Thailand",
-   "lat": 15.9,
-   "lon": 100.9
-  },
-  {
    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
@@ -253,6 +235,24 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
    "time": "2026-12-03T08:56:46Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+   "time": "2026-12-03T05:44:47Z",
+   "cat": "db",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "time": "2026-12-02T06:22:12Z",
    "cat": "ai"
   }
  ],
