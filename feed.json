@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-05T15:00:30Z",
+ "updated": "2026-12-05T19:25:52Z",
  "incidents": [
+  {
+   "title": "Hong Kong accounting body data breach exposes 110,000 people’s records",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/",
+   "time": "2026-12-05T18:35:57Z",
+   "cat": "identity",
+   "cc": "HK",
+   "country": "Hong Kong",
+   "lat": 22.3,
+   "lon": 114.2
+  },
+  {
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "time": "2026-12-05T17:28:53Z",
+   "cat": "ai",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "time": "2026-12-05T15:05:15Z",
+   "cat": "db"
+  },
   {
    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
    "source": "The Hacker News",
@@ -107,17 +136,6 @@
    "country": "Australia",
    "lat": -25.3,
    "lon": 133.8
-  },
-  {
-   "title": "Roche activates security measures after alleged cyber attack",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/04/roche-activates-security-measures-after-alleged-cyber-attack/",
-   "time": "2026-12-04T13:19:49Z",
-   "cat": "db",
-   "cc": "CH",
-   "country": "Switzerland",
-   "lat": 46.8,
-   "lon": 8.2
   },
   {
    "title": "OpenEMR healthcare software bugs exploited for credential theft",
@@ -235,24 +253,6 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
    "time": "2026-12-03T08:56:46Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-   "time": "2026-12-03T05:44:47Z",
-   "cat": "db",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
-   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-   "time": "2026-12-02T06:22:12Z",
    "cat": "ai"
   }
  ],
