@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-05T19:25:52Z",
+ "updated": "2026-12-06T15:00:29Z",
  "incidents": [
+  {
+   "title": "Medical Practice Network Hit by Ransomware: Data of Up to 225,000 Patients Affected",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/06/medical-practice-network-hit-by-ransomware-data-of-up-to-225000-patients-affected/",
+   "time": "2026-12-06T13:49:56Z",
+   "cat": "backup",
+   "cc": "DE",
+   "country": "Germany",
+   "lat": 51.2,
+   "lon": 10.4
+  },
+  {
+   "title": "AU: Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/06/au-woolworths-confirms-customer-data-stolen-in-cyberattack-on-14-million-record-database/",
+   "time": "2026-12-06T12:58:45Z",
+   "cat": "db",
+   "cc": "AU",
+   "country": "Australia",
+   "lat": -25.3,
+   "lon": 133.8
+  },
+  {
+   "title": "Japanese artist bait hackers with 600 million fake identities",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/06/japanese-artist-bait-hackers-with-600-million-fake-identities/",
+   "time": "2026-12-06T12:44:02Z",
+   "cat": "backup",
+   "cc": "JP",
+   "country": "Japan",
+   "lat": 36.2,
+   "lon": 138.3
+  },
+  {
+   "title": "KR: Personal data of nearly 14,000 prosecution employees leaked through welfare website breach",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/06/kr-personal-data-of-nearly-14000-prosecution-employees-leaked-through-welfare-website-breach/",
+   "time": "2026-12-06T12:43:54Z",
+   "cat": "db"
+  },
+  {
+   "title": "IT: Mooney confirms hacker attack, says no ransom was paid",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/06/it-mooney-confirms-hacker-attack-says-no-ransom-was-paid/",
+   "time": "2026-12-06T12:43:32Z",
+   "cat": "db",
+   "cc": "IT",
+   "country": "Italy",
+   "lat": 42.8,
+   "lon": 12.6
+  },
+  {
+   "title": "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/",
+   "time": "2026-12-05T22:03:13Z",
+   "cat": "db"
+  },
+  {
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "time": "2026-12-05T20:33:30Z",
+   "cat": "laptop"
+  },
   {
    "title": "Hong Kong accounting body data breach exposes 110,000 people’s records",
    "source": "DataBreaches.net",
@@ -56,17 +121,6 @@
    "cat": "laptop"
   },
   {
-   "title": "Privacy Commissioner of Canada receives commitment from Meta to improve how it addresses Canadians’ concerns related to hacked or disabled accounts",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/04/privacy-commissioner-of-canada-receives-commitment-from-meta-to-improve-how-it-addresses-canadians-concerns-related-to-hacked-or-disabled-accounts/",
-   "time": "2026-12-04T18:53:29Z",
-   "cat": "db",
-   "cc": "CA",
-   "country": "Canada",
-   "lat": 56.1,
-   "lon": -106.3
-  },
-  {
    "title": "DoorDash says AI tools used to steal user data",
    "source": "The Record",
    "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
@@ -99,43 +153,11 @@
    "cat": "db"
   },
   {
-   "title": "PowerSchool Breach Puts Subcontractor Security in Focus",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/04/powerschool-breach-puts-subcontractor-security-in-focus/",
-   "time": "2026-12-04T14:29:51Z",
-   "cat": "db"
-  },
-  {
-   "title": "Iran-linked hackers steal US inmate data across multiple states, send bomb threats to jails",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/04/iran-linked-hackers-steal-us-inmate-data-across-multiple-states-send-bomb-threats-to-jails/",
-   "time": "2026-12-04T14:26:01Z",
-   "cat": "db"
-  },
-  {
    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
    "time": "2026-12-04T14:15:23Z",
    "cat": "laptop"
-  },
-  {
-   "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/04/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack/",
-   "time": "2026-12-04T13:55:08Z",
-   "cat": "ai"
-  },
-  {
-   "title": "AU: Monash IVF cyberattack exposes sensitive patient data, risks financial data theft",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/04/au-monash-ivf-cyberattack-exposes-sensitive-patient-data-risks-financial-data-theft/",
-   "time": "2026-12-04T13:54:49Z",
-   "cat": "identity",
-   "cc": "AU",
-   "country": "Australia",
-   "lat": -25.3,
-   "lon": 133.8
   },
   {
    "title": "OpenEMR healthcare software bugs exploited for credential theft",
@@ -217,17 +239,6 @@
    "cat": "ai"
   },
   {
-   "title": "American Bar Association battles AI-powered cyberattack",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "time": "2026-12-03T21:39:06Z",
-   "cat": "ai",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
@@ -246,13 +257,6 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
    "time": "2026-12-03T17:04:49Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-   "time": "2026-12-03T08:56:46Z",
    "cat": "ai"
   }
  ],
