@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-06T15:00:29Z",
+ "updated": "2026-12-06T19:26:18Z",
  "incidents": [
+  {
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "time": "2026-12-06T18:36:49Z",
+   "cat": "db"
+  },
+  {
+   "title": "HK: Hong Kong Baptist Hospital data breaches under investigation",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/",
+   "time": "2026-12-06T17:40:09Z",
+   "cat": "db",
+   "cc": "HK",
+   "country": "Hong Kong",
+   "lat": 22.3,
+   "lon": 114.2
+  },
+  {
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "time": "2026-12-06T17:23:14Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Monash IVF data breach exposes fertility, patient data",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "time": "2026-12-06T15:13:25Z",
+   "cat": "db",
+   "cc": "AU",
+   "country": "Australia",
+   "lat": -25.3,
+   "lon": 133.8
+  },
   {
    "title": "Medical Practice Network Hit by Ransomware: Data of Up to 225,000 Patients Affected",
    "source": "DataBreaches.net",
@@ -185,24 +221,6 @@
    "lon": -106.3
   },
   {
-   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "time": "2026-12-04T08:38:40Z",
-   "cat": "db",
-   "cc": "AU",
-   "country": "Australia",
-   "lat": -25.3,
-   "lon": 133.8
-  },
-  {
-   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-   "time": "2026-12-04T07:37:14Z",
-   "cat": "laptop"
-  },
-  {
    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
@@ -232,13 +250,6 @@
    "lon": -98.4
   },
   {
-   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "time": "2026-12-04T01:08:48Z",
-   "cat": "ai"
-  },
-  {
    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
@@ -251,13 +262,6 @@
    "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
    "time": "2026-12-03T17:43:10Z",
    "cat": "identity"
-  },
-  {
-   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-   "time": "2026-12-03T17:04:49Z",
-   "cat": "ai"
   }
  ],
  "breaches": [
