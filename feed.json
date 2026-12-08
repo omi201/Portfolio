@@ -1,44 +1,61 @@
 {
- "updated": "2026-12-08T15:00:33Z",
+ "updated": "2026-12-08T22:30:18Z",
  "incidents": [
   {
-   "title": "South Africa port operator declares Force Majeure after cyberattack",
+   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+   "time": "2026-12-08T22:26:09Z",
+   "cat": "ai"
+  },
+  {
+   "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+   "time": "2026-12-08T21:55:55Z",
+   "cat": "db"
+  },
+  {
+   "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
    "source": "The Record",
-   "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
-   "time": "2026-12-08T14:47:00Z",
+   "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+   "time": "2026-12-08T18:08:00Z",
    "cat": "db",
-   "cc": "ZA",
-   "country": "South Africa",
-   "lat": -30.6,
-   "lon": 22.9
+   "cc": "AU",
+   "country": "Australia",
+   "lat": -25.3,
+   "lon": 133.8
+  },
+  {
+   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "time": "2026-12-08T16:41:24Z",
+   "cat": "db",
+   "cc": "CH",
+   "country": "Switzerland",
+   "lat": 46.8,
+   "lon": 8.2
+  },
+  {
+   "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+   "source": "The Record",
+   "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+   "time": "2026-12-08T15:45:00Z",
+   "cat": "db"
+  },
+  {
+   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+   "time": "2026-12-08T15:01:11Z",
+   "cat": "laptop"
   },
   {
    "title": "FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/08/fr-suspected-ransomware-attack-forces-paris-clinic-to-cancel-nearly-150-operations/",
    "time": "2026-12-08T14:41:46Z",
-   "cat": "backup",
-   "cc": "FR",
-   "country": "France",
-   "lat": 46.6,
-   "lon": 2.2
-  },
-  {
-   "title": "NYC pension fund says vendor incident exposed member data",
-   "source": "The Record",
-   "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
-   "time": "2026-12-08T14:41:00Z",
-   "cat": "backup",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
-   "title": "Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
-   "source": "The Record",
-   "url": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
-   "time": "2026-12-08T14:15:00Z",
    "cat": "backup",
    "cc": "FR",
    "country": "France",
@@ -55,6 +72,13 @@
    "country": "Iran",
    "lat": 32.4,
    "lon": 53.7
+  },
+  {
+   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+   "time": "2026-12-08T13:31:48Z",
+   "cat": "ai"
   },
   {
    "title": "UK: East Midlands Ambulance Service investigates data breach following cybersecurity incident",
@@ -126,39 +150,11 @@
    "lon": -98.4
   },
   {
-   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-   "time": "2026-12-07T22:32:02Z",
-   "cat": "cicd"
-  },
-  {
-   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-   "time": "2026-12-07T22:15:18Z",
-   "cat": "cloud"
-  },
-  {
-   "title": "LG Energy Solution cyberattack disrupts global production",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-   "time": "2026-12-07T20:30:40Z",
-   "cat": "db"
-  },
-  {
    "title": "UN Refugee Agency says 660,000 impacted by data breach",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/07/un-refugee-agency-says-660000-impacted-by-data-breach/",
    "time": "2026-12-07T19:17:05Z",
    "cat": "db"
-  },
-  {
-   "title": "HashiCorp GitHub breach exposes keys used to publish software",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-   "time": "2026-12-07T18:25:28Z",
-   "cat": "cicd"
   },
   {
    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
@@ -175,39 +171,11 @@
    "cat": "ai"
   },
   {
-   "title": "DoorDash hack allegedly exposed 274 million email addresses",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-   "time": "2026-12-07T14:51:42Z",
-   "cat": "db"
-  },
-  {
    "title": "DoorDash data breach leaks over 273M customers’ addresses",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/",
    "time": "2026-12-07T14:44:52Z",
    "cat": "db"
-  },
-  {
-   "title": "NRG Energy discloses data breach exposing customer information",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-   "time": "2026-12-07T11:18:27Z",
-   "cat": "db"
-  },
-  {
-   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-   "time": "2026-12-07T09:34:17Z",
-   "cat": "cloud"
-  },
-  {
-   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-   "time": "2026-12-07T08:30:41Z",
-   "cat": "laptop"
   },
   {
    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
@@ -270,6 +238,42 @@
    "country": "Russia",
    "lat": 61.5,
    "lon": 105.3
+  },
+  {
+   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+   "time": "2026-12-04T12:02:04Z",
+   "cat": "cicd"
+  },
+  {
+   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "time": "2026-12-04T07:26:58Z",
+   "cat": "identity"
+  },
+  {
+   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+   "time": "2026-12-04T07:08:57Z",
+   "cat": "backup",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "time": "2026-12-04T04:19:14Z",
+   "cat": "laptop",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
   }
  ],
  "breaches": [
