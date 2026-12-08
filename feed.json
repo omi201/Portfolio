@@ -1,6 +1,130 @@
 {
- "updated": "2026-12-08T00:38:43Z",
+ "updated": "2026-12-08T15:00:33Z",
  "incidents": [
+  {
+   "title": "South Africa port operator declares Force Majeure after cyberattack",
+   "source": "The Record",
+   "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+   "time": "2026-12-08T14:47:00Z",
+   "cat": "db",
+   "cc": "ZA",
+   "country": "South Africa",
+   "lat": -30.6,
+   "lon": 22.9
+  },
+  {
+   "title": "FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/08/fr-suspected-ransomware-attack-forces-paris-clinic-to-cancel-nearly-150-operations/",
+   "time": "2026-12-08T14:41:46Z",
+   "cat": "backup",
+   "cc": "FR",
+   "country": "France",
+   "lat": 46.6,
+   "lon": 2.2
+  },
+  {
+   "title": "NYC pension fund says vendor incident exposed member data",
+   "source": "The Record",
+   "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+   "time": "2026-12-08T14:41:00Z",
+   "cat": "backup",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
+   "source": "The Record",
+   "url": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
+   "time": "2026-12-08T14:15:00Z",
+   "cat": "backup",
+   "cc": "FR",
+   "country": "France",
+   "lat": 46.6,
+   "lon": 2.2
+  },
+  {
+   "title": "Iranian hacking group displays bomb threats on US jail inmates’ tablets",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/08/iranian-hacking-group-displays-bomb-threats-on-us-jail-inmates-tablets/",
+   "time": "2026-12-08T14:13:37Z",
+   "cat": "db",
+   "cc": "IR",
+   "country": "Iran",
+   "lat": 32.4,
+   "lon": 53.7
+  },
+  {
+   "title": "UK: East Midlands Ambulance Service investigates data breach following cybersecurity incident",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/08/uk-east-midlands-ambulance-service-investigates-data-breach-following-cybersecurity-incident/",
+   "time": "2026-12-08T12:41:55Z",
+   "cat": "db",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/08/battery-giant-lg-energy-solution-restarts-some-factories-after-cyberattack-halts-production/",
+   "time": "2026-12-08T12:34:49Z",
+   "cat": "db",
+   "cc": "KR",
+   "country": "South Korea",
+   "lat": 36.5,
+   "lon": 127.9
+  },
+  {
+   "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+   "time": "2026-12-08T11:35:20Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "Australia Post discloses data breach affecting 5 million customers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "time": "2026-12-08T09:57:06Z",
+   "cat": "db",
+   "cc": "AU",
+   "country": "Australia",
+   "lat": -25.3,
+   "lon": 133.8
+  },
+  {
+   "title": "Woolworths shuts down website, online shopping after new breach",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+   "time": "2026-12-08T08:38:40Z",
+   "cat": "db",
+   "cc": "AU",
+   "country": "Australia",
+   "lat": -25.3,
+   "lon": 133.8
+  },
+  {
+   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "time": "2026-12-08T07:36:09Z",
+   "cat": "ai"
+  },
+  {
+   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+   "time": "2026-12-08T06:10:57Z",
+   "cat": "laptop",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
   {
    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
    "source": "BleepingComputer",
@@ -65,24 +189,6 @@
    "cat": "db"
   },
   {
-   "title": "Greece takes tax portal offline amid investigation into cyberattack",
-   "source": "The Record",
-   "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
-   "time": "2026-12-07T14:32:00Z",
-   "cat": "db"
-  },
-  {
-   "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-   "source": "The Record",
-   "url": "https://therecord.media/lg-energy-cyberattack-factories",
-   "time": "2026-12-07T13:00:00Z",
-   "cat": "db",
-   "cc": "KR",
-   "country": "South Korea",
-   "lat": 36.5,
-   "lon": 127.9
-  },
-  {
    "title": "NRG Energy discloses data breach exposing customer information",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
@@ -131,96 +237,6 @@
    "country": "China",
    "lat": 35.9,
    "lon": 104.2
-  },
-  {
-   "title": "TH: Bangkok Dusit Medical Services issues statement after cyberattacks on affiliated hospitals",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/06/th-bangkok-dusit-medical-services-issues-statement-after-cyberattacks-on-affiliated-hospitals/",
-   "time": "2026-12-06T23:14:29Z",
-   "cat": "db"
-  },
-  {
-   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/06/principal-financial-group-hit-by-cyberattack-takes-systems-offline/",
-   "time": "2026-12-06T23:11:53Z",
-   "cat": "db"
-  },
-  {
-   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-   "time": "2026-12-06T21:27:55Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Liberty Mutual investigates data breach after hackers email customers",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "time": "2026-12-06T21:01:30Z",
-   "cat": "backup"
-  },
-  {
-   "title": "HK: Hong Kong Baptist Hospital data breaches under investigation",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/",
-   "time": "2026-12-06T17:40:09Z",
-   "cat": "db",
-   "cc": "HK",
-   "country": "Hong Kong",
-   "lat": 22.3,
-   "lon": 114.2
-  },
-  {
-   "title": "FBI urges automated defenses against AI-powered cyberattacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "time": "2026-12-06T17:23:14Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Monash IVF data breach exposes fertility, patient data",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-   "time": "2026-12-06T15:13:25Z",
-   "cat": "db",
-   "cc": "AU",
-   "country": "Australia",
-   "lat": -25.3,
-   "lon": 133.8
-  },
-  {
-   "title": "Medical Practice Network Hit by Ransomware: Data of Up to 225,000 Patients Affected",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/06/medical-practice-network-hit-by-ransomware-data-of-up-to-225000-patients-affected/",
-   "time": "2026-12-06T13:49:56Z",
-   "cat": "backup",
-   "cc": "DE",
-   "country": "Germany",
-   "lat": 51.2,
-   "lon": 10.4
-  },
-  {
-   "title": "AU: Woolworths Confirms Customer Data Stolen in Cyberattack on 14 Million-Record Database",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/06/au-woolworths-confirms-customer-data-stolen-in-cyberattack-on-14-million-record-database/",
-   "time": "2026-12-06T12:58:45Z",
-   "cat": "db",
-   "cc": "AU",
-   "country": "Australia",
-   "lat": -25.3,
-   "lon": 133.8
-  },
-  {
-   "title": "Japanese artist bait hackers with 600 million fake identities",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/06/japanese-artist-bait-hackers-with-600-million-fake-identities/",
-   "time": "2026-12-06T12:44:02Z",
-   "cat": "backup",
-   "cc": "JP",
-   "country": "Japan",
-   "lat": 36.2,
-   "lon": 138.3
   },
   {
    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
