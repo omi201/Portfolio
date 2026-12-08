@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-07T15:00:36Z",
+ "updated": "2026-12-08T00:38:43Z",
  "incidents": [
+  {
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "time": "2026-12-07T22:32:02Z",
+   "cat": "cicd"
+  },
+  {
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "time": "2026-12-07T22:15:18Z",
+   "cat": "cloud"
+  },
+  {
+   "title": "LG Energy Solution cyberattack disrupts global production",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "time": "2026-12-07T20:30:40Z",
+   "cat": "db"
+  },
+  {
+   "title": "UN Refugee Agency says 660,000 impacted by data breach",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/07/un-refugee-agency-says-660000-impacted-by-data-breach/",
+   "time": "2026-12-07T19:17:05Z",
+   "cat": "db"
+  },
+  {
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "time": "2026-12-07T18:25:28Z",
+   "cat": "cicd"
+  },
+  {
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "time": "2026-12-07T17:50:04Z",
+   "cat": "ai"
+  },
+  {
+   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "time": "2026-12-07T16:12:42Z",
+   "cat": "ai"
+  },
   {
    "title": "DoorDash hack allegedly exposed 274 million email addresses",
    "source": "BleepingComputer",
@@ -41,9 +90,9 @@
    "cat": "db"
   },
   {
-   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
    "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
    "time": "2026-12-07T09:34:17Z",
    "cat": "cloud"
   },
@@ -174,31 +223,6 @@
    "lon": 138.3
   },
   {
-   "title": "KR: Personal data of nearly 14,000 prosecution employees leaked through welfare website breach",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/06/kr-personal-data-of-nearly-14000-prosecution-employees-leaked-through-welfare-website-breach/",
-   "time": "2026-12-06T12:43:54Z",
-   "cat": "db"
-  },
-  {
-   "title": "IT: Mooney confirms hacker attack, says no ransom was paid",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/06/it-mooney-confirms-hacker-attack-says-no-ransom-was-paid/",
-   "time": "2026-12-06T12:43:32Z",
-   "cat": "db",
-   "cc": "IT",
-   "country": "Italy",
-   "lat": 42.8,
-   "lon": 12.6
-  },
-  {
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "time": "2026-12-05T20:33:30Z",
-   "cat": "laptop"
-  },
-  {
    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
@@ -208,13 +232,6 @@
    "country": "United States",
    "lat": 39.5,
    "lon": -98.4
-  },
-  {
-   "title": "GL.iNet admits using reverse shells on routers during breach response",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "time": "2026-12-05T15:05:15Z",
-   "cat": "db"
   },
   {
    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
@@ -228,13 +245,6 @@
    "lon": -106.3
   },
   {
-   "title": "G.SKILL website hacked to distribute malware in software downloads",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-   "time": "2026-12-04T21:56:42Z",
-   "cat": "identity"
-  },
-  {
    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
@@ -244,20 +254,6 @@
    "country": "Russia",
    "lat": 61.5,
    "lon": 105.3
-  },
-  {
-   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-   "time": "2026-12-04T12:02:04Z",
-   "cat": "cicd"
-  },
-  {
-   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-   "time": "2026-12-04T07:26:58Z",
-   "cat": "identity"
   }
  ],
  "breaches": [
@@ -402,6 +398,16 @@
  ],
  "kev": [
   {
+   "cve": "CVE-2026-145693",
+   "vendor": "Microsoft",
+   "product": "Exchange Server",
+   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+   "added": "2026-12-07",
+   "due": "2026-12-10",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+  },
+  {
    "cve": "CVE-2026-139934",
    "vendor": "Microsoft",
    "product": "Azure API Management (APIM)",
@@ -490,16 +496,6 @@
    "due": "2026-11-30",
    "ransomware": false,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
-  },
-  {
-   "cve": "CVE-2026-103406",
-   "vendor": "Hewlett Packard Enterprise (HPE)",
-   "product": "Juniper Session Smart Conductor and Session Smart Router",
-   "name": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406"
   }
  ],
  "sources": [
