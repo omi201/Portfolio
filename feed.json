@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-09T15:00:42Z",
+ "updated": "2026-12-10T01:37:21Z",
  "incidents": [
+  {
+   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "time": "2026-12-09T23:05:10Z",
+   "cat": "cloud"
+  },
+  {
+   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "time": "2026-12-09T20:57:15Z",
+   "cat": "cloud"
+  },
+  {
+   "title": "Kansas attorney general settles data breach lawsuit with Baker University for $50,000",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/",
+   "time": "2026-12-09T20:32:40Z",
+   "cat": "backup"
+  },
+  {
+   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+   "time": "2026-12-09T20:11:08Z",
+   "cat": "ai"
+  },
+  {
+   "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+   "source": "The Record",
+   "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+   "time": "2026-12-09T17:30:00Z",
+   "cat": "backup"
+  },
+  {
+   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+   "time": "2026-12-09T17:28:54Z",
+   "cat": "db",
+   "cc": "RU",
+   "country": "Russia",
+   "lat": 61.5,
+   "lon": 105.3
+  },
+  {
+   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+   "time": "2026-12-09T15:52:58Z",
+   "cat": "db"
+  },
   {
    "title": "How Do Attackers Get In? What 20,000+ Public Breaches Say About Initial Access",
    "source": "DataBreaches.net",
@@ -18,6 +71,13 @@
    "country": "United Kingdom",
    "lat": 54.0,
    "lon": -2.5
+  },
+  {
+   "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+   "time": "2026-12-09T14:27:04Z",
+   "cat": "laptop"
   },
   {
    "title": "Japanese opposition party discloses data breach affecting hundreds of members",
@@ -131,17 +191,6 @@
    "lon": -2.5
   },
   {
-   "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/08/battery-giant-lg-energy-solution-restarts-some-factories-after-cyberattack-halts-production/",
-   "time": "2026-12-08T12:34:49Z",
-   "cat": "db",
-   "cc": "KR",
-   "country": "South Korea",
-   "lat": 36.5,
-   "lon": 127.9
-  },
-  {
    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
@@ -205,75 +254,6 @@
    "country": "Canada",
    "lat": 56.1,
    "lon": -106.3
-  },
-  {
-   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "time": "2026-12-04T16:16:11Z",
-   "cat": "identity",
-   "cc": "RU",
-   "country": "Russia",
-   "lat": 61.5,
-   "lon": 105.3
-  },
-  {
-   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-   "time": "2026-12-04T12:02:04Z",
-   "cat": "cicd"
-  },
-  {
-   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-   "time": "2026-12-04T07:26:58Z",
-   "cat": "identity"
-  },
-  {
-   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-   "time": "2026-12-04T07:08:57Z",
-   "cat": "backup",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
-  },
-  {
-   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-   "time": "2026-12-04T04:19:14Z",
-   "cat": "laptop",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
-   "title": "Who Runs the Ransomware Group Qilin?",
-   "source": "Krebs on Security",
-   "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-   "time": "2026-11-11T18:06:01Z",
-   "cat": "backup",
-   "cc": "RU",
-   "country": "Russia",
-   "lat": 61.5,
-   "lon": 105.3
-  },
-  {
-   "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
-   "source": "Krebs on Security",
-   "url": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
-   "time": "2026-10-19T13:48:56Z",
-   "cat": "backup",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
   }
  ],
  "breaches": [
@@ -418,6 +398,66 @@
  ],
  "kev": [
   {
+   "cve": "CVE-2026-23871",
+   "vendor": "Meta Platforms",
+   "product": "WhatsApp",
+   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-23",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+  },
+  {
+   "cve": "CVE-2026-52910",
+   "vendor": "Linux",
+   "product": "Kernel",
+   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+  },
+  {
+   "cve": "CVE-2026-142748",
+   "vendor": "Microsoft",
+   "product": ".NET Framework",
+   "name": "Microsoft .NET Framework Code Injection Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+  },
+  {
+   "cve": "CVE-2026-145717",
+   "vendor": "F5",
+   "product": "BIG-IP APM",
+   "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
+  },
+  {
+   "cve": "CVE-2026-144435",
+   "vendor": "F5",
+   "product": "AI Guardrails and Red Team",
+   "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-23",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
+  },
+  {
+   "cve": "CVE-2026-131530",
+   "vendor": "Cisco",
+   "product": "Secure Email Gateway",
+   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
+  },
+  {
    "cve": "CVE-2026-145693",
    "vendor": "Microsoft",
    "product": "Exchange Server",
@@ -456,66 +496,6 @@
    "due": "2026-12-07",
    "ransomware": false,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
-  },
-  {
-   "cve": "CVE-2026-87887",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-   "added": "2026-12-03",
-   "due": "2026-12-17",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
-  },
-  {
-   "cve": "CVE-2026-125160",
-   "vendor": "TYPO3",
-   "product": "TYPO3 CMS",
-   "name": "TYPO3 CMS Information Disclosure Vulnerability",
-   "added": "2026-11-30",
-   "due": "2026-12-14",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160"
-  },
-  {
-   "cve": "CVE-2026-61500",
-   "vendor": "Rejetto",
-   "product": "HTTP File Server (HFS)",
-   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-   "added": "2026-11-30",
-   "due": "2026-12-03",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
-  },
-  {
-   "cve": "CVE-2026-120705",
-   "vendor": "OSGeo",
-   "product": "GeoServer",
-   "name": "OSGeo GeoServer XML Injection Vulnerability",
-   "added": "2026-11-27",
-   "due": "2026-11-30",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705"
-  },
-  {
-   "cve": "CVE-2026-129243",
-   "vendor": "OSGeo",
-   "product": "GeoServer",
-   "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-   "added": "2026-11-27",
-   "due": "2026-11-30",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243"
-  },
-  {
-   "cve": "CVE-2026-136716",
-   "vendor": "Drupal",
-   "product": "Core",
-   "name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-   "added": "2026-11-27",
-   "due": "2026-11-30",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
   }
  ],
  "sources": [
