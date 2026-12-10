@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-10T01:37:21Z",
+ "updated": "2026-12-10T15:00:34Z",
  "incidents": [
+  {
+   "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+   "source": "The Record",
+   "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+   "time": "2026-12-10T14:21:00Z",
+   "cat": "db",
+   "cc": "CH",
+   "country": "Switzerland",
+   "lat": 46.8,
+   "lon": 8.2
+  },
+  {
+   "title": "German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/",
+   "time": "2026-12-10T14:05:40Z",
+   "cat": "backup",
+   "cc": "DE",
+   "country": "Germany",
+   "lat": 51.2,
+   "lon": 10.4
+  },
+  {
+   "title": "Nestlé confirms cyberattack impacting customer, partner data",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+   "time": "2026-12-10T14:04:41Z",
+   "cat": "db"
+  },
+  {
+   "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/",
+   "time": "2026-12-10T13:55:04Z",
+   "cat": "db",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/10/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+   "time": "2026-12-10T13:54:57Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "BC: Vernon clinic seeks answers after cyberattack halts Pacific Blue Cross payments",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/10/bc-vernon-clinic-seeks-answers-after-cyberattack-halts-pacific-blue-cross-payments/",
+   "time": "2026-12-10T13:54:42Z",
+   "cat": "db",
+   "cc": "CA",
+   "country": "Canada",
+   "lat": 56.1,
+   "lon": -106.3
+  },
+  {
+   "title": "German police dismantle Chaos ransomware network, four arrested in Ukraine",
+   "source": "The Record",
+   "url": "https://therecord.media/germany-ransomware-blacksuit-chaos",
+   "time": "2026-12-10T13:30:00Z",
+   "cat": "backup",
+   "cc": "DE",
+   "country": "Germany",
+   "lat": 51.2,
+   "lon": 10.4
+  },
+  {
+   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+   "time": "2026-12-10T10:45:54Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+   "time": "2026-12-10T09:44:22Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "time": "2026-12-10T06:25:53Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+   "time": "2026-12-10T06:20:08Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "Cyberattacks hit at least 17 states’ unemployment systems, 7 take portals offline, reports say",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/09/cyberattacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-reports-say/",
+   "time": "2026-12-10T01:58:14Z",
+   "cat": "identity",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
   {
    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
    "source": "BleepingComputer",
@@ -28,13 +136,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
    "time": "2026-12-09T20:11:08Z",
    "cat": "ai"
-  },
-  {
-   "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
-   "source": "The Record",
-   "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
-   "time": "2026-12-09T17:30:00Z",
-   "cat": "backup"
   },
   {
    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
@@ -80,28 +181,6 @@
    "cat": "laptop"
   },
   {
-   "title": "Japanese opposition party discloses data breach affecting hundreds of members",
-   "source": "The Record",
-   "url": "https://therecord.media/japan-cyberattack-political-party",
-   "time": "2026-12-09T13:45:00Z",
-   "cat": "laptop",
-   "cc": "JP",
-   "country": "Japan",
-   "lat": 36.2,
-   "lon": 138.3
-  },
-  {
-   "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
-   "source": "The Record",
-   "url": "https://therecord.media/china-anthropic-mythos-kimi",
-   "time": "2026-12-09T13:00:00Z",
-   "cat": "ai",
-   "cc": "CN",
-   "country": "China",
-   "lat": 35.9,
-   "lon": 104.2
-  },
-  {
    "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
@@ -137,58 +216,11 @@
    "cat": "cloud"
   },
   {
-   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-   "time": "2026-12-08T22:26:09Z",
-   "cat": "ai"
-  },
-  {
-   "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-   "time": "2026-12-08T21:55:55Z",
-   "cat": "db"
-  },
-  {
-   "title": "FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/08/fr-suspected-ransomware-attack-forces-paris-clinic-to-cancel-nearly-150-operations/",
-   "time": "2026-12-08T14:41:46Z",
-   "cat": "backup",
-   "cc": "FR",
-   "country": "France",
-   "lat": 46.6,
-   "lon": 2.2
-  },
-  {
-   "title": "Iranian hacking group displays bomb threats on US jail inmates’ tablets",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/08/iranian-hacking-group-displays-bomb-threats-on-us-jail-inmates-tablets/",
-   "time": "2026-12-08T14:13:37Z",
-   "cat": "db",
-   "cc": "IR",
-   "country": "Iran",
-   "lat": 32.4,
-   "lon": 53.7
-  },
-  {
    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
    "time": "2026-12-08T13:31:48Z",
    "cat": "ai"
-  },
-  {
-   "title": "UK: East Midlands Ambulance Service investigates data breach following cybersecurity incident",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/08/uk-east-midlands-ambulance-service-investigates-data-breach-following-cybersecurity-incident/",
-   "time": "2026-12-08T12:41:55Z",
-   "cat": "db",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
   },
   {
    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
@@ -214,46 +246,6 @@
    "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
    "time": "2026-12-07T16:12:42Z",
    "cat": "ai"
-  },
-  {
-   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-   "time": "2026-12-07T08:28:10Z",
-   "cat": "laptop",
-   "cc": "PK",
-   "country": "Pakistan",
-   "lat": 30.4,
-   "lon": 69.3
-  },
-  {
-   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "time": "2026-12-07T06:16:21Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-   "time": "2026-12-05T17:28:53Z",
-   "cat": "ai",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
-   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-   "time": "2026-12-05T11:04:59Z",
-   "cat": "cloud",
-   "cc": "CA",
-   "country": "Canada",
-   "lat": 56.1,
-   "lon": -106.3
   }
  ],
  "breaches": [
