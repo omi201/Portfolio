@@ -1,6 +1,121 @@
 {
- "updated": "2026-12-11T04:32:54Z",
+ "updated": "2026-12-11T15:00:33Z",
  "incidents": [
+  {
+   "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/11/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+   "time": "2026-12-11T14:15:49Z",
+   "cat": "cloud"
+  },
+  {
+   "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
+   "source": "The Record",
+   "url": "https://therecord.media/runa-britain-gift-card-cyberattacks",
+   "time": "2026-12-11T14:11:00Z",
+   "cat": "db",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "time": "2026-12-11T13:37:18Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "SinCity Hosting experienced a data breach. Did its customers ever read the fine print?",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/",
+   "time": "2026-12-11T12:10:12Z",
+   "cat": "db",
+   "cc": "AT",
+   "country": "Austria",
+   "lat": 47.5,
+   "lon": 14.6
+  },
+  {
+   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "time": "2026-12-11T12:00:03Z",
+   "cat": "cicd"
+  },
+  {
+   "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
+   "source": "The Record",
+   "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+   "time": "2026-12-11T11:30:00Z",
+   "cat": "identity",
+   "cc": "CZ",
+   "country": "Czechia",
+   "lat": 49.8,
+   "lon": 15.5
+  },
+  {
+   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+   "time": "2026-12-11T10:58:58Z",
+   "cat": "cicd"
+  },
+  {
+   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "time": "2026-12-11T09:34:17Z",
+   "cat": "ai"
+  },
+  {
+   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "time": "2026-12-11T09:19:37Z",
+   "cat": "laptop",
+   "cc": "CN",
+   "country": "China",
+   "lat": 35.9,
+   "lon": 104.2
+  },
+  {
+   "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+   "time": "2026-12-11T07:19:57Z",
+   "cat": "laptop",
+   "cc": "TH",
+   "country": "Thailand",
+   "lat": 15.9,
+   "lon": 100.9
+  },
+  {
+   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+   "time": "2026-12-11T07:04:46Z",
+   "cat": "db",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+   "time": "2026-12-11T06:35:13Z",
+   "cat": "db"
+  },
+  {
+   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "time": "2026-12-11T05:03:54Z",
+   "cat": "laptop"
+  },
   {
    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
    "source": "BleepingComputer",
@@ -53,17 +168,6 @@
    "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
    "time": "2026-12-10T17:09:00Z",
    "cat": "db"
-  },
-  {
-   "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
-   "source": "The Record",
-   "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
-   "time": "2026-12-10T14:21:00Z",
-   "cat": "db",
-   "cc": "CH",
-   "country": "Switzerland",
-   "lat": 46.8,
-   "lon": 8.2
   },
   {
    "title": "German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",
@@ -146,102 +250,6 @@
    "url": "https://databreaches.net/2026/12/09/cyberattacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-reports-say/",
    "time": "2026-12-10T01:58:14Z",
    "cat": "identity",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
-   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-   "time": "2026-12-09T23:05:10Z",
-   "cat": "cloud"
-  },
-  {
-   "title": "Kansas attorney general settles data breach lawsuit with Baker University for $50,000",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/",
-   "time": "2026-12-09T20:32:40Z",
-   "cat": "backup"
-  },
-  {
-   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-   "time": "2026-12-09T17:28:54Z",
-   "cat": "db",
-   "cc": "RU",
-   "country": "Russia",
-   "lat": 61.5,
-   "lon": 105.3
-  },
-  {
-   "title": "How Do Attackers Get In? What 20,000+ Public Breaches Say About Initial Access",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/09/how-do-attackers-get-in-what-20000-public-breaches-say-about-initial-access/",
-   "time": "2026-12-09T14:52:31Z",
-   "cat": "db"
-  },
-  {
-   "title": "UK plans new powers to keep suspected hackers on a tight leash",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/",
-   "time": "2026-12-09T14:52:00Z",
-   "cat": "db",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
-  },
-  {
-   "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-   "time": "2026-12-09T14:27:04Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-   "time": "2026-12-09T11:07:42Z",
-   "cat": "cicd"
-  },
-  {
-   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-   "time": "2026-12-09T06:22:36Z",
-   "cat": "cloud"
-  },
-  {
-   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-   "time": "2026-12-09T04:52:38Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-   "source": "Krebs on Security",
-   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-   "time": "2026-12-09T00:42:14Z",
-   "cat": "cloud"
-  },
-  {
-   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-   "time": "2026-12-08T13:31:48Z",
-   "cat": "ai"
-  },
-  {
-   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-   "time": "2026-12-08T06:10:57Z",
-   "cat": "laptop",
    "cc": "US",
    "country": "United States",
    "lat": 39.5,
