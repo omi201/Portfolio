@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-10T15:00:34Z",
+ "updated": "2026-12-11T04:32:54Z",
  "incidents": [
+  {
+   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+   "time": "2026-12-10T23:15:51Z",
+   "cat": "backup"
+  },
+  {
+   "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+   "time": "2026-12-10T21:38:10Z",
+   "cat": "laptop",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "time": "2026-12-10T20:18:19Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "time": "2026-12-10T19:39:59Z",
+   "cat": "backup"
+  },
+  {
+   "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+   "time": "2026-12-10T18:18:28Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+   "time": "2026-12-10T17:14:11Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
+   "source": "The Record",
+   "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
+   "time": "2026-12-10T17:09:00Z",
+   "cat": "db"
+  },
   {
    "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
    "source": "The Record",
@@ -60,17 +113,6 @@
    "lon": -106.3
   },
   {
-   "title": "German police dismantle Chaos ransomware network, four arrested in Ukraine",
-   "source": "The Record",
-   "url": "https://therecord.media/germany-ransomware-blacksuit-chaos",
-   "time": "2026-12-10T13:30:00Z",
-   "cat": "backup",
-   "cc": "DE",
-   "country": "Germany",
-   "lat": 51.2,
-   "lon": 10.4
-  },
-  {
    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
@@ -117,25 +159,11 @@
    "cat": "cloud"
   },
   {
-   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-   "time": "2026-12-09T20:57:15Z",
-   "cat": "cloud"
-  },
-  {
    "title": "Kansas attorney general settles data breach lawsuit with Baker University for $50,000",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/",
    "time": "2026-12-09T20:32:40Z",
    "cat": "backup"
-  },
-  {
-   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-   "time": "2026-12-09T20:11:08Z",
-   "cat": "ai"
   },
   {
    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
@@ -147,13 +175,6 @@
    "country": "Russia",
    "lat": 61.5,
    "lon": 105.3
-  },
-  {
-   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-   "time": "2026-12-09T15:52:58Z",
-   "cat": "db"
   },
   {
    "title": "How Do Attackers Get In? What 20,000+ Public Breaches Say About Initial Access",
@@ -186,13 +207,6 @@
    "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
    "time": "2026-12-09T11:07:42Z",
    "cat": "cicd"
-  },
-  {
-   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-   "time": "2026-12-09T11:00:00Z",
-   "cat": "backup"
   },
   {
    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
@@ -232,23 +246,22 @@
    "country": "United States",
    "lat": 39.5,
    "lon": -98.4
-  },
-  {
-   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-   "time": "2026-12-07T17:50:04Z",
-   "cat": "ai"
-  },
-  {
-   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-   "time": "2026-12-07T16:12:42Z",
-   "cat": "ai"
   }
  ],
  "breaches": [
+  {
+   "title": "BreachForums (breached.st)",
+   "domain": "breached.st",
+   "accounts": 330428,
+   "data": [
+    "Display names",
+    "Email addresses",
+    "Usernames"
+   ],
+   "breachDate": "2026-12-03",
+   "added": "2026-12-10T22:12:44Z",
+   "url": "https://haveibeenpwned.com/Breach/BreachForumsBreachedSt"
+  },
   {
    "title": "DoorDash (2026)",
    "domain": "doordash.com",
@@ -372,23 +385,49 @@
    "breachDate": "2026-11-12",
    "added": "2026-11-13T05:41:32Z",
    "url": "https://haveibeenpwned.com/Breach/CastleRAT"
-  },
-  {
-   "title": "YouHack",
-   "domain": "youhack.ru",
-   "accounts": 7160849,
-   "data": [
-    "Email addresses",
-    "IP addresses",
-    "Passwords",
-    "Usernames"
-   ],
-   "breachDate": "2013-05-29",
-   "added": "2026-11-11T07:29:19Z",
-   "url": "https://haveibeenpwned.com/Breach/YouHack"
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-136858",
+   "vendor": "JetBrains",
+   "product": "TeamCity",
+   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-13",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+  },
+  {
+   "cve": "CVE-2026-147577",
+   "vendor": "Fortinet",
+   "product": "FortiAnalyzer and FortiManager",
+   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-13",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+  },
+  {
+   "cve": "CVE-2026-0342",
+   "vendor": "Palo Alto Networks",
+   "product": "PAN-OS",
+   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-24",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+  },
+  {
+   "cve": "CVE-2026-105519",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-13",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+  },
   {
    "cve": "CVE-2026-23871",
    "vendor": "Meta Platforms",
@@ -416,7 +455,7 @@
    "name": "Microsoft .NET Framework Code Injection Vulnerability",
    "added": "2026-12-09",
    "due": "2026-12-12",
-   "ransomware": false,
+   "ransomware": true,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
   },
   {
@@ -448,46 +487,6 @@
    "due": "2026-12-12",
    "ransomware": false,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
-  },
-  {
-   "cve": "CVE-2026-145693",
-   "vendor": "Microsoft",
-   "product": "Exchange Server",
-   "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
-   "added": "2026-12-07",
-   "due": "2026-12-10",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
-  },
-  {
-   "cve": "CVE-2026-139934",
-   "vendor": "Microsoft",
-   "product": "Azure API Management (APIM)",
-   "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
-   "added": "2026-12-04",
-   "due": "2026-12-07",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934"
-  },
-  {
-   "cve": "CVE-2026-80325",
-   "vendor": "Ping Identity",
-   "product": "PingIDM",
-   "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-   "added": "2026-12-04",
-   "due": "2026-12-07",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325"
-  },
-  {
-   "cve": "CVE-2026-80326",
-   "vendor": "Ping Identity",
-   "product": "PingIDM",
-   "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-   "added": "2026-12-04",
-   "due": "2026-12-07",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326"
   }
  ],
  "sources": [
