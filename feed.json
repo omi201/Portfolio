@@ -1,23 +1,101 @@
 {
- "updated": "2026-12-11T15:00:33Z",
+ "updated": "2026-12-12T04:23:13Z",
  "incidents": [
+  {
+   "title": "“Kazu” arrested in Morocco over ManageMyHealth cyberattack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/11/kazu-arrested-in-morocco-over-managemyhealth-cyberattack/",
+   "time": "2026-12-12T03:44:54Z",
+   "cat": "backup"
+  },
+  {
+   "title": "Data breach impacts 500k customers – Ryanair",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/11/data-breach-impacts-500k-customers-ryanair/",
+   "time": "2026-12-12T02:13:15Z",
+   "cat": "db"
+  },
+  {
+   "title": "Maryland is 1st state to declare emergency over cyberattacks targeting government agencies",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/11/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
+   "time": "2026-12-12T01:47:14Z",
+   "cat": "identity",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+   "source": "The Record",
+   "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+   "time": "2026-12-11T21:02:00Z",
+   "cat": "db"
+  },
+  {
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "time": "2026-12-11T20:16:48Z",
+   "cat": "db",
+   "cc": "IE",
+   "country": "Ireland",
+   "lat": 53.4,
+   "lon": -8.2
+  },
+  {
+   "title": "Rockwood teachers report thousands stolen from Anthem health savings accounts",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/11/rockwood-teachers-report-thousands-stolen-from-anthem-health-savings-accounts/",
+   "time": "2026-12-11T19:26:08Z",
+   "cat": "identity"
+  },
+  {
+   "title": "Delta Airlines Data Breach: Examining the Data Tranche; What We Know So Far",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/11/delta-airlines-data-breach-examining-the-data-tranche-what-we-know-so-far/",
+   "time": "2026-12-11T19:13:50Z",
+   "cat": "cloud"
+  },
+  {
+   "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+   "source": "The Record",
+   "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+   "time": "2026-12-11T18:55:00Z",
+   "cat": "db"
+  },
+  {
+   "title": "Czech government shuts down IT systems to contain cyberattack",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+   "time": "2026-12-11T18:20:25Z",
+   "cat": "db",
+   "cc": "CZ",
+   "country": "Czechia",
+   "lat": 49.8,
+   "lon": 15.5
+  },
+  {
+   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+   "time": "2026-12-11T17:09:20Z",
+   "cat": "backup"
+  },
+  {
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "time": "2026-12-11T16:41:37Z",
+   "cat": "laptop"
+  },
   {
    "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/11/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
    "time": "2026-12-11T14:15:49Z",
    "cat": "cloud"
-  },
-  {
-   "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
-   "source": "The Record",
-   "url": "https://therecord.media/runa-britain-gift-card-cyberattacks",
-   "time": "2026-12-11T14:11:00Z",
-   "cat": "db",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
   },
   {
    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
@@ -27,7 +105,7 @@
    "cat": "laptop"
   },
   {
-   "title": "SinCity Hosting experienced a data breach. Did its customers ever read the fine print?",
+   "title": "SinCity Hosting experienced a data breach. Did its customers ever read the fine print? (1)",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/",
    "time": "2026-12-11T12:10:12Z",
@@ -43,17 +121,6 @@
    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
    "time": "2026-12-11T12:00:03Z",
    "cat": "cicd"
-  },
-  {
-   "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
-   "source": "The Record",
-   "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
-   "time": "2026-12-11T11:30:00Z",
-   "cat": "identity",
-   "cc": "CZ",
-   "country": "Czechia",
-   "lat": 49.8,
-   "lon": 15.5
   },
   {
    "title": "GitHub says hackers breached 4,300 internal repos in May incident",
@@ -142,32 +209,11 @@
    "cat": "laptop"
   },
   {
-   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-   "time": "2026-12-10T19:39:59Z",
-   "cat": "backup"
-  },
-  {
    "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
    "time": "2026-12-10T18:18:28Z",
    "cat": "laptop"
-  },
-  {
-   "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-   "time": "2026-12-10T17:14:11Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
-   "source": "The Record",
-   "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
-   "time": "2026-12-10T17:09:00Z",
-   "cat": "db"
   },
   {
    "title": "German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",
@@ -179,13 +225,6 @@
    "country": "Germany",
    "lat": 51.2,
    "lon": 10.4
-  },
-  {
-   "title": "Nestlé confirms cyberattack impacting customer, partner data",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-   "time": "2026-12-10T14:04:41Z",
-   "cat": "db"
   },
   {
    "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
@@ -206,54 +245,11 @@
    "cat": "laptop"
   },
   {
-   "title": "BC: Vernon clinic seeks answers after cyberattack halts Pacific Blue Cross payments",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/10/bc-vernon-clinic-seeks-answers-after-cyberattack-halts-pacific-blue-cross-payments/",
-   "time": "2026-12-10T13:54:42Z",
-   "cat": "db",
-   "cc": "CA",
-   "country": "Canada",
-   "lat": 56.1,
-   "lon": -106.3
-  },
-  {
    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
    "time": "2026-12-10T10:45:54Z",
    "cat": "ai"
-  },
-  {
-   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-   "time": "2026-12-10T09:44:22Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "time": "2026-12-10T06:25:53Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-   "time": "2026-12-10T06:20:08Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "Cyberattacks hit at least 17 states’ unemployment systems, 7 take portals offline, reports say",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/09/cyberattacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-reports-say/",
-   "time": "2026-12-10T01:58:14Z",
-   "cat": "identity",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
   }
  ],
  "breaches": [
@@ -397,6 +393,16 @@
  ],
  "kev": [
   {
+   "cve": "CVE-2026-140097",
+   "vendor": "Vite",
+   "product": "Vite",
+   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+   "added": "2026-12-11",
+   "due": "2026-12-14",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+  },
+  {
    "cve": "CVE-2026-136858",
    "vendor": "JetBrains",
    "product": "TeamCity",
@@ -485,16 +491,6 @@
    "due": "2026-12-23",
    "ransomware": false,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
-  },
-  {
-   "cve": "CVE-2026-131530",
-   "vendor": "Cisco",
-   "product": "Secure Email Gateway",
-   "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-   "added": "2026-12-09",
-   "due": "2026-12-12",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
   }
  ],
  "sources": [
