@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-12T04:23:13Z",
+ "updated": "2026-12-12T15:00:28Z",
  "incidents": [
+  {
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "time": "2026-12-12T10:53:27Z",
+   "cat": "db"
+  },
+  {
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "time": "2026-12-12T10:10:06Z",
+   "cat": "ai"
+  },
   {
    "title": "“Kazu” arrested in Morocco over ManageMyHealth cyberattack",
    "source": "DataBreaches.net",
@@ -202,13 +216,6 @@
    "lon": -98.4
   },
   {
-   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-   "time": "2026-12-10T20:18:19Z",
-   "cat": "laptop"
-  },
-  {
    "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
@@ -243,13 +250,6 @@
    "url": "https://databreaches.net/2026/12/10/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
    "time": "2026-12-10T13:54:57Z",
    "cat": "laptop"
-  },
-  {
-   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-   "time": "2026-12-10T10:45:54Z",
-   "cat": "ai"
   }
  ],
  "breaches": [
