@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-13T03:04:34Z",
+ "updated": "2026-12-13T15:00:30Z",
  "incidents": [
+  {
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "time": "2026-12-13T06:14:43Z",
+   "cat": "cloud"
+  },
   {
    "title": "EVE Online data breach exposes players’ real-world identities",
    "source": "DataBreaches.net",
@@ -231,13 +238,6 @@
    "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
    "time": "2026-12-10T18:18:28Z",
    "cat": "laptop"
-  },
-  {
-   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-   "time": "2026-12-10T10:45:54Z",
-   "cat": "ai"
   }
  ],
  "breaches": [
