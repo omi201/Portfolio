@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-12T15:00:28Z",
+ "updated": "2026-12-13T03:04:34Z",
  "incidents": [
+  {
+   "title": "EVE Online data breach exposes players’ real-world identities",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/",
+   "time": "2026-12-13T02:27:54Z",
+   "cat": "identity"
+  },
+  {
+   "title": "Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/",
+   "time": "2026-12-12T15:49:06Z",
+   "cat": "db"
+  },
+  {
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "time": "2026-12-12T15:16:54Z",
+   "cat": "ai"
+  },
   {
    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
    "source": "The Hacker News",
@@ -205,17 +226,6 @@
    "cat": "backup"
   },
   {
-   "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-   "time": "2026-12-10T21:38:10Z",
-   "cat": "laptop",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
    "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
@@ -223,36 +233,29 @@
    "cat": "laptop"
   },
   {
-   "title": "German police dismantle Chaos ransomware network in “Operation Checkmate,” four arrested in Ukraine",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/10/german-police-dismantle-chaos-ransomware-network-in-operation-checkmate-four-arrested-in-ukraine/",
-   "time": "2026-12-10T14:05:40Z",
-   "cat": "backup",
-   "cc": "DE",
-   "country": "Germany",
-   "lat": 51.2,
-   "lon": 10.4
-  },
-  {
-   "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/",
-   "time": "2026-12-10T13:55:04Z",
-   "cat": "db",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
-   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/10/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-   "time": "2026-12-10T13:54:57Z",
-   "cat": "laptop"
+   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+   "time": "2026-12-10T10:45:54Z",
+   "cat": "ai"
   }
  ],
  "breaches": [
+  {
+   "title": "Fnatic",
+   "domain": "fnatic.com",
+   "accounts": 269727,
+   "data": [
+    "Dates of birth",
+    "Email addresses",
+    "Geographic locations",
+    "Passwords",
+    "Purchases"
+   ],
+   "breachDate": "2026-12-11",
+   "added": "2026-12-12T15:59:56Z",
+   "url": "https://haveibeenpwned.com/Breach/Fnatic"
+  },
   {
    "title": "BreachForums (breached.st)",
    "domain": "breached.st",
@@ -377,18 +380,6 @@
    "breachDate": "2026-11-14",
    "added": "2026-11-20T03:44:54Z",
    "url": "https://haveibeenpwned.com/Breach/Careers360"
-  },
-  {
-   "title": "CastleRAT",
-   "domain": "",
-   "accounts": 430557,
-   "data": [
-    "Email addresses",
-    "Passwords"
-   ],
-   "breachDate": "2026-11-12",
-   "added": "2026-11-13T05:41:32Z",
-   "url": "https://haveibeenpwned.com/Breach/CastleRAT"
   }
  ],
  "kev": [
