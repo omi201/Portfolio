@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-13T15:00:30Z",
+ "updated": "2026-12-14T02:34:06Z",
  "incidents": [
+  {
+   "title": "This autumn, AI agents began stealing money from lenders and banks — read Group-1B’s report",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/",
+   "time": "2026-12-13T18:07:23Z",
+   "cat": "ai"
+  },
   {
    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
    "source": "The Hacker News",
@@ -133,29 +140,11 @@
    "cat": "laptop"
   },
   {
-   "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/11/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
-   "time": "2026-12-11T14:15:49Z",
-   "cat": "cloud"
-  },
-  {
    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
    "time": "2026-12-11T13:37:18Z",
    "cat": "laptop"
-  },
-  {
-   "title": "SinCity Hosting experienced a data breach. Did its customers ever read the fine print? (1)",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/11/sincity-hosting-experienced-a-data-breach-did-its-customers-ever-read-the-fine-print/",
-   "time": "2026-12-11T12:10:12Z",
-   "cat": "db",
-   "cc": "AT",
-   "country": "Austria",
-   "lat": 47.5,
-   "lon": 14.6
   },
   {
    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
@@ -226,18 +215,25 @@
    "cat": "laptop"
   },
   {
-   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-   "time": "2026-12-10T23:15:51Z",
-   "cat": "backup"
-  },
-  {
    "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
    "time": "2026-12-10T18:18:28Z",
    "cat": "laptop"
+  },
+  {
+   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+   "time": "2026-12-10T10:45:54Z",
+   "cat": "ai"
+  },
+  {
+   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "time": "2026-12-10T06:25:53Z",
+   "cat": "ai"
   }
  ],
  "breaches": [
