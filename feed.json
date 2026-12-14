@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-14T02:34:06Z",
+ "updated": "2026-12-14T15:00:31Z",
  "incidents": [
+  {
+   "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+   "source": "The Record",
+   "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+   "time": "2026-12-14T14:45:00Z",
+   "cat": "db",
+   "cc": "RU",
+   "country": "Russia",
+   "lat": 61.5,
+   "lon": 105.3
+  },
+  {
+   "title": "International Operation Dystopia hits moonservice, ransomware group Akira’s hosting provider",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/14/international-operation-dystopia-hits-moonservice-ransomware-group-akiras-hosting-provider/",
+   "time": "2026-12-14T14:44:32Z",
+   "cat": "backup",
+   "cc": "NL",
+   "country": "Netherlands",
+   "lat": 52.1,
+   "lon": 5.3
+  },
+  {
+   "title": "Avant breach exposes identity data on nearly 11 million people",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/14/avant-breach-exposes-identity-data-on-nearly-11-million-people/",
+   "time": "2026-12-14T14:37:11Z",
+   "cat": "identity",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "time": "2026-12-14T14:04:56Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "SinCity Hosting breach update: Unsubstantiated claims and a disputed accusation",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/14/sincity-hosting-breach-update-unsubstantiated-claims-and-a-disputed-accusation/",
+   "time": "2026-12-14T13:32:22Z",
+   "cat": "db"
+  },
+  {
+   "title": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
+   "source": "The Record",
+   "url": "https://therecord.media/poland-airline-cyberattack-europe",
+   "time": "2026-12-14T13:15:00Z",
+   "cat": "db",
+   "cc": "PL",
+   "country": "Poland",
+   "lat": 51.9,
+   "lon": 19.1
+  },
+  {
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "time": "2026-12-14T10:40:07Z",
+   "cat": "db"
+  },
+  {
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "time": "2026-12-14T10:03:00Z",
+   "cat": "cloud"
+  },
+  {
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "time": "2026-12-14T07:48:35Z",
+   "cat": "cloud"
+  },
+  {
+   "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+   "source": "The Record",
+   "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+   "time": "2026-12-14T00:00:00Z",
+   "cat": "db",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
   {
    "title": "This autumn, AI agents began stealing money from lenders and banks — read Group-1B’s report",
    "source": "DataBreaches.net",
@@ -65,24 +155,6 @@
    "cat": "db"
   },
   {
-   "title": "Maryland is 1st state to declare emergency over cyberattacks targeting government agencies",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/11/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
-   "time": "2026-12-12T01:47:14Z",
-   "cat": "identity",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
-   "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
-   "source": "The Record",
-   "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
-   "time": "2026-12-11T21:02:00Z",
-   "cat": "db"
-  },
-  {
    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
@@ -92,27 +164,6 @@
    "country": "Ireland",
    "lat": 53.4,
    "lon": -8.2
-  },
-  {
-   "title": "Rockwood teachers report thousands stolen from Anthem health savings accounts",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/11/rockwood-teachers-report-thousands-stolen-from-anthem-health-savings-accounts/",
-   "time": "2026-12-11T19:26:08Z",
-   "cat": "identity"
-  },
-  {
-   "title": "Delta Airlines Data Breach: Examining the Data Tranche; What We Know So Far",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/11/delta-airlines-data-breach-examining-the-data-tranche-what-we-know-so-far/",
-   "time": "2026-12-11T19:13:50Z",
-   "cat": "cloud"
-  },
-  {
-   "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
-   "source": "The Record",
-   "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
-   "time": "2026-12-11T18:55:00Z",
-   "cat": "db"
   },
   {
    "title": "Czech government shuts down IT systems to contain cyberattack",
@@ -154,20 +205,6 @@
    "cat": "cicd"
   },
   {
-   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-   "time": "2026-12-11T10:58:58Z",
-   "cat": "cicd"
-  },
-  {
-   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-   "time": "2026-12-11T09:34:17Z",
-   "cat": "ai"
-  },
-  {
    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
@@ -190,17 +227,6 @@
    "lon": 100.9
   },
   {
-   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-   "time": "2026-12-11T07:04:46Z",
-   "cat": "db",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
    "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
@@ -220,20 +246,6 @@
    "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
    "time": "2026-12-10T18:18:28Z",
    "cat": "laptop"
-  },
-  {
-   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-   "time": "2026-12-10T10:45:54Z",
-   "cat": "ai"
-  },
-  {
-   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "time": "2026-12-10T06:25:53Z",
-   "cat": "ai"
   }
  ],
  "breaches": [
