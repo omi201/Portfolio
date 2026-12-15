@@ -1,6 +1,117 @@
 {
- "updated": "2026-12-14T15:00:31Z",
+ "updated": "2026-12-15T08:49:20Z",
  "incidents": [
+  {
+   "title": "Barnes & Noble discloses data breach exposing customer info",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "time": "2026-12-15T07:29:12Z",
+   "cat": "db"
+  },
+  {
+   "title": "FTC Rescinds Policy Statement On Breaches Suffered By Health Apps",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/",
+   "time": "2026-12-15T01:14:25Z",
+   "cat": "db"
+  },
+  {
+   "title": "RU: Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/14/ru-moscow-film-school-suspends-instructor-after-hackers-expose-sexual-harassment-allegations/",
+   "time": "2026-12-15T01:09:54Z",
+   "cat": "db",
+   "cc": "RU",
+   "country": "Russia",
+   "lat": 61.5,
+   "lon": 105.3
+  },
+  {
+   "title": "Barnes & Noble warns customers of data breach",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/",
+   "time": "2026-12-15T01:08:44Z",
+   "cat": "db"
+  },
+  {
+   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+   "time": "2026-12-14T21:56:54Z",
+   "cat": "cicd"
+  },
+  {
+   "title": "Official Windows Mailbird installer compromised to push malware",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+   "time": "2026-12-14T20:59:49Z",
+   "cat": "cicd"
+  },
+  {
+   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+   "source": "The Record",
+   "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
+   "time": "2026-12-14T20:00:00Z",
+   "cat": "backup",
+   "cc": "NZ",
+   "country": "New Zealand",
+   "lat": -41.3,
+   "lon": 174.8
+  },
+  {
+   "title": "Microsoft’s NemesIIS nightmare deepens as ransomware crews pile on",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-on/",
+   "time": "2026-12-14T17:35:50Z",
+   "cat": "backup"
+  },
+  {
+   "title": "International law enforcement maneuver takes down Akira ransomware gang",
+   "source": "The Record",
+   "url": "https://therecord.media/akira-ransomware-takedown",
+   "time": "2026-12-14T17:09:00Z",
+   "cat": "backup"
+  },
+  {
+   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+   "time": "2026-12-14T16:52:05Z",
+   "cat": "backup",
+   "cc": "UA",
+   "country": "Ukraine",
+   "lat": 48.4,
+   "lon": 31.2
+  },
+  {
+   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+   "time": "2026-12-14T16:36:17Z",
+   "cat": "backup",
+   "cc": "RO",
+   "country": "Romania",
+   "lat": 45.9,
+   "lon": 24.9
+  },
+  {
+   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+   "time": "2026-12-14T15:37:39Z",
+   "cat": "ai"
+  },
+  {
+   "title": "U.S. Space, Energy And Patent Agencies Hit By New AI Hacking Wave, Data Shows",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/14/u-s-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/",
+   "time": "2026-12-14T15:08:05Z",
+   "cat": "ai",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
   {
    "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
    "source": "The Record",
@@ -49,17 +160,6 @@
    "cat": "db"
   },
   {
-   "title": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
-   "source": "The Record",
-   "url": "https://therecord.media/poland-airline-cyberattack-europe",
-   "time": "2026-12-14T13:15:00Z",
-   "cat": "db",
-   "cc": "PL",
-   "country": "Poland",
-   "lat": 51.9,
-   "lon": 19.1
-  },
-  {
    "title": "Deloitte discloses data breach affecting employee payroll info",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
@@ -81,17 +181,6 @@
    "cat": "cloud"
   },
   {
-   "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
-   "source": "The Record",
-   "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
-   "time": "2026-12-14T00:00:00Z",
-   "cat": "db",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
-  },
-  {
    "title": "This autumn, AI agents began stealing money from lenders and banks — read Group-1B’s report",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/",
@@ -106,17 +195,10 @@
    "cat": "cloud"
   },
   {
-   "title": "EVE Online data breach exposes players’ real-world identities",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/",
-   "time": "2026-12-13T02:27:54Z",
-   "cat": "identity"
-  },
-  {
-   "title": "Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/",
-   "time": "2026-12-12T15:49:06Z",
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "time": "2026-12-12T17:50:56Z",
    "cat": "db"
   },
   {
@@ -141,49 +223,6 @@
    "cat": "ai"
   },
   {
-   "title": "“Kazu” arrested in Morocco over ManageMyHealth cyberattack",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/11/kazu-arrested-in-morocco-over-managemyhealth-cyberattack/",
-   "time": "2026-12-12T03:44:54Z",
-   "cat": "backup"
-  },
-  {
-   "title": "Data breach impacts 500k customers – Ryanair",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/11/data-breach-impacts-500k-customers-ryanair/",
-   "time": "2026-12-12T02:13:15Z",
-   "cat": "db"
-  },
-  {
-   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "time": "2026-12-11T20:16:48Z",
-   "cat": "db",
-   "cc": "IE",
-   "country": "Ireland",
-   "lat": 53.4,
-   "lon": -8.2
-  },
-  {
-   "title": "Czech government shuts down IT systems to contain cyberattack",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-   "time": "2026-12-11T18:20:25Z",
-   "cat": "db",
-   "cc": "CZ",
-   "country": "Czechia",
-   "lat": 49.8,
-   "lon": 15.5
-  },
-  {
-   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-   "time": "2026-12-11T17:09:20Z",
-   "cat": "backup"
-  },
-  {
    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
@@ -203,49 +242,6 @@
    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
    "time": "2026-12-11T12:00:03Z",
    "cat": "cicd"
-  },
-  {
-   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-   "time": "2026-12-11T09:19:37Z",
-   "cat": "laptop",
-   "cc": "CN",
-   "country": "China",
-   "lat": 35.9,
-   "lon": 104.2
-  },
-  {
-   "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-   "time": "2026-12-11T07:19:57Z",
-   "cat": "laptop",
-   "cc": "TH",
-   "country": "Thailand",
-   "lat": 15.9,
-   "lon": 100.9
-  },
-  {
-   "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-   "time": "2026-12-11T06:35:13Z",
-   "cat": "db"
-  },
-  {
-   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-   "time": "2026-12-11T05:03:54Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-   "time": "2026-12-10T18:18:28Z",
-   "cat": "laptop"
   }
  ],
  "breaches": [
