@@ -1,6 +1,82 @@
 {
- "updated": "2026-12-15T08:49:20Z",
+ "updated": "2026-12-15T15:00:32Z",
  "incidents": [
+  {
+   "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
+   "source": "The Record",
+   "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+   "time": "2026-12-15T14:05:00Z",
+   "cat": "ai",
+   "cc": "UA",
+   "country": "Ukraine",
+   "lat": 48.4,
+   "lon": 31.2
+  },
+  {
+   "title": "IT impersonators hack Austin Health and other key Victorian health services",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/15/it-impersonators-hack-austin-health-and-other-key-victorian-health-services/",
+   "time": "2026-12-15T13:49:44Z",
+   "cat": "db",
+   "cc": "AU",
+   "country": "Australia",
+   "lat": -25.3,
+   "lon": 133.8
+  },
+  {
+   "title": "Insurance giants MetLife and Mutual of Omaha reveal breaches",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/15/insurance-giants-metlife-and-mutual-of-omaha-reveal-breaches/",
+   "time": "2026-12-15T13:49:30Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Cyberattack on Spanish payment platform may have exposed data from 500,000 bank cards",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/15/cyberattack-on-spanish-payment-platform-may-have-exposed-data-from-500000-bank-cards/",
+   "time": "2026-12-15T13:49:17Z",
+   "cat": "db",
+   "cc": "ES",
+   "country": "Spain",
+   "lat": 40.4,
+   "lon": -3.7
+  },
+  {
+   "title": "Nine state Affordable Care Act marketplaces went down amid possible cyberattack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/15/nine-state-affordable-care-act-marketplaces-went-down-amid-possible-cyberattack/",
+   "time": "2026-12-15T13:49:07Z",
+   "cat": "db",
+   "cc": "MX",
+   "country": "Mexico",
+   "lat": 23.6,
+   "lon": -102.6
+  },
+  {
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "time": "2026-12-15T12:35:00Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Woolworths reports $180 million sales loss after cyberattacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "time": "2026-12-15T11:14:19Z",
+   "cat": "db",
+   "cc": "AU",
+   "country": "Australia",
+   "lat": -25.3,
+   "lon": 133.8
+  },
+  {
+   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+   "time": "2026-12-15T08:55:30Z",
+   "cat": "laptop"
+  },
   {
    "title": "Barnes & Noble discloses data breach exposing customer info",
    "source": "BleepingComputer",
@@ -102,17 +178,6 @@
    "cat": "ai"
   },
   {
-   "title": "U.S. Space, Energy And Patent Agencies Hit By New AI Hacking Wave, Data Shows",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/14/u-s-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/",
-   "time": "2026-12-14T15:08:05Z",
-   "cat": "ai",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
    "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
    "source": "The Record",
    "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
@@ -124,40 +189,11 @@
    "lon": 105.3
   },
   {
-   "title": "International Operation Dystopia hits moonservice, ransomware group Akira’s hosting provider",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/14/international-operation-dystopia-hits-moonservice-ransomware-group-akiras-hosting-provider/",
-   "time": "2026-12-14T14:44:32Z",
-   "cat": "backup",
-   "cc": "NL",
-   "country": "Netherlands",
-   "lat": 52.1,
-   "lon": 5.3
-  },
-  {
-   "title": "Avant breach exposes identity data on nearly 11 million people",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/14/avant-breach-exposes-identity-data-on-nearly-11-million-people/",
-   "time": "2026-12-14T14:37:11Z",
-   "cat": "identity",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
    "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
    "time": "2026-12-14T14:04:56Z",
    "cat": "laptop"
-  },
-  {
-   "title": "SinCity Hosting breach update: Unsubstantiated claims and a disputed accusation",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/14/sincity-hosting-breach-update-unsubstantiated-claims-and-a-disputed-accusation/",
-   "time": "2026-12-14T13:32:22Z",
-   "cat": "db"
   },
   {
    "title": "Deloitte discloses data breach affecting employee payroll info",
@@ -181,32 +217,11 @@
    "cat": "cloud"
   },
   {
-   "title": "This autumn, AI agents began stealing money from lenders and banks — read Group-1B’s report",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/",
-   "time": "2026-12-13T18:07:23Z",
-   "cat": "ai"
-  },
-  {
    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
    "time": "2026-12-13T06:14:43Z",
    "cat": "cloud"
-  },
-  {
-   "title": "EVE Online data breach exposes players' real-world identities",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-   "time": "2026-12-12T17:50:56Z",
-   "cat": "db"
-  },
-  {
-   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-   "time": "2026-12-12T15:16:54Z",
-   "cat": "ai"
   },
   {
    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
@@ -235,13 +250,6 @@
    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
    "time": "2026-12-11T13:37:18Z",
    "cat": "laptop"
-  },
-  {
-   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-   "time": "2026-12-11T12:00:03Z",
-   "cat": "cicd"
   }
  ],
  "breaches": [
