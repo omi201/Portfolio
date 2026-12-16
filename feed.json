@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-15T15:00:32Z",
+ "updated": "2026-12-16T05:07:04Z",
  "incidents": [
+  {
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "time": "2026-12-15T20:53:52Z",
+   "cat": "identity",
+   "cc": "ES",
+   "country": "Spain",
+   "lat": 40.4,
+   "lon": -3.7
+  },
+  {
+   "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+   "source": "The Record",
+   "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+   "time": "2026-12-15T18:26:00Z",
+   "cat": "db"
+  },
+  {
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "time": "2026-12-15T16:00:30Z",
+   "cat": "identity"
+  },
   {
    "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
    "source": "The Record",
@@ -135,20 +160,6 @@
    "lon": 174.8
   },
   {
-   "title": "Microsoft’s NemesIIS nightmare deepens as ransomware crews pile on",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-on/",
-   "time": "2026-12-14T17:35:50Z",
-   "cat": "backup"
-  },
-  {
-   "title": "International law enforcement maneuver takes down Akira ransomware gang",
-   "source": "The Record",
-   "url": "https://therecord.media/akira-ransomware-takedown",
-   "time": "2026-12-14T17:09:00Z",
-   "cat": "backup"
-  },
-  {
    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
@@ -176,31 +187,6 @@
    "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
    "time": "2026-12-14T15:37:39Z",
    "cat": "ai"
-  },
-  {
-   "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
-   "source": "The Record",
-   "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
-   "time": "2026-12-14T14:45:00Z",
-   "cat": "db",
-   "cc": "RU",
-   "country": "Russia",
-   "lat": 61.5,
-   "lon": 105.3
-  },
-  {
-   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "time": "2026-12-14T14:04:56Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "Deloitte discloses data breach affecting employee payroll info",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-   "time": "2026-12-14T10:40:07Z",
-   "cat": "db"
   },
   {
    "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
@@ -250,6 +236,24 @@
    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
    "time": "2026-12-11T13:37:18Z",
    "cat": "laptop"
+  },
+  {
+   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "time": "2026-12-11T12:00:03Z",
+   "cat": "cicd"
+  },
+  {
+   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "time": "2026-12-11T09:19:37Z",
+   "cat": "laptop",
+   "cc": "CN",
+   "country": "China",
+   "lat": 35.9,
+   "lon": 104.2
   }
  ],
  "breaches": [
@@ -396,6 +400,26 @@
  ],
  "kev": [
   {
+   "cve": "CVE-2026-142119",
+   "vendor": "ONLYOFFICE",
+   "product": "Workspace",
+   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "added": "2026-12-15",
+   "due": "2026-12-18",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+  },
+  {
+   "cve": "CVE-2026-123903",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter Server",
+   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "added": "2026-12-15",
+   "due": "2026-12-18",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+  },
+  {
    "cve": "CVE-2026-140097",
    "vendor": "Vite",
    "product": "Vite",
@@ -474,26 +498,6 @@
    "due": "2026-12-12",
    "ransomware": true,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
-  },
-  {
-   "cve": "CVE-2026-145717",
-   "vendor": "F5",
-   "product": "BIG-IP APM",
-   "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-   "added": "2026-12-09",
-   "due": "2026-12-12",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
-  },
-  {
-   "cve": "CVE-2026-144435",
-   "vendor": "F5",
-   "product": "AI Guardrails and Red Team",
-   "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-   "added": "2026-12-09",
-   "due": "2026-12-23",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
   }
  ],
  "sources": [
