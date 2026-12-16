@@ -1,6 +1,104 @@
 {
- "updated": "2026-12-16T05:07:04Z",
+ "updated": "2026-12-16T15:00:32Z",
  "incidents": [
+  {
+   "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
+   "source": "The Record",
+   "url": "https://therecord.media/czech-republic-cyberattack-babis",
+   "time": "2026-12-16T14:45:00Z",
+   "cat": "db",
+   "cc": "CZ",
+   "country": "Czechia",
+   "lat": 49.8,
+   "lon": 15.5
+  },
+  {
+   "title": "Scottish health board warned twice before hackers stole two decades of patient data",
+   "source": "The Record",
+   "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+   "time": "2026-12-16T13:30:00Z",
+   "cat": "backup",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+   "source": "The Record",
+   "url": "https://therecord.media/trend-micro-nemesiis-breach",
+   "time": "2026-12-16T10:32:00Z",
+   "cat": "identity",
+   "cc": "JP",
+   "country": "Japan",
+   "lat": 36.2,
+   "lon": 138.3
+  },
+  {
+   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+   "time": "2026-12-16T10:24:02Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "time": "2026-12-16T09:34:00Z",
+   "cat": "ai",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "time": "2026-12-16T08:29:14Z",
+   "cat": "backup"
+  },
+  {
+   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "time": "2026-12-16T07:19:18Z",
+   "cat": "db"
+  },
+  {
+   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+   "time": "2026-12-16T07:14:09Z",
+   "cat": "backup",
+   "cc": "IL",
+   "country": "Israel",
+   "lat": 31.0,
+   "lon": 34.9
+  },
+  {
+   "title": "Hackers target Israeli company with military ties in destructive cyberattack",
+   "source": "The Record",
+   "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
+   "time": "2026-12-16T07:00:00Z",
+   "cat": "laptop",
+   "cc": "IL",
+   "country": "Israel",
+   "lat": 31.0,
+   "lon": 34.9
+  },
+  {
+   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "time": "2026-12-16T05:46:48Z",
+   "cat": "cloud",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
   {
    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
    "source": "BleepingComputer",
@@ -13,29 +111,11 @@
    "lon": -3.7
   },
   {
-   "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
-   "source": "The Record",
-   "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-   "time": "2026-12-15T18:26:00Z",
-   "cat": "db"
-  },
-  {
    "title": "Trend Micro discloses data breach after NemesIIS attacks",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
    "time": "2026-12-15T16:00:30Z",
    "cat": "identity"
-  },
-  {
-   "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
-   "source": "The Record",
-   "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
-   "time": "2026-12-15T14:05:00Z",
-   "cat": "ai",
-   "cc": "UA",
-   "country": "Ukraine",
-   "lat": 48.4,
-   "lon": 31.2
   },
   {
    "title": "IT impersonators hack Austin Health and other key Victorian health services",
@@ -103,13 +183,6 @@
    "cat": "laptop"
   },
   {
-   "title": "Barnes & Noble discloses data breach exposing customer info",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-   "time": "2026-12-15T07:29:12Z",
-   "cat": "db"
-  },
-  {
    "title": "FTC Rescinds Policy Statement On Breaches Suffered By Health Apps",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/",
@@ -135,31 +208,6 @@
    "cat": "db"
   },
   {
-   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "time": "2026-12-14T21:56:54Z",
-   "cat": "cicd"
-  },
-  {
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "time": "2026-12-14T20:59:49Z",
-   "cat": "cicd"
-  },
-  {
-   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
-   "source": "The Record",
-   "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
-   "time": "2026-12-14T20:00:00Z",
-   "cat": "backup",
-   "cc": "NZ",
-   "country": "New Zealand",
-   "lat": -41.3,
-   "lon": 174.8
-  },
-  {
    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
@@ -169,17 +217,6 @@
    "country": "Ukraine",
    "lat": 48.4,
    "lon": 31.2
-  },
-  {
-   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-   "time": "2026-12-14T16:36:17Z",
-   "cat": "backup",
-   "cc": "RO",
-   "country": "Romania",
-   "lat": 45.9,
-   "lon": 24.9
   },
   {
    "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
@@ -229,31 +266,6 @@
    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
    "time": "2026-12-11T16:41:37Z",
    "cat": "laptop"
-  },
-  {
-   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-   "time": "2026-12-11T13:37:18Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-   "time": "2026-12-11T12:00:03Z",
-   "cat": "cicd"
-  },
-  {
-   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-   "time": "2026-12-11T09:19:37Z",
-   "cat": "laptop",
-   "cc": "CN",
-   "country": "China",
-   "lat": 35.9,
-   "lon": 104.2
   }
  ],
  "breaches": [
