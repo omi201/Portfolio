@@ -1,6 +1,132 @@
 {
- "updated": "2026-12-16T15:00:32Z",
+ "updated": "2026-12-16T20:22:21Z",
  "incidents": [
+  {
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "time": "2026-12-16T19:04:36Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "time": "2026-12-16T18:49:03Z",
+   "cat": "identity"
+  },
+  {
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "time": "2026-12-16T18:15:05Z",
+   "cat": "db"
+  },
+  {
+   "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+   "source": "The Record",
+   "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+   "time": "2026-12-16T17:24:00Z",
+   "cat": "db"
+  },
+  {
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "time": "2026-12-16T16:56:17Z",
+   "cat": "cicd"
+  },
+  {
+   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "time": "2026-12-16T16:46:07Z",
+   "cat": "backup",
+   "cc": "IL",
+   "country": "Israel",
+   "lat": 31.0,
+   "lon": 34.9
+  },
+  {
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "time": "2026-12-16T15:28:51Z",
+   "cat": "laptop",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "Hacker’s server reveals 742,000 Frontier Airlines booking records and payment-card data",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/16/hackers-server-reveals-742000-frontier-airlines-booking-records-and-payment-card-data/",
+   "time": "2026-12-16T15:02:29Z",
+   "cat": "db"
+  },
+  {
+   "title": "UK: Scottish health board warned twice before hackers stole two decades of patient data",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/16/uk-scottish-health-board-warned-twice-before-hackers-stole-two-decades-of-patient-data/",
+   "time": "2026-12-16T15:02:19Z",
+   "cat": "backup",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "Almost 150,000 hit in latest data leak through VodafoneZiggo’s vendor",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/16/almost-150000-hit-in-latest-data-leak-through-vodafoneziggos-vendor/",
+   "time": "2026-12-16T15:02:01Z",
+   "cat": "db",
+   "cc": "NL",
+   "country": "Netherlands",
+   "lat": 52.1,
+   "lon": 5.3
+  },
+  {
+   "title": "JPN: Outgoing Park24 Chief Apologizes for Times Car Data Breach",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/16/jpn-outgoing-park24-chief-apologizes-for-times-car-data-breach/",
+   "time": "2026-12-16T15:01:43Z",
+   "cat": "db"
+  },
+  {
+   "title": "UK: The Range, Homebase and Wilko warn customer data breached in cyber attack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/16/uk-the-range-homebase-and-wilko-warn-customer-data-breached-in-cyber-attack/",
+   "time": "2026-12-16T15:01:29Z",
+   "cat": "db",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "Hong Kong Proposes 48-Hour Mandatory Data Breach Reporting, Fines up to $8M",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/16/hong-kong-proposes-48-hour-mandatory-data-breach-reporting-fines-up-to-8m/",
+   "time": "2026-12-16T15:01:12Z",
+   "cat": "db",
+   "cc": "HK",
+   "country": "Hong Kong",
+   "lat": 22.3,
+   "lon": 114.2
+  },
+  {
+   "title": "Japanese cybersecurity giant Trend Micro breached through NemesIIS vulnerability",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/16/japanese-cybersecurity-giant-trend-micro-breached-through-nemesiis-vulnerability/",
+   "time": "2026-12-16T15:00:15Z",
+   "cat": "identity",
+   "cc": "JP",
+   "country": "Japan",
+   "lat": 36.2,
+   "lon": 138.3
+  },
   {
    "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
    "source": "The Record",
@@ -22,17 +148,6 @@
    "country": "United Kingdom",
    "lat": 54.0,
    "lon": -2.5
-  },
-  {
-   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
-   "source": "The Record",
-   "url": "https://therecord.media/trend-micro-nemesiis-breach",
-   "time": "2026-12-16T10:32:00Z",
-   "cat": "identity",
-   "cc": "JP",
-   "country": "Japan",
-   "lat": 36.2,
-   "lon": 138.3
   },
   {
    "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
@@ -72,17 +187,6 @@
    "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
    "time": "2026-12-16T07:14:09Z",
    "cat": "backup",
-   "cc": "IL",
-   "country": "Israel",
-   "lat": 31.0,
-   "lon": 34.9
-  },
-  {
-   "title": "Hackers target Israeli company with military ties in destructive cyberattack",
-   "source": "The Record",
-   "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
-   "time": "2026-12-16T07:00:00Z",
-   "cat": "laptop",
    "cc": "IL",
    "country": "Israel",
    "lat": 31.0,
@@ -129,83 +233,11 @@
    "lon": 133.8
   },
   {
-   "title": "Insurance giants MetLife and Mutual of Omaha reveal breaches",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/15/insurance-giants-metlife-and-mutual-of-omaha-reveal-breaches/",
-   "time": "2026-12-15T13:49:30Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Cyberattack on Spanish payment platform may have exposed data from 500,000 bank cards",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/15/cyberattack-on-spanish-payment-platform-may-have-exposed-data-from-500000-bank-cards/",
-   "time": "2026-12-15T13:49:17Z",
-   "cat": "db",
-   "cc": "ES",
-   "country": "Spain",
-   "lat": 40.4,
-   "lon": -3.7
-  },
-  {
-   "title": "Nine state Affordable Care Act marketplaces went down amid possible cyberattack",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/15/nine-state-affordable-care-act-marketplaces-went-down-amid-possible-cyberattack/",
-   "time": "2026-12-15T13:49:07Z",
-   "cat": "db",
-   "cc": "MX",
-   "country": "Mexico",
-   "lat": 23.6,
-   "lon": -102.6
-  },
-  {
    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
    "time": "2026-12-15T12:35:00Z",
    "cat": "ai"
-  },
-  {
-   "title": "Woolworths reports $180 million sales loss after cyberattacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "time": "2026-12-15T11:14:19Z",
-   "cat": "db",
-   "cc": "AU",
-   "country": "Australia",
-   "lat": -25.3,
-   "lon": 133.8
-  },
-  {
-   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-   "time": "2026-12-15T08:55:30Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "FTC Rescinds Policy Statement On Breaches Suffered By Health Apps",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/",
-   "time": "2026-12-15T01:14:25Z",
-   "cat": "db"
-  },
-  {
-   "title": "RU: Moscow film school suspends instructor after hackers expose sexual harassment allegations",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/14/ru-moscow-film-school-suspends-instructor-after-hackers-expose-sexual-harassment-allegations/",
-   "time": "2026-12-15T01:09:54Z",
-   "cat": "db",
-   "cc": "RU",
-   "country": "Russia",
-   "lat": 61.5,
-   "lon": 105.3
-  },
-  {
-   "title": "Barnes & Noble warns customers of data breach",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/",
-   "time": "2026-12-15T01:08:44Z",
-   "cat": "db"
   },
   {
    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
@@ -238,34 +270,6 @@
    "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
    "time": "2026-12-14T07:48:35Z",
    "cat": "cloud"
-  },
-  {
-   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-   "time": "2026-12-13T06:14:43Z",
-   "cat": "cloud"
-  },
-  {
-   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-   "time": "2026-12-12T10:53:27Z",
-   "cat": "db"
-  },
-  {
-   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-   "time": "2026-12-12T10:10:06Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-   "time": "2026-12-11T16:41:37Z",
-   "cat": "laptop"
   }
  ],
  "breaches": [
@@ -412,104 +416,104 @@
  ],
  "kev": [
   {
-   "cve": "CVE-2026-142119",
-   "vendor": "ONLYOFFICE",
-   "product": "Workspace",
-   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "added": "2026-12-15",
-   "due": "2026-12-18",
+   "cve": "CVE-2022-32793",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
   },
   {
-   "cve": "CVE-2026-123903",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter Server",
-   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-   "added": "2026-12-15",
-   "due": "2026-12-18",
+   "cve": "CVE-2022-26771",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
   },
   {
-   "cve": "CVE-2026-140097",
-   "vendor": "Vite",
-   "product": "Vite",
-   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
-   "added": "2026-12-11",
-   "due": "2026-12-14",
+   "cve": "CVE-2024-3157",
+   "vendor": "Google",
+   "product": "Chromium",
+   "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
   },
   {
-   "cve": "CVE-2026-136858",
-   "vendor": "JetBrains",
-   "product": "TeamCity",
-   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
+   "cve": "CVE-2026-120017",
+   "vendor": "SAP",
+   "product": "NetWeaver AS ABAP and ABAP Platform",
+   "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
   },
   {
-   "cve": "CVE-2026-147577",
-   "vendor": "Fortinet",
-   "product": "FortiAnalyzer and FortiManager",
-   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
+   "cve": "CVE-2025-29927",
+   "vendor": "Vercel",
+   "product": "Next.js",
+   "name": "Vercel Next.js Improper Authorization Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
   },
   {
-   "cve": "CVE-2026-0342",
-   "vendor": "Palo Alto Networks",
-   "product": "PAN-OS",
-   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-24",
+   "cve": "CVE-2026-86934",
+   "vendor": "Claris",
+   "product": "FileMaker Server",
+   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
   },
   {
-   "cve": "CVE-2026-105519",
-   "vendor": "Microsoft",
-   "product": "Windows",
-   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "added": "2026-12-10",
-   "due": "2026-12-13",
+   "cve": "CVE-2026-58072",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "name": "Veeam Service Provider Console Path Traversal Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
   },
   {
-   "cve": "CVE-2026-23871",
-   "vendor": "Meta Platforms",
-   "product": "WhatsApp",
-   "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-   "added": "2026-12-09",
-   "due": "2026-12-23",
+   "cve": "CVE-2026-58073",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
   },
   {
-   "cve": "CVE-2026-52910",
-   "vendor": "Linux",
-   "product": "Kernel",
-   "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-   "added": "2026-12-09",
-   "due": "2026-12-12",
+   "cve": "CVE-2026-41225",
+   "vendor": "F5",
+   "product": "BIG-IP",
+   "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
   },
   {
-   "cve": "CVE-2026-142748",
-   "vendor": "Microsoft",
-   "product": ".NET Framework",
-   "name": "Microsoft .NET Framework Code Injection Vulnerability",
-   "added": "2026-12-09",
-   "due": "2026-12-12",
-   "ransomware": true,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+   "cve": "CVE-2025-54249",
+   "vendor": "Adobe",
+   "product": "Experience Manager",
+   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
   }
  ],
  "sources": [
