@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-17T15:00:37Z",
+ "updated": "2026-12-17T17:16:21Z",
  "incidents": [
+  {
+   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+   "time": "2026-12-17T15:01:11Z",
+   "cat": "backup"
+  },
   {
    "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
    "source": "The Record",
@@ -18,6 +25,13 @@
    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
    "time": "2026-12-17T14:27:54Z",
    "cat": "laptop"
+  },
+  {
+   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "time": "2026-12-17T14:24:20Z",
+   "cat": "ai"
   },
   {
    "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
@@ -193,28 +207,6 @@
    "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
    "time": "2026-12-16T16:56:17Z",
    "cat": "cicd"
-  },
-  {
-   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-   "time": "2026-12-16T16:46:07Z",
-   "cat": "backup",
-   "cc": "IL",
-   "country": "Israel",
-   "lat": 31.0,
-   "lon": 34.9
-  },
-  {
-   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-   "time": "2026-12-16T15:28:51Z",
-   "cat": "laptop",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
   },
   {
    "title": "Hacker’s server reveals 742,000 Frontier Airlines booking records and payment-card data",
