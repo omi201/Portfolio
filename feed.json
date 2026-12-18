@@ -1,23 +1,141 @@
 {
- "updated": "2026-12-17T17:16:21Z",
+ "updated": "2026-12-18T15:00:40Z",
  "incidents": [
+  {
+   "title": "AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/",
+   "time": "2026-12-18T14:00:05Z",
+   "cat": "cloud"
+  },
+  {
+   "title": "Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/",
+   "time": "2026-12-18T13:12:18Z",
+   "cat": "db",
+   "cc": "AU",
+   "country": "Australia",
+   "lat": -25.3,
+   "lon": 133.8
+  },
+  {
+   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+   "time": "2026-12-18T11:37:38Z",
+   "cat": "laptop",
+   "cc": "IR",
+   "country": "Iran",
+   "lat": 32.4,
+   "lon": 53.7
+  },
+  {
+   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+   "source": "The Record",
+   "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+   "time": "2026-12-18T11:26:00Z",
+   "cat": "db",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "time": "2026-12-18T11:24:48Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "time": "2026-12-18T10:20:40Z",
+   "cat": "db"
+  },
+  {
+   "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+   "source": "The Record",
+   "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+   "time": "2026-12-18T09:10:00Z",
+   "cat": "db",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "1Password links November security breach to fake job interview",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "time": "2026-12-18T08:13:51Z",
+   "cat": "identity"
+  },
+  {
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "time": "2026-12-18T06:04:58Z",
+   "cat": "backup"
+  },
+  {
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "time": "2026-12-18T06:00:54Z",
+   "cat": "cloud"
+  },
+  {
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "time": "2026-12-18T05:21:43Z",
+   "cat": "ai"
+  },
+  {
+   "title": "HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/",
+   "time": "2026-12-18T00:45:57Z",
+   "cat": "backup",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "Switzerland Indicted Two Russian Nationals in 8Base Ransomware Investigation; They Admitted to Crimes",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/17/switzerland-indicted-two-russian-nationals-in-8base-ransomware-investigation-they-admitted-to-crimes/",
+   "time": "2026-12-17T23:02:46Z",
+   "cat": "backup",
+   "cc": "CH",
+   "country": "Switzerland",
+   "lat": 46.8,
+   "lon": 8.2
+  },
+  {
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "time": "2026-12-17T20:19:23Z",
+   "cat": "identity"
+  },
+  {
+   "title": "Redis suffers security breach exposing customer database backups",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "time": "2026-12-17T19:24:00Z",
+   "cat": "db"
+  },
   {
    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
    "time": "2026-12-17T15:01:11Z",
    "cat": "backup"
-  },
-  {
-   "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
-   "source": "The Record",
-   "url": "https://therecord.media/belarus-silver-fox-china-malware",
-   "time": "2026-12-17T14:28:00Z",
-   "cat": "db",
-   "cc": "CN",
-   "country": "China",
-   "lat": 35.9,
-   "lon": 104.2
   },
   {
    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
@@ -32,17 +150,6 @@
    "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
    "time": "2026-12-17T14:24:20Z",
    "cat": "ai"
-  },
-  {
-   "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
-   "source": "The Record",
-   "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
-   "time": "2026-12-17T14:15:00Z",
-   "cat": "backup",
-   "cc": "IT",
-   "country": "Italy",
-   "lat": 42.8,
-   "lon": 12.6
   },
   {
    "title": "KR: Wonju disability center hit by ransomware",
@@ -138,118 +245,11 @@
    "cat": "laptop"
   },
   {
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "time": "2026-12-17T01:34:34Z",
-   "cat": "ai",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
-   "title": "Exclusive: Two small school districts hacked and leaked; access allegedly linked to credentials found on infostealer logs",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/",
-   "time": "2026-12-16T22:54:34Z",
-   "cat": "identity"
-  },
-  {
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "time": "2026-12-16T22:32:21Z",
-   "cat": "laptop",
-   "cc": "CH",
-   "country": "Switzerland",
-   "lat": 46.8,
-   "lon": 8.2
-  },
-  {
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "time": "2026-12-16T21:37:40Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "time": "2026-12-16T20:42:34Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "time": "2026-12-16T19:04:36Z",
-   "cat": "laptop"
-  },
-  {
    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
    "time": "2026-12-16T18:49:03Z",
    "cat": "identity"
-  },
-  {
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "time": "2026-12-16T18:15:05Z",
-   "cat": "db"
-  },
-  {
-   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "time": "2026-12-16T16:56:17Z",
-   "cat": "cicd"
-  },
-  {
-   "title": "Hacker’s server reveals 742,000 Frontier Airlines booking records and payment-card data",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/16/hackers-server-reveals-742000-frontier-airlines-booking-records-and-payment-card-data/",
-   "time": "2026-12-16T15:02:29Z",
-   "cat": "db"
-  },
-  {
-   "title": "UK: Scottish health board warned twice before hackers stole two decades of patient data",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/16/uk-scottish-health-board-warned-twice-before-hackers-stole-two-decades-of-patient-data/",
-   "time": "2026-12-16T15:02:19Z",
-   "cat": "backup",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
-  },
-  {
-   "title": "Almost 150,000 hit in latest data leak through VodafoneZiggo’s vendor",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/16/almost-150000-hit-in-latest-data-leak-through-vodafoneziggos-vendor/",
-   "time": "2026-12-16T15:02:01Z",
-   "cat": "db",
-   "cc": "NL",
-   "country": "Netherlands",
-   "lat": 52.1,
-   "lon": 5.3
-  },
-  {
-   "title": "JPN: Outgoing Park24 Chief Apologizes for Times Car Data Breach",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/16/jpn-outgoing-park24-chief-apologizes-for-times-car-data-breach/",
-   "time": "2026-12-16T15:01:43Z",
-   "cat": "db"
-  },
-  {
-   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-   "time": "2026-12-16T10:24:02Z",
-   "cat": "laptop"
   }
  ],
  "breaches": [
@@ -396,6 +396,36 @@
  ],
  "kev": [
   {
+   "cve": "CVE-2026-151754",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "added": "2026-12-17",
+   "due": "2026-12-20",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+  },
+  {
+   "cve": "CVE-2026-154269",
+   "vendor": "Drupal",
+   "product": "Core",
+   "name": "Drupal Core Missing Authorization Vulnerability",
+   "added": "2026-12-17",
+   "due": "2026-12-20",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+  },
+  {
+   "cve": "CVE-2026-133146",
+   "vendor": "Ping Identity",
+   "product": "PingAM",
+   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "added": "2026-12-17",
+   "due": "2026-12-20",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+  },
+  {
    "cve": "CVE-2022-32793",
    "vendor": "Apple",
    "product": "Multiple Products",
@@ -464,36 +494,6 @@
    "due": "2026-12-19",
    "ransomware": false,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
-  },
-  {
-   "cve": "CVE-2026-58073",
-   "vendor": "Veeam",
-   "product": "Service Provider Console",
-   "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073"
-  },
-  {
-   "cve": "CVE-2026-41225",
-   "vendor": "F5",
-   "product": "BIG-IP",
-   "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225"
-  },
-  {
-   "cve": "CVE-2025-54249",
-   "vendor": "Adobe",
-   "product": "Experience Manager",
-   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-30",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249"
   }
  ],
  "sources": [
