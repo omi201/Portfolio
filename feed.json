@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-18T15:00:40Z",
+ "updated": "2026-12-18T16:51:50Z",
  "incidents": [
+  {
+   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+   "source": "The Record",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "time": "2026-12-18T15:22:00Z",
+   "cat": "laptop",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+   "source": "The Record",
+   "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+   "time": "2026-12-18T15:21:00Z",
+   "cat": "db",
+   "cc": "PL",
+   "country": "Poland",
+   "lat": 51.9,
+   "lon": 19.1
+  },
   {
    "title": "AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs",
    "source": "DataBreaches.net",
@@ -54,17 +76,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
    "time": "2026-12-18T10:20:40Z",
    "cat": "db"
-  },
-  {
-   "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
-   "source": "The Record",
-   "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
-   "time": "2026-12-18T09:10:00Z",
-   "cat": "db",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
   },
   {
    "title": "1Password links November security breach to fake job interview",
@@ -243,13 +254,6 @@
    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
    "time": "2026-12-17T05:16:22Z",
    "cat": "laptop"
-  },
-  {
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "time": "2026-12-16T18:49:03Z",
-   "cat": "identity"
   }
  ],
  "breaches": [
