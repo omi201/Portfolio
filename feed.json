@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-19T15:00:33Z",
+ "updated": "2026-12-19T15:58:03Z",
  "incidents": [
+  {
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "time": "2026-12-19T15:17:34Z",
+   "cat": "db",
+   "cc": "JP",
+   "country": "Japan",
+   "lat": 36.2,
+   "lon": 138.3
+  },
   {
    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
    "source": "DataBreaches.net",
@@ -183,13 +194,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
    "time": "2026-12-17T19:24:00Z",
    "cat": "db"
-  },
-  {
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "time": "2026-12-17T15:01:11Z",
-   "cat": "backup"
   },
   {
    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
