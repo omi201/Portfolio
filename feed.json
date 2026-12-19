@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-18T16:51:50Z",
+ "updated": "2026-12-19T15:00:33Z",
  "incidents": [
+  {
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/",
+   "time": "2026-12-19T13:11:13Z",
+   "cat": "db"
+  },
+  {
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "time": "2026-12-19T06:49:06Z",
+   "cat": "cloud",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "time": "2026-12-18T22:41:27Z",
+   "cat": "db"
+  },
+  {
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "time": "2026-12-18T20:12:09Z",
+   "cat": "db",
+   "cc": "PL",
+   "country": "Poland",
+   "lat": 51.9,
+   "lon": 19.1
+  },
+  {
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "time": "2026-12-18T19:54:51Z",
+   "cat": "identity"
+  },
+  {
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "time": "2026-12-18T17:44:35Z",
+   "cat": "cloud"
+  },
   {
    "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
    "source": "The Record",
@@ -69,13 +119,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
    "time": "2026-12-18T11:24:48Z",
    "cat": "laptop"
-  },
-  {
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "time": "2026-12-18T10:20:40Z",
-   "cat": "db"
   },
   {
    "title": "1Password links November security breach to fake job interview",
@@ -149,13 +192,6 @@
    "cat": "backup"
   },
   {
-   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-   "time": "2026-12-17T14:27:54Z",
-   "cat": "laptop"
-  },
-  {
    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
@@ -163,53 +199,10 @@
    "cat": "ai"
   },
   {
-   "title": "KR: Wonju disability center hit by ransomware",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/17/kr-wonju-disability-center-hit-by-ransomware/",
-   "time": "2026-12-17T13:51:32Z",
-   "cat": "backup"
-  },
-  {
-   "title": "Alberta government hit by cyberattack, personal data accessed: minister",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/17/alberta-government-hit-by-cyberattack-personal-data-accessed-minister/",
-   "time": "2026-12-17T13:50:33Z",
-   "cat": "db",
-   "cc": "CA",
-   "country": "Canada",
-   "lat": 56.1,
-   "lon": -106.3
-  },
-  {
-   "title": "OH: City of Moraine investigating claimed cyberattack",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/17/oh-city-of-moraine-investigating-claimed-cyberattack/",
-   "time": "2026-12-17T13:50:29Z",
-   "cat": "db"
-  },
-  {
-   "title": "UK: Alconbury and Brampton Surgeries statement after data breach",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/17/uk-alconbury-and-brampton-surgeries-statement-after-data-breach/",
-   "time": "2026-12-17T13:49:58Z",
-   "cat": "db",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
-  },
-  {
    "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
    "time": "2026-12-17T12:57:41Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-   "time": "2026-12-17T11:19:46Z",
    "cat": "laptop"
   },
   {
@@ -254,6 +247,13 @@
    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
    "time": "2026-12-17T05:16:22Z",
    "cat": "laptop"
+  },
+  {
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "time": "2026-12-16T18:49:03Z",
+   "cat": "identity"
   }
  ],
  "breaches": [
@@ -400,104 +400,104 @@
  ],
  "kev": [
   {
-   "cve": "CVE-2026-151754",
-   "vendor": "Barracuda Networks",
-   "product": "Email Security Gateway (ESG)",
-   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "added": "2026-12-17",
-   "due": "2026-12-20",
+   "cve": "CVE-2026-152070",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup Improper Authorization Vulnerability",
+   "added": "2026-12-18",
+   "due": "2027-01-01",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
   },
   {
-   "cve": "CVE-2026-154269",
-   "vendor": "Drupal",
-   "product": "Core",
-   "name": "Drupal Core Missing Authorization Vulnerability",
-   "added": "2026-12-17",
-   "due": "2026-12-20",
+   "cve": "CVE-2026-152079",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2027-01-01",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
   },
   {
-   "cve": "CVE-2026-133146",
-   "vendor": "Ping Identity",
-   "product": "PingAM",
-   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-   "added": "2026-12-17",
-   "due": "2026-12-20",
+   "cve": "CVE-2026-146888",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
   },
   {
-   "cve": "CVE-2022-32793",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
+   "cve": "CVE-2026-146879",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
   },
   {
-   "cve": "CVE-2022-26771",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
+   "cve": "CVE-2026-146868",
+   "vendor": "Mitel",
+   "product": "MiCollab and MiVoice",
+   "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
   },
   {
-   "cve": "CVE-2024-3157",
-   "vendor": "Google",
-   "product": "Chromium",
-   "name": "Google Chromium Out-of-Bounds Write Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-30",
+   "cve": "CVE-2026-146859",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
   },
   {
-   "cve": "CVE-2026-120017",
-   "vendor": "SAP",
-   "product": "NetWeaver AS ABAP and ABAP Platform",
-   "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
+   "cve": "CVE-2026-146857",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab SQL Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
   },
   {
-   "cve": "CVE-2025-29927",
-   "vendor": "Vercel",
-   "product": "Next.js",
-   "name": "Vercel Next.js Improper Authorization Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
+   "cve": "CVE-2026-155117",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
   },
   {
-   "cve": "CVE-2026-86934",
-   "vendor": "Claris",
-   "product": "FileMaker Server",
-   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
+   "cve": "CVE-2026-155111",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
   },
   {
-   "cve": "CVE-2026-58072",
-   "vendor": "Veeam",
-   "product": "Service Provider Console",
-   "name": "Veeam Service Provider Console Path Traversal Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
+   "cve": "CVE-2026-155112",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
    "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072"
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
   }
  ],
  "sources": [
