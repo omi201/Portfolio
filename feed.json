@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-19T15:58:03Z",
+ "updated": "2026-12-20T15:00:33Z",
  "incidents": [
+  {
+   "title": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
+   "time": "2026-12-20T01:39:54Z",
+   "cat": "db"
+  },
+  {
+   "title": "About 350,000 Albertans may be affected by cyberattack, province says",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/",
+   "time": "2026-12-19T20:38:37Z",
+   "cat": "db",
+   "cc": "CA",
+   "country": "Canada",
+   "lat": 56.1,
+   "lon": -106.3
+  },
+  {
+   "title": "Oxnard Union confirms data breach two weeks after cyberattack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
+   "time": "2026-12-19T16:15:43Z",
+   "cat": "db"
+  },
   {
    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
    "source": "BleepingComputer",
@@ -160,28 +185,6 @@
    "cat": "ai"
   },
   {
-   "title": "HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/",
-   "time": "2026-12-18T00:45:57Z",
-   "cat": "backup",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
-   "title": "Switzerland Indicted Two Russian Nationals in 8Base Ransomware Investigation; They Admitted to Crimes",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/17/switzerland-indicted-two-russian-nationals-in-8base-ransomware-investigation-they-admitted-to-crimes/",
-   "time": "2026-12-17T23:02:46Z",
-   "cat": "backup",
-   "cc": "CH",
-   "country": "Switzerland",
-   "lat": 46.8,
-   "lon": 8.2
-  },
-  {
    "title": "Booking.com warns of third-party breach exposing ID verification data",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
@@ -251,16 +254,24 @@
    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
    "time": "2026-12-17T05:16:22Z",
    "cat": "laptop"
-  },
-  {
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "time": "2026-12-16T18:49:03Z",
-   "cat": "identity"
   }
  ],
  "breaches": [
+  {
+   "title": "Nestlé",
+   "domain": "nestle.com",
+   "accounts": 1048287,
+   "data": [
+    "Email addresses",
+    "Employers",
+    "Geographic locations",
+    "Job titles",
+    "Names"
+   ],
+   "breachDate": "2026-12-07",
+   "added": "2026-12-20T07:18:08Z",
+   "url": "https://haveibeenpwned.com/Breach/Nestle"
+  },
   {
    "title": "Fnatic",
    "domain": "fnatic.com",
@@ -385,21 +396,6 @@
    "breachDate": "2026-11-02",
    "added": "2026-11-20T19:17:16Z",
    "url": "https://haveibeenpwned.com/Breach/TooLost"
-  },
-  {
-   "title": "Careers360",
-   "domain": "careers360.com",
-   "accounts": 3609421,
-   "data": [
-    "Academic records",
-    "Castes",
-    "Email addresses",
-    "Genders",
-    "Names"
-   ],
-   "breachDate": "2026-11-14",
-   "added": "2026-11-20T03:44:54Z",
-   "url": "https://haveibeenpwned.com/Breach/Careers360"
   }
  ],
  "kev": [
