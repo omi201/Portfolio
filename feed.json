@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T15:00:33Z",
+ "updated": "2026-12-20T16:15:30Z",
  "incidents": [
+  {
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "time": "2026-12-20T15:26:44Z",
+   "cat": "db",
+   "cc": "RU",
+   "country": "Russia",
+   "lat": 61.5,
+   "lon": 105.3
+  },
   {
    "title": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
    "source": "DataBreaches.net",
@@ -246,13 +257,6 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
    "time": "2026-12-17T07:14:15Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "time": "2026-12-17T05:16:22Z",
    "cat": "laptop"
   }
  ],
