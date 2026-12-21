@@ -1,6 +1,67 @@
 {
- "updated": "2026-12-20T16:15:30Z",
+ "updated": "2026-12-21T15:00:40Z",
  "incidents": [
+  {
+   "title": "Why it took months — and a U.S. court deadline — for Navigate360 to warn victims of its hack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/21/why-it-took-months-and-a-u-s-court-deadline-for-navigate360-to-warn-victims-of-its-hack/",
+   "time": "2026-12-21T13:33:17Z",
+   "cat": "db",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+   "source": "The Record",
+   "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+   "time": "2026-12-21T13:15:00Z",
+   "cat": "db"
+  },
+  {
+   "title": "CH: Hackers posted police and judges’ data stolen from a Swiss canton’s staff database",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/21/ch-hackers-posted-police-and-judges-data-stolen-from-a-swiss-cantons-staff-database/",
+   "time": "2026-12-21T13:07:07Z",
+   "cat": "db",
+   "cc": "CH",
+   "country": "Switzerland",
+   "lat": 46.8,
+   "lon": 8.2
+  },
+  {
+   "title": "Attorney General James Secures $59 Million from AT&T for Failing to Protect Customers from Two Major Data Breaches",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/21/attorney-general-james-secures-59-million-from-att-for-failing-to-protect-customers-from-two-major-data-breaches/",
+   "time": "2026-12-21T13:06:52Z",
+   "cat": "db"
+  },
+  {
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "time": "2026-12-21T12:56:24Z",
+   "cat": "db",
+   "cc": "CH",
+   "country": "Switzerland",
+   "lat": 46.8,
+   "lon": 8.2
+  },
+  {
+   "title": "European railway operator Eurostar discloses data breach",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "time": "2026-12-21T11:38:02Z",
+   "cat": "db"
+  },
+  {
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "time": "2026-12-21T03:53:54Z",
+   "cat": "identity"
+  },
   {
    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
    "source": "BleepingComputer",
@@ -110,35 +171,6 @@
    "lon": -2.5
   },
   {
-   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
-   "source": "The Record",
-   "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-   "time": "2026-12-18T15:21:00Z",
-   "cat": "db",
-   "cc": "PL",
-   "country": "Poland",
-   "lat": 51.9,
-   "lon": 19.1
-  },
-  {
-   "title": "AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/",
-   "time": "2026-12-18T14:00:05Z",
-   "cat": "cloud"
-  },
-  {
-   "title": "Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/",
-   "time": "2026-12-18T13:12:18Z",
-   "cat": "db",
-   "cc": "AU",
-   "country": "Australia",
-   "lat": -25.3,
-   "lon": 133.8
-  },
-  {
    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
@@ -148,17 +180,6 @@
    "country": "Iran",
    "lat": 32.4,
    "lon": 53.7
-  },
-  {
-   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-   "source": "The Record",
-   "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-   "time": "2026-12-18T11:26:00Z",
-   "cat": "db",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
   },
   {
    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
@@ -194,20 +215,6 @@
    "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
    "time": "2026-12-18T05:21:43Z",
    "cat": "ai"
-  },
-  {
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "time": "2026-12-17T20:19:23Z",
-   "cat": "identity"
-  },
-  {
-   "title": "Redis suffers security breach exposing customer database backups",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "time": "2026-12-17T19:24:00Z",
-   "cat": "db"
   },
   {
    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
@@ -251,13 +258,6 @@
    "country": "United States",
    "lat": 39.5,
    "lon": -98.4
-  },
-  {
-   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-   "time": "2026-12-17T07:14:15Z",
-   "cat": "laptop"
   }
  ],
  "breaches": [
