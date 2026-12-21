@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-21T15:00:40Z",
+ "updated": "2026-12-21T20:21:47Z",
  "incidents": [
+  {
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "time": "2026-12-21T18:53:31Z",
+   "cat": "cloud",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "time": "2026-12-21T17:56:57Z",
+   "cat": "laptop",
+   "cc": "RU",
+   "country": "Russia",
+   "lat": 61.5,
+   "lon": 105.3
+  },
+  {
+   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+   "source": "The Record",
+   "url": "https://therecord.media/quest-cyberattack-data-sec",
+   "time": "2026-12-21T16:15:00Z",
+   "cat": "db"
+  },
+  {
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "time": "2026-12-21T15:26:55Z",
+   "cat": "identity"
+  },
+  {
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "time": "2026-12-21T15:10:41Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "time": "2026-12-21T15:01:11Z",
+   "cat": "identity"
+  },
+  {
+   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "source": "The Record",
+   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+   "time": "2026-12-21T15:00:00Z",
+   "cat": "db"
+  },
   {
    "title": "Why it took months — and a U.S. court deadline — for Navigate360 to warn victims of its hack",
    "source": "DataBreaches.net",
@@ -160,17 +217,6 @@
    "cat": "cloud"
   },
   {
-   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-   "source": "The Record",
-   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "time": "2026-12-18T15:22:00Z",
-   "cat": "laptop",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
-  },
-  {
    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
@@ -180,20 +226,6 @@
    "country": "Iran",
    "lat": 32.4,
    "lon": 53.7
-  },
-  {
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "time": "2026-12-18T11:24:48Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "1Password links November security breach to fake job interview",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-   "time": "2026-12-18T08:13:51Z",
-   "cat": "identity"
   },
   {
    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
@@ -222,42 +254,6 @@
    "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
    "time": "2026-12-17T14:24:20Z",
    "cat": "ai"
-  },
-  {
-   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "time": "2026-12-17T12:57:41Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-   "time": "2026-12-17T08:36:28Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-   "time": "2026-12-17T08:30:11Z",
-   "cat": "identity",
-   "cc": "AE",
-   "country": "UAE",
-   "lat": 23.4,
-   "lon": 53.8
-  },
-  {
-   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "time": "2026-12-17T08:01:26Z",
-   "cat": "ai",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
   }
  ],
  "breaches": [
