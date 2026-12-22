@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-22T15:00:40Z",
+ "updated": "2026-12-22T18:04:50Z",
  "incidents": [
+  {
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "time": "2026-12-22T16:32:08Z",
+   "cat": "ai"
+  },
+  {
+   "title": "USPS confirms cyberattack after ‘The Cabal’ claims data theft",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "time": "2026-12-22T15:43:16Z",
+   "cat": "backup",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
+   "time": "2026-12-22T15:32:48Z",
+   "cat": "db",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/",
+   "time": "2026-12-22T15:32:40Z",
+   "cat": "db",
+   "cc": "DE",
+   "country": "Germany",
+   "lat": 51.2,
+   "lon": 10.4
+  },
+  {
+   "title": "AU: Queensland Health confirms data breach affecting nearly 29,000 individuals",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/22/au-queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/",
+   "time": "2026-12-22T15:32:12Z",
+   "cat": "db",
+   "cc": "AU",
+   "country": "Australia",
+   "lat": -25.3,
+   "lon": 133.8
+  },
+  {
+   "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+   "source": "The Record",
+   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+   "time": "2026-12-22T15:30:00Z",
+   "cat": "db"
+  },
+  {
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "time": "2026-12-22T14:53:38Z",
+   "cat": "ai"
+  },
   {
    "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
    "source": "The Record",
@@ -18,17 +83,6 @@
    "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
    "time": "2026-12-22T12:19:00Z",
    "cat": "ai"
-  },
-  {
-   "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
-   "source": "The Record",
-   "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
-   "time": "2026-12-22T11:55:00Z",
-   "cat": "db",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
   },
   {
    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
@@ -70,13 +124,6 @@
    "cat": "db"
   },
   {
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "time": "2026-12-21T23:00:16Z",
-   "cat": "db"
-  },
-  {
    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
@@ -97,13 +144,6 @@
    "country": "Russia",
    "lat": 61.5,
    "lon": 105.3
-  },
-  {
-   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
-   "source": "The Record",
-   "url": "https://therecord.media/quest-cyberattack-data-sec",
-   "time": "2026-12-21T16:15:00Z",
-   "cat": "db"
   },
   {
    "title": "Coinbase discloses vendor data breach exposing KYC verification info",
@@ -181,17 +221,6 @@
    "cat": "identity"
   },
   {
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "time": "2026-12-20T15:26:44Z",
-   "cat": "db",
-   "cc": "RU",
-   "country": "Russia",
-   "lat": 61.5,
-   "lon": 105.3
-  },
-  {
    "title": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
@@ -208,20 +237,6 @@
    "country": "Canada",
    "lat": 56.1,
    "lon": -106.3
-  },
-  {
-   "title": "Oxnard Union confirms data breach two weeks after cyberattack",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
-   "time": "2026-12-19T16:15:43Z",
-   "cat": "db"
-  },
-  {
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/",
-   "time": "2026-12-19T13:11:13Z",
-   "cat": "db"
   },
   {
    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
@@ -251,13 +266,6 @@
    "country": "Iran",
    "lat": 32.4,
    "lon": 53.7
-  },
-  {
-   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-   "time": "2026-12-18T06:04:58Z",
-   "cat": "backup"
   }
  ],
  "breaches": [
@@ -404,6 +412,26 @@
  ],
  "kev": [
   {
+   "cve": "CVE-2026-138442",
+   "vendor": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "added": "2026-12-22",
+   "due": "2026-12-25",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+  },
+  {
+   "cve": "CVE-2026-145459",
+   "vendor": "Apple",
+   "product": "iOS and iPadOS",
+   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "added": "2026-12-22",
+   "due": "2026-12-25",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+  },
+  {
    "cve": "CVE-2026-152070",
    "vendor": "Acronis",
    "product": "Acronis Backup",
@@ -482,26 +510,6 @@
    "due": "2026-12-21",
    "ransomware": false,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
-  },
-  {
-   "cve": "CVE-2026-155111",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
-  },
-  {
-   "cve": "CVE-2026-155112",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
   }
  ],
  "sources": [
