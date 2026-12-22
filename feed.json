@@ -1,6 +1,81 @@
 {
- "updated": "2026-12-21T20:21:47Z",
+ "updated": "2026-12-22T15:00:40Z",
  "incidents": [
+  {
+   "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+   "source": "The Record",
+   "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+   "time": "2026-12-22T14:15:00Z",
+   "cat": "db",
+   "cc": "RU",
+   "country": "Russia",
+   "lat": 61.5,
+   "lon": 105.3
+  },
+  {
+   "title": "AI agents used in hacking campaign targeting US, European defense industries",
+   "source": "The Record",
+   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+   "time": "2026-12-22T12:19:00Z",
+   "cat": "ai"
+  },
+  {
+   "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
+   "source": "The Record",
+   "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
+   "time": "2026-12-22T11:55:00Z",
+   "cat": "db",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "time": "2026-12-22T11:11:31Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "time": "2026-12-22T10:05:05Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "time": "2026-12-22T09:01:11Z",
+   "cat": "backup",
+   "cc": "FR",
+   "country": "France",
+   "lat": 46.6,
+   "lon": 2.2
+  },
+  {
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "time": "2026-12-22T02:39:40Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "time": "2026-12-22T02:26:28Z",
+   "cat": "db"
+  },
+  {
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "time": "2026-12-21T23:00:16Z",
+   "cat": "db"
+  },
   {
    "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
    "source": "The Hacker News",
@@ -52,13 +127,6 @@
    "cat": "identity"
   },
   {
-   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
-   "source": "The Record",
-   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-   "time": "2026-12-21T15:00:00Z",
-   "cat": "db"
-  },
-  {
    "title": "Why it took months — and a U.S. court deadline — for Navigate360 to warn victims of its hack",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/21/why-it-took-months-and-a-u-s-court-deadline-for-navigate360-to-warn-victims-of-its-hack/",
@@ -68,13 +136,6 @@
    "country": "United States",
    "lat": 39.5,
    "lon": -98.4
-  },
-  {
-   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-   "source": "The Record",
-   "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
-   "time": "2026-12-21T13:15:00Z",
-   "cat": "db"
   },
   {
    "title": "CH: Hackers posted police and judges’ data stolen from a Swiss canton’s staff database",
@@ -156,17 +217,6 @@
    "cat": "db"
   },
   {
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "time": "2026-12-19T15:17:34Z",
-   "cat": "db",
-   "cc": "JP",
-   "country": "Japan",
-   "lat": 36.2,
-   "lon": 138.3
-  },
-  {
    "title": "Deloitte data breach exposed info of nearly 390,000 employees",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/19/deloitte-data-breach-exposed-info-of-nearly-390000-employees/",
@@ -183,31 +233,6 @@
    "country": "United States",
    "lat": 39.5,
    "lon": -98.4
-  },
-  {
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "time": "2026-12-18T22:41:27Z",
-   "cat": "db"
-  },
-  {
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "time": "2026-12-18T20:12:09Z",
-   "cat": "db",
-   "cc": "PL",
-   "country": "Poland",
-   "lat": 51.9,
-   "lon": 19.1
-  },
-  {
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "time": "2026-12-18T19:54:51Z",
-   "cat": "identity"
   },
   {
    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
@@ -233,27 +258,6 @@
    "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
    "time": "2026-12-18T06:04:58Z",
    "cat": "backup"
-  },
-  {
-   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "time": "2026-12-18T06:00:54Z",
-   "cat": "cloud"
-  },
-  {
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "time": "2026-12-18T05:21:43Z",
-   "cat": "ai"
-  },
-  {
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "time": "2026-12-17T14:24:20Z",
-   "cat": "ai"
   }
  ],
  "breaches": [
