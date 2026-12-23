@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-23T15:00:53Z",
+ "updated": "2026-12-23T18:00:34Z",
  "incidents": [
+  {
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "time": "2026-12-23T17:40:49Z",
+   "cat": "db"
+  },
+  {
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "time": "2026-12-23T16:50:51Z",
+   "cat": "cloud"
+  },
+  {
+   "title": "Fidelity becomes latest UK investment platform to report data breach",
+   "source": "The Record",
+   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+   "time": "2026-12-23T16:30:00Z",
+   "cat": "db",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "time": "2026-12-23T15:00:10Z",
+   "cat": "ai"
+  },
   {
    "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
    "source": "The Record",
@@ -222,38 +254,6 @@
    "country": "France",
    "lat": 46.6,
    "lon": 2.2
-  },
-  {
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "time": "2026-12-22T02:39:40Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-   "time": "2026-12-22T02:26:28Z",
-   "cat": "db"
-  },
-  {
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "time": "2026-12-21T23:00:16Z",
-   "cat": "db"
-  },
-  {
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "time": "2026-12-21T18:53:31Z",
-   "cat": "cloud",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
   }
  ],
  "breaches": [
