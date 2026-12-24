@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-24T15:00:52Z",
+ "updated": "2026-12-24T17:51:27Z",
  "incidents": [
+  {
+   "title": "How Hackers Are Stealing Your Deepest Secrets and AI is Helping",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/24/how-hackers-are-stealing-your-deepest-secrets-and-ai-is-helping/",
+   "time": "2026-12-24T16:49:14Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Singapore Health Group Investigates Cyberattack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/",
+   "time": "2026-12-24T16:30:18Z",
+   "cat": "db",
+   "cc": "SG",
+   "country": "Singapore",
+   "lat": 1.35,
+   "lon": 103.8
+  },
+  {
+   "title": "Melbourne Dental Clinic patients warned after two former staff steal private data",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/24/melbourne-dental-clinic-patients-warned-after-two-former-staff-steal-private-data/",
+   "time": "2026-12-24T16:27:50Z",
+   "cat": "db",
+   "cc": "AU",
+   "country": "Australia",
+   "lat": -25.3,
+   "lon": 133.8
+  },
   {
    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
    "source": "The Hacker News",
@@ -174,13 +203,6 @@
    "cat": "ai"
   },
   {
-   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/",
-   "time": "2026-12-23T12:29:14Z",
-   "cat": "ai"
-  },
-  {
    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
@@ -240,27 +262,24 @@
    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
    "time": "2026-12-23T08:06:55Z",
    "cat": "cloud"
-  },
-  {
-   "title": "Rethinking Data Breach Notification Laws: Regulatory Expectations Must Evolve",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/",
-   "time": "2026-12-23T00:27:24Z",
-   "cat": "cloud"
-  },
-  {
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "time": "2026-12-22T22:32:06Z",
-   "cat": "db",
-   "cc": "JP",
-   "country": "Japan",
-   "lat": 36.2,
-   "lon": 138.3
   }
  ],
  "breaches": [
+  {
+   "title": "CCIJP",
+   "domain": "ccijp.fr",
+   "accounts": 84944,
+   "data": [
+    "Dates of birth",
+    "Email addresses",
+    "Genders",
+    "Names",
+    "Nationalities"
+   ],
+   "breachDate": "2026-12-21",
+   "added": "2026-12-24T16:26:38Z",
+   "url": "https://haveibeenpwned.com/Breach/CCIJP"
+  },
   {
    "title": "Stanley Black & Decker",
    "domain": "stanleyblackanddecker.com",
@@ -389,17 +408,6 @@
    "breachDate": "2026-11-22",
    "added": "2026-11-29T23:50:14Z",
    "url": "https://haveibeenpwned.com/Breach/Decathlon"
-  },
-  {
-   "title": "Bromcom",
-   "domain": "bromcom.com",
-   "accounts": 355051,
-   "data": [
-    "Email addresses"
-   ],
-   "breachDate": "2026-09-06",
-   "added": "2026-11-23T06:36:04Z",
-   "url": "https://haveibeenpwned.com/Breach/Bromcom"
   }
  ],
  "kev": [
