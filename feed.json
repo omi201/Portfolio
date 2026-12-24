@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-23T18:00:34Z",
+ "updated": "2026-12-24T15:00:52Z",
  "incidents": [
+  {
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "time": "2026-12-24T14:09:37Z",
+   "cat": "identity",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "time": "2026-12-24T14:00:43Z",
+   "cat": "cloud",
+   "cc": "JP",
+   "country": "Japan",
+   "lat": 36.2,
+   "lon": 138.3
+  },
+  {
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "time": "2026-12-24T13:02:50Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "time": "2026-12-24T09:24:19Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "time": "2026-12-24T05:48:28Z",
+   "cat": "laptop",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "source": "The Record",
+   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+   "time": "2026-12-23T21:25:00Z",
+   "cat": "cloud"
+  },
+  {
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "time": "2026-12-23T20:56:29Z",
+   "cat": "db"
+  },
+  {
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "time": "2026-12-23T20:19:22Z",
+   "cat": "db",
+   "cc": "AU",
+   "country": "Australia",
+   "lat": -25.3,
+   "lon": 133.8
+  },
+  {
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "source": "The Record",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "time": "2026-12-23T20:00:00Z",
+   "cat": "backup",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "time": "2026-12-23T18:33:14Z",
+   "cat": "identity"
+  },
   {
    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
    "source": "BleepingComputer",
@@ -32,17 +122,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
    "time": "2026-12-23T15:00:10Z",
    "cat": "ai"
-  },
-  {
-   "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
-   "source": "The Record",
-   "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
-   "time": "2026-12-23T14:33:00Z",
-   "cat": "db",
-   "cc": "FR",
-   "country": "France",
-   "lat": 46.6,
-   "lon": 2.2
   },
   {
    "title": "Game marketplace itch.io discloses data breach affecting early users",
@@ -179,84 +258,24 @@
    "country": "Japan",
    "lat": 36.2,
    "lon": 138.3
-  },
-  {
-   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-   "time": "2026-12-22T21:25:12Z",
-   "cat": "cloud"
-  },
-  {
-   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
-   "source": "The Record",
-   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
-   "time": "2026-12-22T18:51:00Z",
-   "cat": "db"
-  },
-  {
-   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-   "time": "2026-12-22T17:42:41Z",
-   "cat": "identity"
-  },
-  {
-   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "time": "2026-12-22T16:32:08Z",
-   "cat": "ai"
-  },
-  {
-   "title": "USPS confirms cyberattack after ‘The Cabal’ claims data theft",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-   "time": "2026-12-22T15:43:16Z",
-   "cat": "backup",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
-   "title": "UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
-   "time": "2026-12-22T15:32:48Z",
-   "cat": "db",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
-  },
-  {
-   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-   "time": "2026-12-22T14:53:38Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-   "time": "2026-12-22T10:05:05Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-   "time": "2026-12-22T09:01:11Z",
-   "cat": "backup",
-   "cc": "FR",
-   "country": "France",
-   "lat": 46.6,
-   "lon": 2.2
   }
  ],
  "breaches": [
+  {
+   "title": "Stanley Black & Decker",
+   "domain": "stanleyblackanddecker.com",
+   "accounts": 4571203,
+   "data": [
+    "Email addresses",
+    "Names",
+    "Phone numbers",
+    "Physical addresses",
+    "Support tickets"
+   ],
+   "breachDate": "2026-12-17",
+   "added": "2026-12-23T18:38:13Z",
+   "url": "https://haveibeenpwned.com/Breach/StanleyBlackAndDecker"
+  },
   {
    "title": "Nestlé",
    "domain": "nestle.com",
@@ -381,24 +400,49 @@
    "breachDate": "2026-09-06",
    "added": "2026-11-23T06:36:04Z",
    "url": "https://haveibeenpwned.com/Breach/Bromcom"
-  },
-  {
-   "title": "Too Lost",
-   "domain": "toolost.com",
-   "accounts": 724323,
-   "data": [
-    "Dates of birth",
-    "Driver's licenses",
-    "Email addresses",
-    "Government issued IDs",
-    "IP addresses"
-   ],
-   "breachDate": "2026-11-02",
-   "added": "2026-11-20T19:17:16Z",
-   "url": "https://haveibeenpwned.com/Breach/TooLost"
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-156442",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+  },
+  {
+   "cve": "CVE-2026-125615",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+  },
+  {
+   "cve": "CVE-2026-144980",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+  },
   {
    "cve": "CVE-2026-138442",
    "vendor": "ServiceNow",
@@ -458,46 +502,6 @@
    "due": "2026-12-21",
    "ransomware": false,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
-  },
-  {
-   "cve": "CVE-2026-146868",
-   "vendor": "Mitel",
-   "product": "MiCollab and MiVoice",
-   "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
-  },
-  {
-   "cve": "CVE-2026-146859",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
-  },
-  {
-   "cve": "CVE-2026-146857",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab SQL Injection Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
-  },
-  {
-   "cve": "CVE-2026-155117",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
   }
  ],
  "sources": [
