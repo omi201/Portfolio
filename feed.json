@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-25T15:00:37Z",
+ "updated": "2026-12-25T17:53:08Z",
  "incidents": [
+  {
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "time": "2026-12-25T17:19:21Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
+   "time": "2026-12-25T15:39:06Z",
+   "cat": "db"
+  },
   {
    "title": "South Korea says cyberattack may have exposed data of 860,000 travelers",
    "source": "DataBreaches.net",
@@ -207,13 +221,6 @@
    "cat": "db"
   },
   {
-   "title": "CloudSEK allegedly hit by cyberattack, WhiteArmor hackers claim data theft",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/23/cloudsek-allegedly-hit-by-cyberattack-whitearmor-hackers-claim-data-theft/",
-   "time": "2026-12-23T12:30:05Z",
-   "cat": "cloud"
-  },
-  {
    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
@@ -255,17 +262,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
    "time": "2026-12-23T09:34:17Z",
    "cat": "ai"
-  },
-  {
-   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-   "time": "2026-12-23T08:30:49Z",
-   "cat": "db",
-   "cc": "IL",
-   "country": "Israel",
-   "lat": 31.0,
-   "lon": 34.9
   }
  ],
  "breaches": [
