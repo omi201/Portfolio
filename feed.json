@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-24T17:51:27Z",
+ "updated": "2026-12-25T15:00:37Z",
  "incidents": [
+  {
+   "title": "South Korea says cyberattack may have exposed data of 860,000 travelers",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/",
+   "time": "2026-12-25T13:57:11Z",
+   "cat": "ai",
+   "cc": "KR",
+   "country": "South Korea",
+   "lat": 36.5,
+   "lon": 127.9
+  },
+  {
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "time": "2026-12-25T06:09:38Z",
+   "cat": "db"
+  },
+  {
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "time": "2026-12-24T20:35:45Z",
+   "cat": "ai",
+   "cc": "SG",
+   "country": "Singapore",
+   "lat": 1.35,
+   "lon": 103.8
+  },
   {
    "title": "How Hackers Are Stealing Your Deepest Secrets and AI is Helping",
    "source": "DataBreaches.net",
@@ -185,24 +214,6 @@
    "cat": "cloud"
   },
   {
-   "title": "Sompo Japan warns of potential data breach affecting 27.6 million customer records",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/",
-   "time": "2026-12-23T12:29:46Z",
-   "cat": "db",
-   "cc": "JP",
-   "country": "Japan",
-   "lat": 36.2,
-   "lon": 138.3
-  },
-  {
-   "title": "Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/",
-   "time": "2026-12-23T12:29:35Z",
-   "cat": "ai"
-  },
-  {
    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
@@ -255,13 +266,6 @@
    "country": "Israel",
    "lat": 31.0,
    "lon": 34.9
-  },
-  {
-   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-   "time": "2026-12-23T08:06:55Z",
-   "cat": "cloud"
   }
  ],
  "breaches": [
