@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-25T17:53:08Z",
+ "updated": "2026-12-26T15:00:36Z",
  "incidents": [
+  {
+   "title": "The 2026 Public Breach Census",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
+   "time": "2026-12-26T13:06:03Z",
+   "cat": "db"
+  },
+  {
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "time": "2026-12-26T08:47:44Z",
+   "cat": "db"
+  },
+  {
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "time": "2026-12-26T06:46:11Z",
+   "cat": "db",
+   "cc": "AU",
+   "country": "Australia",
+   "lat": -25.3,
+   "lon": 133.8
+  },
   {
    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
    "source": "The Hacker News",
@@ -214,13 +239,6 @@
    "lon": 4.5
   },
   {
-   "title": "Cyberattack leaves servers of 13 of 14 affected institutions non-functional: Bangladesh Bank",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/23/cyberattack-leaves-servers-of-13-of-14-affected-institutions-non-functional-bangladesh-bank/",
-   "time": "2026-12-23T12:31:05Z",
-   "cat": "db"
-  },
-  {
    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
@@ -248,20 +266,6 @@
    "country": "United States",
    "lat": 39.5,
    "lon": -98.4
-  },
-  {
-   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-   "time": "2026-12-23T10:00:46Z",
-   "cat": "cloud"
-  },
-  {
-   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-   "time": "2026-12-23T09:34:17Z",
-   "cat": "ai"
   }
  ],
  "breaches": [
