@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-27T15:00:36Z",
+ "updated": "2026-12-27T17:27:20Z",
  "incidents": [
+  {
+   "title": "FreakHosting LTD security breach: entire customer database copied",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
+   "time": "2026-12-27T16:55:49Z",
+   "cat": "identity"
+  },
+  {
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "time": "2026-12-27T16:40:59Z",
+   "cat": "db",
+   "cc": "GB",
+   "country": "United Kingdom",
+   "lat": 54.0,
+   "lon": -2.5
+  },
+  {
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "time": "2026-12-27T15:37:46Z",
+   "cat": "db",
+   "cc": "CA",
+   "country": "Canada",
+   "lat": 56.1,
+   "lon": -106.3
+  },
   {
    "title": "Computer Crime Penalties: Maximum Prison Terms for Hacking by Country",
    "source": "DataBreaches.net",
@@ -89,13 +118,6 @@
    "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
    "time": "2026-12-25T17:19:21Z",
    "cat": "laptop"
-  },
-  {
-   "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
-   "time": "2026-12-25T15:39:06Z",
-   "cat": "db"
   },
   {
    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
@@ -229,20 +251,6 @@
    "country": "United Kingdom",
    "lat": 54.0,
    "lon": -2.5
-  },
-  {
-   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-   "time": "2026-12-23T15:00:10Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Game marketplace itch.io discloses data breach affecting early users",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "time": "2026-12-23T13:54:39Z",
-   "cat": "db"
   },
   {
    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
