@@ -1,11 +1,61 @@
 {
- "updated": "2026-12-26T16:55:02Z",
+ "updated": "2026-12-27T15:00:36Z",
  "incidents": [
   {
-   "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-   "time": "2026-12-26T16:49:38Z",
+   "title": "Computer Crime Penalties: Maximum Prison Terms for Hacking by Country",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/27/computer-crime-penalties-maximum-prison-terms-for-hacking-by-country/",
+   "time": "2026-12-27T13:04:53Z",
+   "cat": "db"
+  },
+  {
+   "title": "Research data at several Chinese universities lost forever to ransomware, emergency campus notice says",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/27/research-data-at-several-chinese-universities-lost-forever-to-ransomware-emergency-campus-notice-says/",
+   "time": "2026-12-27T13:04:41Z",
+   "cat": "backup",
+   "cc": "CN",
+   "country": "China",
+   "lat": 35.9,
+   "lon": 104.2
+  },
+  {
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/",
+   "time": "2026-12-27T13:04:12Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Rajasthan: More than 120 government websites shut over cyber attack threat",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/27/rajasthan-more-than-120-government-websites-shut-over-cyber-attack-threat/",
+   "time": "2026-12-27T13:03:45Z",
+   "cat": "db"
+  },
+  {
+   "title": "Cyberattack disrupts access to Springer Nature publications worldwide",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/27/cyberattack-disrupts-access-to-springer-nature-publications-worldwide/",
+   "time": "2026-12-27T13:03:30Z",
+   "cat": "db"
+  },
+  {
+   "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
+   "time": "2026-12-26T17:13:17Z",
+   "cat": "db",
+   "cc": "JP",
+   "country": "Japan",
+   "lat": 36.2,
+   "lon": 138.3
+  },
+  {
+   "title": "Charles County Schools: Apptegy Hack Touched Web Forms Used by School",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/26/charles-county-schools-apptegy-hack-touched-web-forms-used-by-school/",
+   "time": "2026-12-26T17:08:16Z",
    "cat": "ai"
   },
   {
@@ -48,17 +98,6 @@
    "cat": "db"
   },
   {
-   "title": "South Korea says cyberattack may have exposed data of 860,000 travelers",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/",
-   "time": "2026-12-25T13:57:11Z",
-   "cat": "ai",
-   "cc": "KR",
-   "country": "South Korea",
-   "lat": 36.5,
-   "lon": 127.9
-  },
-  {
    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
@@ -75,35 +114,6 @@
    "country": "Singapore",
    "lat": 1.35,
    "lon": 103.8
-  },
-  {
-   "title": "How Hackers Are Stealing Your Deepest Secrets and AI is Helping",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/24/how-hackers-are-stealing-your-deepest-secrets-and-ai-is-helping/",
-   "time": "2026-12-24T16:49:14Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Singapore Health Group Investigates Cyberattack",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/",
-   "time": "2026-12-24T16:30:18Z",
-   "cat": "db",
-   "cc": "SG",
-   "country": "Singapore",
-   "lat": 1.35,
-   "lon": 103.8
-  },
-  {
-   "title": "Melbourne Dental Clinic patients warned after two former staff steal private data",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/24/melbourne-dental-clinic-patients-warned-after-two-former-staff-steal-private-data/",
-   "time": "2026-12-24T16:27:50Z",
-   "cat": "db",
-   "cc": "AU",
-   "country": "Australia",
-   "lat": -25.3,
-   "lon": 133.8
   },
   {
    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
@@ -235,33 +245,11 @@
    "cat": "db"
   },
   {
-   "title": "Cyberattack in Belgium: 143 municipalities listed after the hacking of Total Waste Solutions",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/",
-   "time": "2026-12-23T12:56:50Z",
-   "cat": "identity",
-   "cc": "BE",
-   "country": "Belgium",
-   "lat": 50.5,
-   "lon": 4.5
-  },
-  {
    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
    "time": "2026-12-23T12:09:21Z",
    "cat": "identity"
-  },
-  {
-   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-   "time": "2026-12-23T11:41:17Z",
-   "cat": "cicd",
-   "cc": "TR",
-   "country": "Türkiye",
-   "lat": 39.0,
-   "lon": 35.2
   }
  ],
  "breaches": [
