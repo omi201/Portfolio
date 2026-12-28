@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-28T15:00:37Z",
+ "updated": "2026-12-28T21:36:49Z",
  "incidents": [
+  {
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "time": "2026-12-28T19:59:35Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "University of Arizona delays classes after cyberattack",
+   "source": "The Record",
+   "url": "https://therecord.media/arizona-cyberattack-university-ai",
+   "time": "2026-12-28T19:15:00Z",
+   "cat": "db"
+  },
+  {
+   "title": "Cyberattack disrupts access to hundreds of scientific journals",
+   "source": "The Record",
+   "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+   "time": "2026-12-28T18:59:00Z",
+   "cat": "db"
+  },
+  {
+   "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+   "source": "The Record",
+   "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+   "time": "2026-12-28T17:15:00Z",
+   "cat": "db",
+   "cc": "DE",
+   "country": "Germany",
+   "lat": 51.2,
+   "lon": 10.4
+  },
+  {
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "time": "2026-12-28T17:00:39Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+   "source": "The Record",
+   "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+   "time": "2026-12-28T16:45:00Z",
+   "cat": "db"
+  },
+  {
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "time": "2026-12-28T16:27:40Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "time": "2026-12-28T16:09:24Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "time": "2026-12-28T15:45:22Z",
+   "cat": "ai"
+  },
   {
    "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
    "source": "The Record",
@@ -11,17 +78,6 @@
    "country": "France",
    "lat": 46.6,
    "lon": 2.2
-  },
-  {
-   "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
-   "source": "The Record",
-   "url": "https://therecord.media/krakow-poland-cyberattack-outages",
-   "time": "2026-12-28T13:00:00Z",
-   "cat": "db",
-   "cc": "PL",
-   "country": "Poland",
-   "lat": 51.9,
-   "lon": 19.1
   },
   {
    "title": "National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families",
@@ -202,70 +258,6 @@
    "country": "Japan",
    "lat": 36.2,
    "lon": 138.3
-  },
-  {
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "time": "2026-12-24T13:02:50Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "time": "2026-12-24T09:24:19Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "time": "2026-12-24T05:48:28Z",
-   "cat": "laptop",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
-   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-   "source": "The Record",
-   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-   "time": "2026-12-23T21:25:00Z",
-   "cat": "cloud"
-  },
-  {
-   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "time": "2026-12-23T20:56:29Z",
-   "cat": "db"
-  },
-  {
-   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-   "time": "2026-12-23T16:50:51Z",
-   "cat": "cloud"
-  },
-  {
-   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-   "time": "2026-12-23T12:09:21Z",
-   "cat": "identity"
-  },
-  {
-   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-   "time": "2026-12-23T11:41:17Z",
-   "cat": "cicd",
-   "cc": "TR",
-   "country": "Türkiye",
-   "lat": 39.0,
-   "lon": 35.2
   }
  ],
  "breaches": [
@@ -276,9 +268,9 @@
    "data": [
     "Email addresses",
     "Geographic locations",
-    "IP addresses",
     "Passwords",
-    "Private messages"
+    "Private messages",
+    "Usernames"
    ],
    "breachDate": "2026-12-27",
    "added": "2026-12-28T14:36:58Z",
@@ -419,6 +411,36 @@
  ],
  "kev": [
   {
+   "cve": "CVE-2026-152654",
+   "vendor": "SonicWall",
+   "product": "SMA1000 Appliances",
+   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+  },
+  {
+   "cve": "CVE-2026-139968",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Code Injection Vulnerability",
+   "added": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+  },
+  {
+   "cve": "CVE-2026-155261",
+   "vendor": "Rocket Software",
+   "product": "Rocket Terminal Emulator",
+   "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "added": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+  },
+  {
    "cve": "CVE-2026-156442",
    "vendor": "Quantum",
    "product": "CatDV",
@@ -487,36 +509,6 @@
    "due": "2027-01-01",
    "ransomware": false,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
-  },
-  {
-   "cve": "CVE-2026-152079",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Backup OS Command Injection Vulnerability",
-   "added": "2026-12-18",
-   "due": "2027-01-01",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
-  },
-  {
-   "cve": "CVE-2026-146888",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
-  },
-  {
-   "cve": "CVE-2026-146879",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
   }
  ],
  "sources": [
