@@ -1,8 +1,59 @@
 {
- "updated": "2026-12-27T17:27:20Z",
+ "updated": "2026-12-28T15:00:37Z",
  "incidents": [
   {
-   "title": "FreakHosting LTD security breach: entire customer database copied",
+   "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+   "source": "The Record",
+   "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+   "time": "2026-12-28T14:45:00Z",
+   "cat": "backup",
+   "cc": "FR",
+   "country": "France",
+   "lat": 46.6,
+   "lon": 2.2
+  },
+  {
+   "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+   "source": "The Record",
+   "url": "https://therecord.media/krakow-poland-cyberattack-outages",
+   "time": "2026-12-28T13:00:00Z",
+   "cat": "db",
+   "cc": "PL",
+   "country": "Poland",
+   "lat": 51.9,
+   "lon": 19.1
+  },
+  {
+   "title": "National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/28/national-anti-corruption-bureau-of-ukraine-reported-a-data-breach-involving-detectives-and-threats-against-their-families/",
+   "time": "2026-12-28T12:56:44Z",
+   "cat": "db",
+   "cc": "UA",
+   "country": "Ukraine",
+   "lat": 48.4,
+   "lon": 31.2
+  },
+  {
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "time": "2026-12-28T12:23:41Z",
+   "cat": "db"
+  },
+  {
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "time": "2026-12-28T04:34:56Z",
+   "cat": "ai",
+   "cc": "FR",
+   "country": "France",
+   "lat": 46.6,
+   "lon": 2.2
+  },
+  {
+   "title": "FreakHosting LTD security breach: entire customer database copied (1)",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
    "time": "2026-12-27T16:55:49Z",
@@ -86,13 +137,6 @@
    "url": "https://databreaches.net/2026/12/26/charles-county-schools-apptegy-hack-touched-web-forms-used-by-school/",
    "time": "2026-12-26T17:08:16Z",
    "cat": "ai"
-  },
-  {
-   "title": "The 2026 Public Breach Census",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
-   "time": "2026-12-26T13:06:03Z",
-   "cat": "db"
   },
   {
    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -199,42 +243,6 @@
    "cat": "db"
   },
   {
-   "title": "Australian agencies pause online services over holidays to thwart hackers",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "time": "2026-12-23T20:19:22Z",
-   "cat": "db",
-   "cc": "AU",
-   "country": "Australia",
-   "lat": -25.3,
-   "lon": 133.8
-  },
-  {
-   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-   "source": "The Record",
-   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-   "time": "2026-12-23T20:00:00Z",
-   "cat": "backup",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
-   "title": "W3C resets all account passwords after hackers breach its systems",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "time": "2026-12-23T18:33:14Z",
-   "cat": "identity"
-  },
-  {
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "time": "2026-12-23T17:40:49Z",
-   "cat": "db"
-  },
-  {
    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
@@ -242,25 +250,55 @@
    "cat": "cloud"
   },
   {
-   "title": "Fidelity becomes latest UK investment platform to report data breach",
-   "source": "The Record",
-   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
-   "time": "2026-12-23T16:30:00Z",
-   "cat": "db",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
-  },
-  {
    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
    "time": "2026-12-23T12:09:21Z",
    "cat": "identity"
+  },
+  {
+   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "time": "2026-12-23T11:41:17Z",
+   "cat": "cicd",
+   "cc": "TR",
+   "country": "Türkiye",
+   "lat": 39.0,
+   "lon": 35.2
   }
  ],
  "breaches": [
+  {
+   "title": "Leaked.cx",
+   "domain": "leaked.cx",
+   "accounts": 327296,
+   "data": [
+    "Email addresses",
+    "Geographic locations",
+    "IP addresses",
+    "Passwords",
+    "Private messages"
+   ],
+   "breachDate": "2026-12-27",
+   "added": "2026-12-28T14:36:58Z",
+   "url": "https://haveibeenpwned.com/Breach/LeakedCx"
+  },
+  {
+   "title": "Mouvement Réformateur",
+   "domain": "mr.be",
+   "accounts": 57678,
+   "data": [
+    "Bank account numbers",
+    "Dates of birth",
+    "Email addresses",
+    "Names",
+    "Phone numbers"
+   ],
+   "breachDate": "2026-12-25",
+   "added": "2026-12-28T12:28:49Z",
+   "url": "https://haveibeenpwned.com/Breach/MR"
+  },
   {
    "title": "CCIJP",
    "domain": "ccijp.fr",
@@ -377,33 +415,6 @@
    "breachDate": "2026-12-01",
    "added": "2026-12-02T06:50:23Z",
    "url": "https://haveibeenpwned.com/Breach/BreachForums2026"
-  },
-  {
-   "title": "ARTE",
-   "domain": "arte.tv",
-   "accounts": 576724,
-   "data": [
-    "Email addresses",
-    "Names"
-   ],
-   "breachDate": "2026-11-11",
-   "added": "2026-12-02T05:03:09Z",
-   "url": "https://haveibeenpwned.com/Breach/ARTE"
-  },
-  {
-   "title": "Decathlon",
-   "domain": "decathlon.fr",
-   "accounts": 137535,
-   "data": [
-    "Email addresses",
-    "Names",
-    "Phone numbers",
-    "Physical addresses",
-    "Purchases"
-   ],
-   "breachDate": "2026-11-22",
-   "added": "2026-11-29T23:50:14Z",
-   "url": "https://haveibeenpwned.com/Breach/Decathlon"
   }
  ],
  "kev": [
