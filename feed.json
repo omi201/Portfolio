@@ -1,6 +1,130 @@
 {
- "updated": "2026-12-28T21:36:49Z",
+ "updated": "2026-12-29T15:00:41Z",
  "incidents": [
+  {
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "time": "2026-12-29T15:00:16Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Citrix says breach exposed customers’ device management credentials",
+   "source": "The Record",
+   "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+   "time": "2026-12-29T13:30:00Z",
+   "cat": "cloud"
+  },
+  {
+   "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+   "source": "The Record",
+   "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+   "time": "2026-12-29T13:27:00Z",
+   "cat": "db"
+  },
+  {
+   "title": "Wyoming Governor Gordon declares state of emergency in response to cyberattacks",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/29/wyoming-governor-gordon-declares-state-of-emergency-in-response-to-cyberattacks/",
+   "time": "2026-12-29T12:40:12Z",
+   "cat": "db"
+  },
+  {
+   "title": "HK: Matilda hospital hit by data breach, investigation under way",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/29/hk-matilda-hospital-hit-by-data-breach-investigation-under-way/",
+   "time": "2026-12-29T12:39:59Z",
+   "cat": "db",
+   "cc": "HK",
+   "country": "Hong Kong",
+   "lat": 22.3,
+   "lon": 114.2
+  },
+  {
+   "title": "SG: About 494,000 Singapore Pools users’ data compromised in cybersecurity incident",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/",
+   "time": "2026-12-29T12:37:33Z",
+   "cat": "db",
+   "cc": "SG",
+   "country": "Singapore",
+   "lat": 1.35,
+   "lon": 103.8
+  },
+  {
+   "title": "Red Hat takes Ansible Galaxy offline following security breach",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+   "time": "2026-12-29T12:28:42Z",
+   "cat": "db"
+  },
+  {
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "time": "2026-12-29T09:16:32Z",
+   "cat": "laptop"
+  },
+  {
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "time": "2026-12-29T08:14:58Z",
+   "cat": "cloud"
+  },
+  {
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "time": "2026-12-29T07:50:25Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "time": "2026-12-29T04:18:04Z",
+   "cat": "identity"
+  },
+  {
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "time": "2026-12-29T04:07:44Z",
+   "cat": "db"
+  },
+  {
+   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "time": "2026-12-29T03:48:40Z",
+   "cat": "cloud"
+  },
+  {
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "time": "2026-12-29T03:17:05Z",
+   "cat": "cicd"
+  },
+  {
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "time": "2026-12-28T22:51:08Z",
+   "cat": "db",
+   "cc": "JP",
+   "country": "Japan",
+   "lat": 36.2,
+   "lon": 138.3
+  },
+  {
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "time": "2026-12-28T21:37:41Z",
+   "cat": "db"
+  },
   {
    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
    "source": "BleepingComputer",
@@ -23,29 +147,11 @@
    "cat": "db"
   },
   {
-   "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
-   "source": "The Record",
-   "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
-   "time": "2026-12-28T17:15:00Z",
-   "cat": "db",
-   "cc": "DE",
-   "country": "Germany",
-   "lat": 51.2,
-   "lon": 10.4
-  },
-  {
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
    "time": "2026-12-28T17:00:39Z",
    "cat": "ai"
-  },
-  {
-   "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
-   "source": "The Record",
-   "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
-   "time": "2026-12-28T16:45:00Z",
-   "cat": "db"
   },
   {
    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
@@ -67,17 +173,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
    "time": "2026-12-28T15:45:22Z",
    "cat": "ai"
-  },
-  {
-   "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
-   "source": "The Record",
-   "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
-   "time": "2026-12-28T14:45:00Z",
-   "cat": "backup",
-   "cc": "FR",
-   "country": "France",
-   "lat": 46.6,
-   "lon": 2.2
   },
   {
    "title": "National Anti-Corruption Bureau of Ukraine reported a data breach involving detectives and threats against their families",
@@ -127,17 +222,6 @@
    "lon": -2.5
   },
   {
-   "title": "Rogers warns of data breach impacting internet and TV customers",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-   "time": "2026-12-27T15:37:46Z",
-   "cat": "db",
-   "cc": "CA",
-   "country": "Canada",
-   "lat": 56.1,
-   "lon": -106.3
-  },
-  {
    "title": "Computer Crime Penalties: Maximum Prison Terms for Hacking by Country",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/27/computer-crime-penalties-maximum-prison-terms-for-hacking-by-country/",
@@ -154,110 +238,6 @@
    "country": "China",
    "lat": 35.9,
    "lon": 104.2
-  },
-  {
-   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/27/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/",
-   "time": "2026-12-27T13:04:12Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Rajasthan: More than 120 government websites shut over cyber attack threat",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/27/rajasthan-more-than-120-government-websites-shut-over-cyber-attack-threat/",
-   "time": "2026-12-27T13:03:45Z",
-   "cat": "db"
-  },
-  {
-   "title": "Cyberattack disrupts access to Springer Nature publications worldwide",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/27/cyberattack-disrupts-access-to-springer-nature-publications-worldwide/",
-   "time": "2026-12-27T13:03:30Z",
-   "cat": "db"
-  },
-  {
-   "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
-   "time": "2026-12-26T17:13:17Z",
-   "cat": "db",
-   "cc": "JP",
-   "country": "Japan",
-   "lat": 36.2,
-   "lon": 138.3
-  },
-  {
-   "title": "Charles County Schools: Apptegy Hack Touched Web Forms Used by School",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/26/charles-county-schools-apptegy-hack-touched-web-forms-used-by-school/",
-   "time": "2026-12-26T17:08:16Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-   "time": "2026-12-26T08:47:44Z",
-   "cat": "db"
-  },
-  {
-   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-   "time": "2026-12-26T06:46:11Z",
-   "cat": "db",
-   "cc": "AU",
-   "country": "Australia",
-   "lat": -25.3,
-   "lon": 133.8
-  },
-  {
-   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-   "time": "2026-12-25T17:19:21Z",
-   "cat": "laptop"
-  },
-  {
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "time": "2026-12-25T06:09:38Z",
-   "cat": "db"
-  },
-  {
-   "title": "Singapore healthcare data breach impacts 1.1 million people",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-   "time": "2026-12-24T20:35:45Z",
-   "cat": "ai",
-   "cc": "SG",
-   "country": "Singapore",
-   "lat": 1.35,
-   "lon": 103.8
-  },
-  {
-   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "time": "2026-12-24T14:09:37Z",
-   "cat": "identity",
-   "cc": "US",
-   "country": "United States",
-   "lat": 39.5,
-   "lon": -98.4
-  },
-  {
-   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-   "time": "2026-12-24T14:00:43Z",
-   "cat": "cloud",
-   "cc": "JP",
-   "country": "Japan",
-   "lat": 36.2,
-   "lon": 138.3
   }
  ],
  "breaches": [
