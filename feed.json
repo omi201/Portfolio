@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-29T15:00:41Z",
+ "updated": "2026-12-29T18:58:30Z",
  "incidents": [
+  {
+   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "source": "The Record",
+   "url": "https://therecord.media/starlink-hack-vienna-students",
+   "time": "2026-12-29T16:45:00Z",
+   "cat": "db"
+  },
+  {
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "time": "2026-12-29T16:32:43Z",
+   "cat": "db"
+  },
+  {
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "time": "2026-12-29T16:11:48Z",
+   "cat": "ai"
+  },
   {
    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
    "source": "BleepingComputer",
@@ -133,20 +154,6 @@
    "cat": "laptop"
   },
   {
-   "title": "University of Arizona delays classes after cyberattack",
-   "source": "The Record",
-   "url": "https://therecord.media/arizona-cyberattack-university-ai",
-   "time": "2026-12-28T19:15:00Z",
-   "cat": "db"
-  },
-  {
-   "title": "Cyberattack disrupts access to hundreds of scientific journals",
-   "source": "The Record",
-   "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
-   "time": "2026-12-28T18:59:00Z",
-   "cat": "db"
-  },
-  {
    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
@@ -209,17 +216,6 @@
    "url": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
    "time": "2026-12-27T16:55:49Z",
    "cat": "identity"
-  },
-  {
-   "title": "Vodafone data breach exposes banking details of some UK customers",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-   "time": "2026-12-27T16:40:59Z",
-   "cat": "db",
-   "cc": "GB",
-   "country": "United Kingdom",
-   "lat": 54.0,
-   "lon": -2.5
   },
   {
    "title": "Computer Crime Penalties: Maximum Prison Terms for Hacking by Country",
@@ -391,6 +387,46 @@
  ],
  "kev": [
   {
+   "cve": "CVE-2026-161211",
+   "vendor": "Validator",
+   "product": "Nu.Validator",
+   "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+   "added": "2026-12-29",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+  },
+  {
+   "cve": "CVE-2026-52728",
+   "vendor": "pluginsGLPI",
+   "product": "GenericObject",
+   "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+   "added": "2026-12-29",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
+  },
+  {
+   "cve": "CVE-2020-15175",
+   "vendor": "GLPI Project / Teclib",
+   "product": "GLPI",
+   "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+   "added": "2026-12-29",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+  },
+  {
+   "cve": "CVE-2026-149358",
+   "vendor": "CAREL",
+   "product": "boss Supervisors",
+   "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+   "added": "2026-12-29",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+  },
+  {
    "cve": "CVE-2026-152654",
    "vendor": "SonicWall",
    "product": "SMA1000 Appliances",
@@ -449,46 +485,6 @@
    "due": "2026-12-26",
    "ransomware": false,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
-  },
-  {
-   "cve": "CVE-2026-144980",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
-  },
-  {
-   "cve": "CVE-2026-138442",
-   "vendor": "ServiceNow",
-   "product": "ServiceNow AI Platform",
-   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-   "added": "2026-12-22",
-   "due": "2026-12-25",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
-  },
-  {
-   "cve": "CVE-2026-145459",
-   "vendor": "Apple",
-   "product": "iOS and iPadOS",
-   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
-   "added": "2026-12-22",
-   "due": "2026-12-25",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
-  },
-  {
-   "cve": "CVE-2026-152070",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Backup Improper Authorization Vulnerability",
-   "added": "2026-12-18",
-   "due": "2027-01-01",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
   }
  ],
  "sources": [
