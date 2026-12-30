@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-30T15:00:37Z",
+ "updated": "2026-12-30T18:36:41Z",
  "incidents": [
+  {
+   "title": "Navient Investigates Claim That Hackers Stole 1.1 Million Student Loan Records",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records/",
+   "time": "2026-12-30T17:28:22Z",
+   "cat": "backup"
+  },
+  {
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "time": "2026-12-30T15:26:18Z",
+   "cat": "cloud"
+  },
+  {
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "time": "2026-12-30T15:18:58Z",
+   "cat": "laptop"
+  },
   {
    "title": "SYNLAB hacked: medical, banking data and Social Security numbers stolen",
    "source": "DataBreaches.net",
@@ -158,13 +179,6 @@
    "cat": "laptop"
   },
   {
-   "title": "Citrix discloses breach, urges customers to rotate credentials",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-   "time": "2026-12-29T08:14:58Z",
-   "cat": "cloud"
-  },
-  {
    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
@@ -200,17 +214,6 @@
    "cat": "cicd"
   },
   {
-   "title": "Japan suspends some online services after My Number Portal breach",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-   "time": "2026-12-28T22:51:08Z",
-   "cat": "db",
-   "cc": "JP",
-   "country": "Japan",
-   "lat": 36.2,
-   "lon": 138.3
-  },
-  {
    "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
@@ -222,13 +225,6 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
    "time": "2026-12-28T16:27:40Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-   "time": "2026-12-28T16:09:24Z",
    "cat": "ai"
   }
  ],
@@ -383,6 +379,86 @@
  ],
  "kev": [
   {
+   "cve": "CVE-2026-107105",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105"
+  },
+  {
+   "cve": "CVE-2026-149566",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter",
+   "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566"
+  },
+  {
+   "cve": "CVE-2026-13403",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403"
+  },
+  {
+   "cve": "CVE-2026-107101",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101"
+  },
+  {
+   "cve": "CVE-2026-94182",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182"
+  },
+  {
+   "cve": "CVE-2026-160616",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-13",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616"
+  },
+  {
+   "cve": "CVE-2026-160618",
+   "vendor": "PaperCut",
+   "product": "NG/MF",
+   "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-13",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618"
+  },
+  {
+   "cve": "CVE-2026-160619",
+   "vendor": "PaperCut",
+   "product": "MF",
+   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619"
+  },
+  {
    "cve": "CVE-2026-161211",
    "vendor": "Validator",
    "product": "Nu.Validator",
@@ -401,86 +477,6 @@
    "due": "2027-01-01",
    "ransomware": false,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
-  },
-  {
-   "cve": "CVE-2020-15175",
-   "vendor": "GLPI Project / Teclib",
-   "product": "GLPI",
-   "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
-   "added": "2026-12-29",
-   "due": "2027-01-01",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
-  },
-  {
-   "cve": "CVE-2026-149358",
-   "vendor": "CAREL",
-   "product": "boss Supervisors",
-   "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
-   "added": "2026-12-29",
-   "due": "2027-01-01",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
-  },
-  {
-   "cve": "CVE-2026-152654",
-   "vendor": "SonicWall",
-   "product": "SMA1000 Appliances",
-   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "added": "2026-12-28",
-   "due": "2026-12-31",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
-  },
-  {
-   "cve": "CVE-2026-139968",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "name": "Six Apart Movable Type Code Injection Vulnerability",
-   "added": "2026-12-28",
-   "due": "2026-12-31",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
-  },
-  {
-   "cve": "CVE-2026-155261",
-   "vendor": "Rocket Software",
-   "product": "Rocket Terminal Emulator",
-   "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-   "added": "2026-12-28",
-   "due": "2026-12-31",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
-  },
-  {
-   "cve": "CVE-2026-156442",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
-  },
-  {
-   "cve": "CVE-2026-156441",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
-  },
-  {
-   "cve": "CVE-2026-125615",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
   }
  ],
  "sources": [
