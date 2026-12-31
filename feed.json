@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-31T15:00:52Z",
+ "updated": "2026-12-31T18:54:26Z",
  "incidents": [
+  {
+   "title": "Attorney General James Secures $1.2 Million from PowerSchool after 2024 Data Breach",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/31/attorney-general-james-secures-1-2-million-from-powerschool-after-2024-data-breach/",
+   "time": "2026-12-31T18:29:33Z",
+   "cat": "db"
+  },
+  {
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "time": "2026-12-31T16:14:11Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "time": "2026-12-31T15:49:47Z",
+   "cat": "backup"
+  },
+  {
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "time": "2026-12-31T15:17:26Z",
+   "cat": "db"
+  },
   {
    "title": "Zoho confirms data breach after hackers compromise employee accounts",
    "source": "BleepingComputer",
@@ -194,13 +222,6 @@
    "cat": "ai"
   },
   {
-   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-   "time": "2026-12-29T15:00:16Z",
-   "cat": "ai"
-  },
-  {
    "title": "Wyoming Governor Gordon declares state of emergency in response to cyberattacks",
    "source": "DataBreaches.net",
    "url": "https://databreaches.net/2026/12/29/wyoming-governor-gordon-declares-state-of-emergency-in-response-to-cyberattacks/",
@@ -217,31 +238,6 @@
    "country": "Hong Kong",
    "lat": 22.3,
    "lon": 114.2
-  },
-  {
-   "title": "SG: About 494,000 Singapore Pools users’ data compromised in cybersecurity incident",
-   "source": "DataBreaches.net",
-   "url": "https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/",
-   "time": "2026-12-29T12:37:33Z",
-   "cat": "db",
-   "cc": "SG",
-   "country": "Singapore",
-   "lat": 1.35,
-   "lon": 103.8
-  },
-  {
-   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-   "time": "2026-12-29T07:50:25Z",
-   "cat": "ai"
-  },
-  {
-   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-   "time": "2026-12-29T04:18:04Z",
-   "cat": "identity"
   }
  ],
  "breaches": [
@@ -395,6 +391,16 @@
  ],
  "kev": [
   {
+   "cve": "CVE-2026-160777",
+   "vendor": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-31",
+   "due": "2027-01-03",
+   "ransomware": false,
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+  },
+  {
    "cve": "CVE-2026-107105",
    "vendor": "Trellix",
    "product": "Trellix HX Console",
@@ -483,16 +489,6 @@
    "due": "2027-01-01",
    "ransomware": false,
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
-  },
-  {
-   "cve": "CVE-2026-52728",
-   "vendor": "pluginsGLPI",
-   "product": "GenericObject",
-   "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
-   "added": "2026-12-29",
-   "due": "2027-01-01",
-   "ransomware": false,
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
   }
  ],
  "sources": [
