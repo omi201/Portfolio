@@ -1,6 +1,92 @@
 {
- "updated": "2026-12-30T18:36:41Z",
+ "updated": "2026-12-31T15:00:52Z",
  "incidents": [
+  {
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "time": "2026-12-31T14:45:30Z",
+   "cat": "db"
+  },
+  {
+   "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "source": "The Record",
+   "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+   "time": "2026-12-31T14:37:00Z",
+   "cat": "backup",
+   "cc": "IT",
+   "country": "Italy",
+   "lat": 42.8,
+   "lon": 12.6
+  },
+  {
+   "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
+   "source": "DataBreaches.net",
+   "url": "https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/",
+   "time": "2026-12-31T14:30:07Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+   "source": "The Record",
+   "url": "https://therecord.media/spain-football-rfef-cyberattack",
+   "time": "2026-12-31T13:15:00Z",
+   "cat": "db",
+   "cc": "ES",
+   "country": "Spain",
+   "lat": 40.4,
+   "lon": -3.7
+  },
+  {
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "time": "2026-12-31T11:54:01Z",
+   "cat": "cicd"
+  },
+  {
+   "title": "European banks shut off online services as cyberattacks surge",
+   "source": "The Record",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "time": "2026-12-31T11:00:00Z",
+   "cat": "ai"
+  },
+  {
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "time": "2026-12-31T08:51:31Z",
+   "cat": "ai"
+  },
+  {
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "time": "2026-12-31T08:48:35Z",
+   "cat": "cloud",
+   "cc": "US",
+   "country": "United States",
+   "lat": 39.5,
+   "lon": -98.4
+  },
+  {
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "time": "2026-12-31T01:18:44Z",
+   "cat": "identity"
+  },
+  {
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "time": "2026-12-31T01:14:13Z",
+   "cat": "ai",
+   "cc": "RU",
+   "country": "Russia",
+   "lat": 61.5,
+   "lon": 105.3
+  },
   {
    "title": "Navient Investigates Claim That Hackers Stole 1.1 Million Student Loan Records",
    "source": "DataBreaches.net",
@@ -39,20 +125,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
    "time": "2026-12-30T13:58:29Z",
    "cat": "identity"
-  },
-  {
-   "title": "Slovakia confirms cyberattack on government systems",
-   "source": "The Record",
-   "url": "https://therecord.media/slovakia-cyberattack-government-office",
-   "time": "2026-12-30T13:15:00Z",
-   "cat": "db"
-  },
-  {
-   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-   "source": "The Record",
-   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-   "time": "2026-12-30T13:00:00Z",
-   "cat": "ai"
   },
   {
    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
@@ -108,13 +180,6 @@
    "cat": "ai"
   },
   {
-   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
-   "source": "The Record",
-   "url": "https://therecord.media/starlink-hack-vienna-students",
-   "time": "2026-12-29T16:45:00Z",
-   "cat": "db"
-  },
-  {
    "title": "Wyoming declares state of emergency after flood of cyberattacks",
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
@@ -165,20 +230,6 @@
    "lon": 103.8
   },
   {
-   "title": "Red Hat takes Ansible Galaxy offline following security breach",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-   "time": "2026-12-29T12:28:42Z",
-   "cat": "db"
-  },
-  {
-   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-   "time": "2026-12-29T09:16:32Z",
-   "cat": "laptop"
-  },
-  {
    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
@@ -191,41 +242,6 @@
    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
    "time": "2026-12-29T04:18:04Z",
    "cat": "identity"
-  },
-  {
-   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-   "time": "2026-12-29T04:07:44Z",
-   "cat": "db"
-  },
-  {
-   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-   "time": "2026-12-29T03:48:40Z",
-   "cat": "cloud"
-  },
-  {
-   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-   "time": "2026-12-29T03:17:05Z",
-   "cat": "cicd"
-  },
-  {
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-   "time": "2026-12-28T17:00:39Z",
-   "cat": "ai"
-  },
-  {
-   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-   "time": "2026-12-28T16:27:40Z",
-   "cat": "ai"
   }
  ],
  "breaches": [
